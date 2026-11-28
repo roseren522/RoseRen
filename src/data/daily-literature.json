@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-11-27T21:40:18Z",
-  "lastAddedAt": "2026-11-27T21:40:18Z",
+  "lastCheckedAt": "2026-11-28T20:36:55Z",
+  "lastAddedAt": "2026-11-28T20:36:55Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -10917,6 +10917,443 @@
         "publishedAt": "2026-11-18",
         "addedAt": "2026-11-27T21:40:18Z"
       }
+    },
+    {
+      "title": "From heat summation to climate adaptation: lessons from 75 years of the Winkler Index for agroclimatic metric design",
+      "paragraphs": [
+        "Agroclimatic indices are foundational tools for matching crop cultivars to suitable climates, yet the accelerating pace of climate change is exposing the limits of indices built on mean conditions. The Winkler Index (WI) is a regional categorization system based on heat summation informed by wines made from grapes throughout California in the 1940s to 1960s, and it remains one of the most widely used agroclimatic indices in viticulture. This systematic review characterizes the main uses, themes, and contexts of the WI across 679 publications from 61 countries over 75 years, to identify broadly transferable principles for agroclimatic index design. The successes stem from its ability to predict a highly nuanced outcome—cultivar suitability and wine quality—from a simple, communicable metric. Its documented limitations, including a single thermal metric, fixed calendar thresholds, inability to capture extremes, variability, or evaporative demand, and coarse spatial resolution, mirror the limitations of analogous indices across cropping systems. As climate change intensifies the mismatch between mean-condition indices and increasingly volatile growing environments, the WI’s trajectory offers a template for the next generation of bioclimatic indices across agricultural systems."
+      ],
+      "authors": "Kaitlin Libbey, Ava Andrews, Amanda Vigil, Diego Vasquez, James R. Campbell, Elisabeth J. Forrestel",
+      "journal": "International Journal of Biometeorology",
+      "doi": "10.1007/s00484-026-03331-0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "f9bb36cded3a3672d719330458d93d2e60d2ae4c824f47d55ed5c121f3a9d2c8",
+      "pmcid": "PMC13812111",
+      "publishedAt": "2026-11-26",
+      "addedAt": "2026-11-28T20:36:55Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13812111",
+        "kind": "article",
+        "title": "From heat summation to climate adaptation: lessons from 75 years of the Winkler Index for agroclimatic metric design",
+        "authors": "Kaitlin Libbey, Ava Andrews, Amanda Vigil, Diego Vasquez, James R. Campbell, Elisabeth J. Forrestel",
+        "organization": "International Journal of Biometeorology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812111/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "f9bb36cded3a3672d719330458d93d2e60d2ae4c824f47d55ed5c121f3a9d2c8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-26",
+        "doi": "10.1007/s00484-026-03331-0"
+      },
+      "lesson": {
+        "id": "literature-pmc13812111",
+        "version": 1,
+        "title": "From heat summation to climate adaptation: lessons from 75 years of the Winkler Index for agroclimatic metric design",
+        "subtitle": "Open-access abstract · International Journal of Biometeorology · 2026-11-26",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13812111",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Agroclimatic indices are foundational tools for matching crop cultivars to suitable climates, yet the accelerating pace of climate change is exposing the limits of indices built on mean conditions. The Winkler Index (WI) is a regional categorization system based on heat summation informed by wines made from grapes throughout California in the 1940s to 1960s, and it remains one of the most widely used agroclimatic indices in viticulture. This systematic review characterizes the main uses, themes, and contexts of the WI across 679 publications from 61 countries over 75 years, to identify broadly transferable principles for agroclimatic index design. The successes stem from its ability to predict a highly nuanced outcome—cultivar suitability and wine quality—from a simple, communicable metric. Its documented limitations, including a single thermal metric, fixed calendar thresholds, inability to capture extremes, variability, or evaporative demand, and coarse spatial resolution, mirror the limitations of analogous indices across cropping systems. As climate change intensifies the mismatch between mean-condition indices and increasingly volatile growing environments, the WI’s trajectory offers a template for the next generation of bioclimatic indices across agricultural systems."
+        ],
+        "terms": [
+          {
+            "term": "spatial resolution",
+            "definition": "The spatial detail represented by an observation, image or model grid."
+          },
+          {
+            "term": "systematic review",
+            "definition": "A review using explicit, reproducible methods to identify and assess relevant research."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nIts documented limitations, including a single thermal metric, fixed calendar thresholds, inability to capture extremes, variability, or evaporative demand, and coarse _____, mirror the limitations of analogous indices across cropping systems.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "precision",
+                "explanation": "This is not the expression used in this sentence. Agreement among repeated measurements or estimates."
+              },
+              {
+                "id": "b",
+                "text": "spatial resolution",
+                "explanation": "The original abstract uses this expression. The spatial detail represented by an observation, image or model grid."
+              },
+              {
+                "id": "c",
+                "text": "microplastics",
+                "explanation": "This is not the expression used in this sentence. Small plastic particles, commonly defined as being less than five millimetres in size."
+              },
+              {
+                "id": "d",
+                "text": "country-specific emission factors",
+                "explanation": "This is not the expression used in this sentence. Factors developed to reflect the conditions of a particular country."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: spatial resolution. The spatial detail represented by an observation, image or model grid. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis _____ characterizes the main uses, themes, and contexts of the WI across 679 publications from 61 countries over 75 years, to identify broadly transferable principles for agroclimatic index design.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "radiative forcing",
+                "explanation": "This is not the expression used in this sentence. A change in the net energy flux in the Earth system caused by a specified driver."
+              },
+              {
+                "id": "b",
+                "text": "systematic review",
+                "explanation": "The original abstract uses this expression. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "c",
+                "text": "restoration",
+                "explanation": "This is not the expression used in this sentence. Actions intended to assist the recovery of a degraded ecosystem or system."
+              },
+              {
+                "id": "d",
+                "text": "synthetic fertilisers",
+                "explanation": "This is not the expression used in this sentence. Manufactured fertiliser products applied to supply plant nutrients."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: systematic review. A review using explicit, reproducible methods to identify and assess relevant research. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nAgroclimatic indices are foundational tools for matching crop cultivars to suitable climates, yet the accelerating pace of climate change is exposing the limits of indices built on mean conditions. The Winkler Index (WI) is a regional categorization system based on heat summation informed by wines made from grapes throughout California in the 1940s to 1960s, and it remains one of the most widely used agroclimatic indices in viticulture. This systematic review characterizes the main uses, themes, and contexts of the WI across 679 publications from 61 countries over 75 years, to identify broadly transferable principles for agroclimatic index design. The successes stem from its ability to predict a highly nuanced outcome—cultivar suitability and wine quality—from a simple, communicable metric. Its documented limitations, including a single thermal metric, fixed calendar thresholds, inability to capture extremes, variability, or evaporative demand, and coarse spatial resolution, mirror the limitations of analogous indices across cropping systems. As climate change intensifies the mismatch between mean-condition indices and increasingly volatile growing environments, the WI’s trajectory offers a template for the next generation of bioclimatic indices across agricultural systems.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-26",
+        "addedAt": "2026-11-28T20:36:55Z"
+      }
+    },
+    {
+      "title": "Profiles of Third-Trimester Maternal Vascular Marker Endothelins in Circulation by HPLC-Fluorescence Method and Relationships Among the Vasoactive Markers in the Maternal–Infant Research on Environmental Chemicals (MIREC) Study",
+      "paragraphs": [
+        "Background/Objectives: Endothelins (ETs) are vascular peptides and elevated ET-1 is linked to cardiovascular, pregnancy complications. Environmental exposures, namely, air pollution, have been shown to enhance plasma ET-1 with related adverse pregnancy outcomes. Yet, endothelin analysis in pregnancy is less explored. The aim of this study was to analyze endothelin profiles in maternal plasma from the Maternal–Infant Research on Environmental Chemicals (MIREC) study using an optimized HPLC-fluorescence methodology, and to test the relationships among ET isoforms and between vasoconstrictive ETs and plasma vasodilatory vascular endothelial growth factor (VEGF). Methods: Stabilized third-trimester plasma (n = 1626) was clarified and ET-1, ET-2, ET-3, BET-1, and BET-2 were separated on a 300 SB-C18 column by gradient elution (Mobile phases: A-25%; B-90% acetonitrile in water (0.03% TFA)), detected by fluorescence (Ex λ—240 nm; Em λ—380 nm) with a 22 min run time. The analytical performance of the method was characterized. Spearman’s rank order correlation analysis was used to test for relationships among circulating vasoactive ETs as well as vasodilatory VEGF. Results: Overall analytical precision (CV%): ≤6.5%; accuracy: >92%. Intra- and inter-day variations were determined to be ca. ≤8.4% and ≤11.1%, respectively. Plasma ET-1 levels in this study cohort were: 25th percentile—1.65; median—4.74; and 75th percentile—16.32 pmol/mL. ET-1 was positively correlated (p < 0.0001) with BET-1 (r = 0.184), ET-2 (r = 0.227), ET-3 (e.g., r = 0.339), ET-1/BET-1 ratio (r = 0.625) and VEGF (r = 0.169). Although weakly associated, directionality changes were observed between ET-1 and VEGF in low (<25%) vs. high (>75%) ET-1 groups. These interrelations between vasoactive biomolecules may point to some plausible compensatory vascular mechanisms in pregnancy that require further verification. Conclusions: These findings warrant the use of this fast, reliable and robust endothelin analysis approach in future larger cohort studies. This new information on third-trimester maternal plasma endothelin profiles and relationships among plasma vasoconstrictive ETs and between ETs and vasodilatory VEGF in pregnancy paves a way to advance our understanding of vascular mechanisms underlying adverse pregnancy outcomes and allows for corresponding risk analysis through directed future studies."
+      ],
+      "authors": "Krishna Priya Syama, Erica Blais, Nazila Nazemof, Premkumari Kumarathasan",
+      "journal": "Biomedicines",
+      "doi": "10.3390/biomedicines14112625",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "cc14dc838697d44ffabde97407a7949548bb21470f4c14dd03f7a2f1f61447f2",
+      "pmcid": "PMC13800658",
+      "publishedAt": "2026-11-14",
+      "addedAt": "2026-11-28T20:36:55Z",
+      "topic": "Atmospheric processes",
+      "source": {
+        "id": "literature-pmc13800658",
+        "kind": "article",
+        "title": "Profiles of Third-Trimester Maternal Vascular Marker Endothelins in Circulation by HPLC-Fluorescence Method and Relationships Among the Vasoactive Markers in the Maternal–Infant Research on Environmental Chemicals (MIREC) Study",
+        "authors": "Krishna Priya Syama, Erica Blais, Nazila Nazemof, Premkumari Kumarathasan",
+        "organization": "Biomedicines",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13800658/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "cc14dc838697d44ffabde97407a7949548bb21470f4c14dd03f7a2f1f61447f2",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-14",
+        "doi": "10.3390/biomedicines14112625"
+      },
+      "lesson": {
+        "id": "literature-pmc13800658",
+        "version": 1,
+        "title": "Profiles of Third-Trimester Maternal Vascular Marker Endothelins in Circulation by HPLC-Fluorescence Method and Relationships Among the Vasoactive Markers in the Maternal–Infant Research on Environmental Chemicals (MIREC) Study",
+        "subtitle": "Open-access abstract · Biomedicines · 2026-11-14",
+        "topic": "Atmospheric processes",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13800658",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Background/Objectives: Endothelins (ETs) are vascular peptides and elevated ET-1 is linked to cardiovascular, pregnancy complications. Environmental exposures, namely, air pollution, have been shown to enhance plasma ET-1 with related adverse pregnancy outcomes. Yet, endothelin analysis in pregnancy is less explored. The aim of this study was to analyze endothelin profiles in maternal plasma from the Maternal–Infant Research on Environmental Chemicals (MIREC) study using an optimized HPLC-fluorescence methodology, and to test the relationships among ET isoforms and between vasoconstrictive ETs and plasma vasodilatory vascular endothelial growth factor (VEGF). Methods: Stabilized third-trimester plasma (n = 1626) was clarified and ET-1, ET-2, ET-3, BET-1, and BET-2 were separated on a 300 SB-C18 column by gradient elution (Mobile phases: A-25%; B-90% acetonitrile in water (0.03% TFA)), detected by fluorescence (Ex λ—240 nm; Em λ—380 nm) with a 22 min run time. The analytical performance of the method was characterized. Spearman’s rank order correlation analysis was used to test for relationships among circulating vasoactive ETs as well as vasodilatory VEGF. Results: Overall analytical precision (CV%): ≤6.5%; accuracy: >92%. Intra- and inter-day variations were determined to be ca. ≤8.4% and ≤11.1%, respectively. Plasma ET-1 levels in this study cohort were: 25th percentile—1.65; median—4.74; and 75th percentile—16.32 pmol/mL. ET-1 was positively correlated (p < 0.0001) with BET-1 (r = 0.184), ET-2 (r = 0.227), ET-3 (e.g., r = 0.339), ET-1/BET-1 ratio (r = 0.625) and VEGF (r = 0.169). Although weakly associated, directionality changes were observed between ET-1 and VEGF in low (<25%) vs. high (>75%) ET-1 groups. These interrelations between vasoactive biomolecules may point to some plausible compensatory vascular mechanisms in pregnancy that require further verification. Conclusions: These findings warrant the use of this fast, reliable and robust endothelin analysis approach in future larger cohort studies. This new information on third-trimester maternal plasma endothelin profiles and relationships among plasma vasoconstrictive ETs and between ETs and vasodilatory VEGF in pregnancy paves a way to advance our understanding of vascular mechanisms underlying adverse pregnancy outcomes and allows for corresponding risk analysis through directed future studies."
+        ],
+        "terms": [
+          {
+            "term": "correlation",
+            "definition": "A statistical relationship in how two quantities vary together."
+          },
+          {
+            "term": "precision",
+            "definition": "Agreement among repeated measurements or estimates."
+          },
+          {
+            "term": "accuracy",
+            "definition": "The extent to which an estimate avoids systematic departure from the true value."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSpearman’s rank order _____ analysis was used to test for relationships among circulating vasoactive ETs as well as vasodilatory VEGF.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "correlation",
+                "explanation": "The original abstract uses this expression. A statistical relationship in how two quantities vary together."
+              },
+              {
+                "id": "b",
+                "text": "model evaluation",
+                "explanation": "This is not the expression used in this sentence. Assessing model outputs against relevant observations or other evidence."
+              },
+              {
+                "id": "c",
+                "text": "carbon sequestration",
+                "explanation": "This is not the expression used in this sentence. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "d",
+                "text": "precision",
+                "explanation": "This is not the expression used in this sentence. Agreement among repeated measurements or estimates."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: correlation. A statistical relationship in how two quantities vary together. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nResults: Overall analytical _____ (CV%): ≤6.5%; accuracy: >92%.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "census",
+                "explanation": "This is not the expression used in this sentence. A data collection exercise intended to cover the whole population of interest."
+              },
+              {
+                "id": "b",
+                "text": "precision",
+                "explanation": "The original abstract uses this expression. Agreement among repeated measurements or estimates."
+              },
+              {
+                "id": "c",
+                "text": "random errors",
+                "explanation": "This is not the expression used in this sentence. Errors that vary above and below an expected value."
+              },
+              {
+                "id": "d",
+                "text": "bias",
+                "explanation": "This is not the expression used in this sentence. A systematic tendency to overestimate or underestimate a quantity."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: precision. Agreement among repeated measurements or estimates. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nBackground/Objectives: Endothelins (ETs) are vascular peptides and elevated ET-1 is linked to cardiovascular, pregnancy complications. Environmental exposures, namely, air pollution, have been shown to enhance plasma ET-1 with related adverse pregnancy outcomes. Yet, endothelin analysis in pregnancy is less explored. The aim of this study was to analyze endothelin profiles in maternal plasma from the Maternal–Infant Research on Environmental Chemicals (MIREC) study using an optimized HPLC-fluorescence methodology, and to test the relationships among ET isoforms and between vasoconstrictive ETs and plasma vasodilatory vascular endothelial growth factor (VEGF). Methods: Stabilized third-trimester plasma (n = 1626) was clarified and ET-1, ET-2, ET-3, BET-1, and BET-2 were separated on a 300 SB-C18 column by gradient elution (Mobile phases: A-25%; B-90% acetonitrile in water (0.03% TFA)), detected by fluorescence (Ex λ—240 nm; Em λ—380 nm) with a 22 min run time. The analytical performance of the method was characterized. Spearman’s rank order correlation analysis was used to test for relationships among circulating vasoactive ETs as well as vasodilatory VEGF. Results: Overall analytical precision (CV%): ≤6.5%; accuracy: >92%. Intra- and inter-day variations were determined to be ca. ≤8.4% and ≤11.1%, respectively. Plasma ET-1 levels in this study cohort were: 25th percentile—1.65; median—4.74; and 75th percentile—16.32 pmol/mL. ET-1 was positively correlated (p < 0.0001) with BET-1 (r = 0.184), ET-2 (r = 0.227), ET-3 (e.g., r = 0.339), ET-1/BET-1 ratio (r = 0.625) and VEGF (r = 0.169). Although weakly associated, directionality changes were observed between ET-1 and VEGF in low (<25%) vs. high (>75%) ET-1 groups. These interrelations between vasoactive biomolecules may point to some plausible compensatory vascular mechanisms in pregnancy that require further verification. Conclusions: These findings warrant the use of this fast, reliable and robust endothelin analysis approach in future larger cohort studies. This new information on third-trimester maternal plasma endothelin profiles and relationships among plasma vasoconstrictive ETs and between ETs and vasodilatory VEGF in pregnancy paves a way to advance our understanding of vascular mechanisms underlying adverse pregnancy outcomes and allows for corresponding risk analysis through directed future studies.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-14",
+        "addedAt": "2026-11-28T20:36:55Z"
+      }
+    },
+    {
+      "title": "Association between fine particulate matter (PM₂.₅) exposure and all-cause as well as cause-specific mortality: a narrative review",
+      "paragraphs": [
+        "Air pollution, particularly fine particulate matter (PM₂.₅), has been recognized by the World Health Organization as one of the leading global health risks, and its adverse health impacts represent a major research priority in public health. Accumulating epidemiological evidence demonstrates that both long-term and short-term PM₂.₅ exposures are significantly positively associated with all-cause mortality, cardiovascular mortality, respiratory mortality, and lung cancer mortality. Nevertheless, numerous controversies and knowledge gaps persist regarding dose–response modelling, underlying biological mechanisms, and susceptibility disparities across population subgroups defined by age, sex, and pre-existing comorbidities. Furthermore, the generalizability of findings from geographically diverse settings with varying pollution levels requires further synthesis and validation. This narrative review synthesizes up-to-date evidence linking PM₂.₅ exposure to cause-specific mortality. We focus on characterizing dose–response curve patterns, delineating putative biological pathways including oxidative stress, inflammatory responses and endothelial dysfunction, and exploring subgroup-specific susceptibility. This work aims to reconcile inconsistencies across existing studies and generate robust evidence for targeted air-pollution mitigation strategies and clinical intervention measures."
+      ],
+      "authors": "Jiajie Yu, Shenglin Hu, Yunxia Zhou, Yan Wang, Ning Wang, Huaimei Lu, Xiaohan Zhang, Jin Cheng",
+      "journal": "Frontiers in Public Health",
+      "doi": "10.3389/fpubh.2026.1911526",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "66855aed3eccfdb5f13ac4c564b7a790aadae879ee3fbca74fa1f9d76121d087",
+      "pmcid": "PMC13810472",
+      "publishedAt": "2026-11-12",
+      "addedAt": "2026-11-28T20:36:55Z",
+      "topic": "Atmospheric processes",
+      "source": {
+        "id": "literature-pmc13810472",
+        "kind": "article",
+        "title": "Association between fine particulate matter (PM₂.₅) exposure and all-cause as well as cause-specific mortality: a narrative review",
+        "authors": "Jiajie Yu, Shenglin Hu, Yunxia Zhou, Yan Wang, Ning Wang, Huaimei Lu, Xiaohan Zhang, Jin Cheng",
+        "organization": "Frontiers in Public Health",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810472/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "66855aed3eccfdb5f13ac4c564b7a790aadae879ee3fbca74fa1f9d76121d087",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-12",
+        "doi": "10.3389/fpubh.2026.1911526"
+      },
+      "lesson": {
+        "id": "literature-pmc13810472",
+        "version": 1,
+        "title": "Association between fine particulate matter (PM₂.₅) exposure and all-cause as well as cause-specific mortality: a narrative review",
+        "subtitle": "Open-access abstract · Frontiers in Public Health · 2026-11-12",
+        "topic": "Atmospheric processes",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13810472",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Air pollution, particularly fine particulate matter (PM₂.₅), has been recognized by the World Health Organization as one of the leading global health risks, and its adverse health impacts represent a major research priority in public health. Accumulating epidemiological evidence demonstrates that both long-term and short-term PM₂.₅ exposures are significantly positively associated with all-cause mortality, cardiovascular mortality, respiratory mortality, and lung cancer mortality. Nevertheless, numerous controversies and knowledge gaps persist regarding dose–response modelling, underlying biological mechanisms, and susceptibility disparities across population subgroups defined by age, sex, and pre-existing comorbidities. Furthermore, the generalizability of findings from geographically diverse settings with varying pollution levels requires further synthesis and validation. This narrative review synthesizes up-to-date evidence linking PM₂.₅ exposure to cause-specific mortality. We focus on characterizing dose–response curve patterns, delineating putative biological pathways including oxidative stress, inflammatory responses and endothelial dysfunction, and exploring subgroup-specific susceptibility. This work aims to reconcile inconsistencies across existing studies and generate robust evidence for targeted air-pollution mitigation strategies and clinical intervention measures."
+        ],
+        "terms": [
+          {
+            "term": "fine particulate matter",
+            "definition": "Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller."
+          },
+          {
+            "term": "generalizability",
+            "definition": "The extent to which findings apply beyond the conditions or population studied."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nAir pollution, particularly _____ (PM₂.₅), has been recognized by the World Health Organization as one of the leading global health risks, and its adverse health impacts represent a major research priority in public health.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "baseline",
+                "explanation": "This is not the expression used in this sentence. A reference state or period against which a change is assessed."
+              },
+              {
+                "id": "b",
+                "text": "fine particulate matter",
+                "explanation": "The original abstract uses this expression. Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller."
+              },
+              {
+                "id": "c",
+                "text": "sampling error",
+                "explanation": "This is not the expression used in this sentence. Error arising because a sample represents only part of a population."
+              },
+              {
+                "id": "d",
+                "text": "temporal resolution",
+                "explanation": "This is not the expression used in this sentence. The time interval or level of temporal detail represented by data."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: fine particulate matter. Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nFurthermore, the _____ of findings from geographically diverse settings with varying pollution levels requires further synthesis and validation.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "meta-analysis",
+                "explanation": "This is not the expression used in this sentence. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "b",
+                "text": "aerosol optical depth",
+                "explanation": "This is not the expression used in this sentence. A measure of the attenuation of light by aerosols through an atmospheric column."
+              },
+              {
+                "id": "c",
+                "text": "generalizability",
+                "explanation": "The original abstract uses this expression. The extent to which findings apply beyond the conditions or population studied."
+              },
+              {
+                "id": "d",
+                "text": "functional diversity",
+                "explanation": "This is not the expression used in this sentence. Variation in the traits of organisms that influence ecosystem processes."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: generalizability. The extent to which findings apply beyond the conditions or population studied. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nAir pollution, particularly fine particulate matter (PM₂.₅), has been recognized by the World Health Organization as one of the leading global health risks, and its adverse health impacts represent a major research priority in public health. Accumulating epidemiological evidence demonstrates that both long-term and short-term PM₂.₅ exposures are significantly positively associated with all-cause mortality, cardiovascular mortality, respiratory mortality, and lung cancer mortality. Nevertheless, numerous controversies and knowledge gaps persist regarding dose–response modelling, underlying biological mechanisms, and susceptibility disparities across population subgroups defined by age, sex, and pre-existing comorbidities. Furthermore, the generalizability of findings from geographically diverse settings with varying pollution levels requires further synthesis and validation. This narrative review synthesizes up-to-date evidence linking PM₂.₅ exposure to cause-specific mortality. We focus on characterizing dose–response curve patterns, delineating putative biological pathways including oxidative stress, inflammatory responses and endothelial dysfunction, and exploring subgroup-specific susceptibility. This work aims to reconcile inconsistencies across existing studies and generate robust evidence for targeted air-pollution mitigation strategies and clinical intervention measures.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-12",
+        "addedAt": "2026-11-28T20:36:55Z"
+      }
     }
   ],
   "vocabulary": [
@@ -11763,6 +12200,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-11-28T20:36:55Z",
+      "added": 3,
+      "total": 77,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 277,
+        "xmlInspected": 53,
+        "cachedSkipped": 233,
+        "unavailable": 0,
+        "ineligible": 41,
+        "duplicate": 0,
+        "insufficientTerms": 9,
+        "passes": 2
+      }
+    },
+    {
       "checkedAt": "2026-11-27T21:40:18Z",
       "added": 3,
       "total": 74,
@@ -12225,75 +12678,11 @@
         "insufficientTerms": 0,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-07T17:52:26Z",
-      "added": 3,
-      "total": 39,
-      "vocabularyAdded": 3,
-      "screening": {
-        "candidates": 264,
-        "xmlInspected": 40,
-        "cachedSkipped": 389,
-        "unavailable": 0,
-        "ineligible": 28,
-        "duplicate": 0,
-        "insufficientTerms": 9,
-        "passes": 2
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13779335",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13780445",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13781171",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13781328",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13781538",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13782059",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13782093",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13782602",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13782930",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13783132",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13784600",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
-      {
-        "pmcid": "PMC13784816",
-        "checkedAt": "2026-11-21T12:55:45Z"
-      },
       {
         "pmcid": "PMC13712740",
         "checkedAt": "2026-11-25T21:59:55Z"
@@ -12805,6 +13194,206 @@
       {
         "pmcid": "PMC13810152",
         "checkedAt": "2026-11-27T21:40:18Z"
+      },
+      {
+        "pmcid": "PMC13721432",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13726165",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13727255",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13729303",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13729312",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13734722",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13738208",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13746820",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13760033",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13763833",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13764020",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13768229",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13772896",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13779335",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13780445",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13781171",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13781328",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13781538",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13782059",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13782093",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13782602",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13782930",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13783132",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13783910",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13784600",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13784816",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13794228",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13798692",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13798965",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13799019",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13799021",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13799402",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13800630",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13802339",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13804176",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13804673",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13805855",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13807067",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13807116",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13807412",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13807585",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13808275",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13808382",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13809337",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13809407",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13810603",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13810606",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13811750",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13813076",
+        "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13813925",
+        "checkedAt": "2026-11-28T20:36:55Z"
       }
     ]
   }
