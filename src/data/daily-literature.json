@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-11-28T20:36:55Z",
-  "lastAddedAt": "2026-11-28T20:36:55Z",
+  "lastCheckedAt": "2026-11-29T20:57:21Z",
+  "lastAddedAt": "2026-11-29T20:57:21Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -11354,6 +11354,449 @@
         "publishedAt": "2026-11-12",
         "addedAt": "2026-11-28T20:36:55Z"
       }
+    },
+    {
+      "title": "Improving data practices for initiatives on biodiversity no net loss",
+      "paragraphs": [
+        "In the face of increasing biodiversity loss, global commitments have galvanized the private sector to adopt principles of environmental and social responsibility. One such principle is biodiversity no net loss (NNL), which asserts that biodiversity losses should be quantified and balanced by proportional gains through the mitigation hierarchy. However, significant challenges remain regarding the organization and standardization of high-quality data for decision-making. To identify gaps and improve data practices, we conducted a systematic mapping of literature related to NNL. In addition to general insights, we addressed three main questions: 1) What are the most frequently analyzed biomes and biodiversity targets? 2) To what extent do studies align with global biodiversity initiatives? 3) Do the studies address global data standards? We retrieved 998 publications from the Scopus bibliographic database using iterative keyword searches with a variety of parameters and combinations. 110 records were selected after scoring methods, and 94 were included after full-text exclusions. We found that few studies have focused on tropical biomes (8% of analyzed studies). Failure to specify taxonomic focus is widespread (70%). Moreover, no study addressed key biological groups such as threatened or endemic species, or critical functional groups like pollinators and seed dispersers. Evaluations of traditional knowledge were also lacking. Additionally, only one study quoted global commitments related to biodiversity. No study incorporated standardized data practices. Based on these findings, we developed nine practical recommendations for best practices related to NNL data. Our comprehensive review offers key insights for the stakeholders who set the NNL requirements for the private sector, highlighting the value of aligning their initiatives with measurable objectives and transparency, while reinforcing efforts toward biodiversity NNL.",
+        "The image presents nine key components for managing data on no net loss of biodiversity. These components are arranged in a circular sequence around the central concept \"DATA ON NO NET LOSS.\" Each component includes a title and a brief description: 1. Tropical regions: Developing specific frameworks to manage diverse tropical regions. 2. Disturbance: Adapting protocols and time frames for each type of disturbance and intervention. 3. Monitoring: Ensuring long-term monitoring, considering a clear baseline. 4. Focal Elements: Defining the focal biodiversity elements, such as species, functions, services, and habitats. 5. Feasible deliverables: Defining measurable goals for focal biodiversity elements to achieve. 6. Global goals: Adhering to global initiatives to ensure socioenvironmental goals. 7. Essential variables: Focusing on Essential Biodiversity Variables when applicable. 8. Data standards: Adopting biodiversity data standards. 9. Data principles: Adopting data principles, ensuring data sharing. These components collectively outline a structured approach to biodiversity data management aimed at achieving no net loss."
+      ],
+      "authors": "Andre Luis Acosta, Carlos Eduardo Pinto da Silva, Markus Gastauer, Nikolas Carneiro, Ronnie Alves, Letícia Guimarães, Tereza Cristina Giannini",
+      "journal": "Environmental Management",
+      "doi": "10.1007/s00267-026-02657-0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "d8b04cdfc23dbc774b4cfa35e59a37309b221adbb42806b28da0db4f0ac0661f",
+      "pmcid": "PMC13815023",
+      "publishedAt": "2026-11-27",
+      "addedAt": "2026-11-29T20:57:21Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13815023",
+        "kind": "article",
+        "title": "Improving data practices for initiatives on biodiversity no net loss",
+        "authors": "Andre Luis Acosta, Carlos Eduardo Pinto da Silva, Markus Gastauer, Nikolas Carneiro, Ronnie Alves, Letícia Guimarães, Tereza Cristina Giannini",
+        "organization": "Environmental Management",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815023/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "d8b04cdfc23dbc774b4cfa35e59a37309b221adbb42806b28da0db4f0ac0661f",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-27",
+        "doi": "10.1007/s00267-026-02657-0"
+      },
+      "lesson": {
+        "id": "literature-pmc13815023",
+        "version": 1,
+        "title": "Improving data practices for initiatives on biodiversity no net loss",
+        "subtitle": "Open-access abstract · Environmental Management · 2026-11-27",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13815023",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "In the face of increasing biodiversity loss, global commitments have galvanized the private sector to adopt principles of environmental and social responsibility. One such principle is biodiversity no net loss (NNL), which asserts that biodiversity losses should be quantified and balanced by proportional gains through the mitigation hierarchy. However, significant challenges remain regarding the organization and standardization of high-quality data for decision-making. To identify gaps and improve data practices, we conducted a systematic mapping of literature related to NNL. In addition to general insights, we addressed three main questions: 1) What are the most frequently analyzed biomes and biodiversity targets? 2) To what extent do studies align with global biodiversity initiatives? 3) Do the studies address global data standards? We retrieved 998 publications from the Scopus bibliographic database using iterative keyword searches with a variety of parameters and combinations. 110 records were selected after scoring methods, and 94 were included after full-text exclusions. We found that few studies have focused on tropical biomes (8% of analyzed studies). Failure to specify taxonomic focus is widespread (70%). Moreover, no study addressed key biological groups such as threatened or endemic species, or critical functional groups like pollinators and seed dispersers. Evaluations of traditional knowledge were also lacking. Additionally, only one study quoted global commitments related to biodiversity. No study incorporated standardized data practices. Based on these findings, we developed nine practical recommendations for best practices related to NNL data. Our comprehensive review offers key insights for the stakeholders who set the NNL requirements for the private sector, highlighting the value of aligning their initiatives with measurable objectives and transparency, while reinforcing efforts toward biodiversity NNL.",
+          "The image presents nine key components for managing data on no net loss of biodiversity. These components are arranged in a circular sequence around the central concept \"DATA ON NO NET LOSS.\" Each component includes a title and a brief description: 1. Tropical regions: Developing specific frameworks to manage diverse tropical regions. 2. Disturbance: Adapting protocols and time frames for each type of disturbance and intervention. 3. Monitoring: Ensuring long-term monitoring, considering a clear baseline. 4. Focal Elements: Defining the focal biodiversity elements, such as species, functions, services, and habitats. 5. Feasible deliverables: Defining measurable goals for focal biodiversity elements to achieve. 6. Global goals: Adhering to global initiatives to ensure socioenvironmental goals. 7. Essential variables: Focusing on Essential Biodiversity Variables when applicable. 8. Data standards: Adopting biodiversity data standards. 9. Data principles: Adopting data principles, ensuring data sharing. These components collectively outline a structured approach to biodiversity data management aimed at achieving no net loss."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "transparency",
+            "definition": "Clear documentation that enables others to understand how an estimate was produced."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nIn the face of increasing _____ loss, global commitments have galvanized the private sector to adopt principles of environmental and social responsibility.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "temporal resolution",
+                "explanation": "This is not the expression used in this sentence. The time interval or level of temporal detail represented by data."
+              },
+              {
+                "id": "b",
+                "text": "tipping point",
+                "explanation": "This is not the expression used in this sentence. A threshold beyond which a system may shift into a substantially different state."
+              },
+              {
+                "id": "c",
+                "text": "volatilisation",
+                "explanation": "This is not the expression used in this sentence. Transfer of a substance into the gaseous phase."
+              },
+              {
+                "id": "d",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nOur comprehensive review offers key insights for the stakeholders who set the NNL requirements for the private sector, highlighting the value of aligning their initiatives with measurable objectives and _____, while reinforcing efforts toward biodiversity NNL.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "nitrogen fixation",
+                "explanation": "This is not the expression used in this sentence. The conversion of molecular nitrogen into chemically reactive nitrogen compounds."
+              },
+              {
+                "id": "b",
+                "text": "carbon sink",
+                "explanation": "This is not the expression used in this sentence. A system that takes up more carbon than it releases over a specified period."
+              },
+              {
+                "id": "c",
+                "text": "monte carlo simulation",
+                "explanation": "This is not the expression used in this sentence. Repeated calculations using inputs sampled from specified probability distributions."
+              },
+              {
+                "id": "d",
+                "text": "transparency",
+                "explanation": "The original abstract uses this expression. Clear documentation that enables others to understand how an estimate was produced."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: transparency. Clear documentation that enables others to understand how an estimate was produced. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe image presents nine key components for managing data on no net loss of biodiversity. These components are arranged in a circular sequence around the central concept \"DATA ON NO NET LOSS.\" Each component includes a title and a brief description: 1. Tropical regions: Developing specific frameworks to manage diverse tropical regions. 2. Disturbance: Adapting protocols and time frames for each type of disturbance and intervention. 3. Monitoring: Ensuring long-term monitoring, considering a clear baseline. 4. Focal Elements: Defining the focal biodiversity elements, such as species, functions, services, and habitats. 5. Feasible deliverables: Defining measurable goals for focal biodiversity elements to achieve. 6. Global goals: Adhering to global initiatives to ensure socioenvironmental goals. 7. Essential variables: Focusing on Essential Biodiversity Variables when applicable. 8. Data standards: Adopting biodiversity data standards. 9. Data principles: Adopting data principles, ensuring data sharing. These components collectively outline a structured approach to biodiversity data management aimed at achieving no net loss.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-27",
+        "addedAt": "2026-11-29T20:57:21Z"
+      }
+    },
+    {
+      "title": "Distance- and Threshold-Conditioned Associations of Ecosystem Multifunctionality with Climate, Soil Moisture, and Biodiversity in Northwestern China’s Populus euphratica Forests",
+      "paragraphs": [
+        "Dryland riparian forests depend on river-derived water in arid landscapes, but the relative associations of regional climate, local soil moisture, and biodiversity with ecosystem multifunctionality (EMF) remain uncertain. We analysed data from 516 plots in Populus euphratica forests across northwestern China. EMF was quantified from eight vegetation and soil attributes using averaging and multi-threshold approaches. We combined species richness, Rao’s quadratic entropy, community-weighted trait axes, climate principal components, and soil principal components in mixed-effects models, hierarchical partitioning and partial least-squares path models. EMF declined from near- to far-riparian plots, whereas soil water content did not differ significantly among distance bands. Hydroclimatic stress was negatively associated with EMF, especially in far-riparian plots and at higher thresholds, while soil moisture was positively associated mainly at low-to-intermediate thresholds. The relative explanatory contributions of biodiversity varied across riparian positions and predefined functional thresholds: RaoQ contributed most near rivers at lower thresholds, species richness was more important at intermediate and far positions, and community-weighted traits became prominent under selected high-threshold conditions. Species richness and community-weighted trait axes also changed with riparian distance, whereas RaoQ was comparatively stable. In the PLS-PMs, modelled direct abiotic associations were generally stronger than indirect associations involving biodiversity. Given the observational study design and correlational analyses, these findings indicate context-dependent associations among climate, soil moisture, biodiversity and ecosystem multifunctionality rather than causal relationships."
+      ],
+      "authors": "Jie Wang, Lijun Zhu, Houji Liu, Zhikun Yang, Juntuan Zhai, Yongfu Chai, Zhijun Li",
+      "journal": "Plants",
+      "doi": "10.3390/plants15223512",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "65c73c2f370dc92158635874a4d7d390dbc1650b6c6629ebe9735ce98df30fc1",
+      "pmcid": "PMC13807950",
+      "publishedAt": "2026-11-11",
+      "addedAt": "2026-11-29T20:57:21Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13807950",
+        "kind": "article",
+        "title": "Distance- and Threshold-Conditioned Associations of Ecosystem Multifunctionality with Climate, Soil Moisture, and Biodiversity in Northwestern China’s Populus euphratica Forests",
+        "authors": "Jie Wang, Lijun Zhu, Houji Liu, Zhikun Yang, Juntuan Zhai, Yongfu Chai, Zhijun Li",
+        "organization": "Plants",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807950/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "65c73c2f370dc92158635874a4d7d390dbc1650b6c6629ebe9735ce98df30fc1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-11",
+        "doi": "10.3390/plants15223512"
+      },
+      "lesson": {
+        "id": "literature-pmc13807950",
+        "version": 1,
+        "title": "Distance- and Threshold-Conditioned Associations of Ecosystem Multifunctionality with Climate, Soil Moisture, and Biodiversity in Northwestern China’s Populus euphratica Forests",
+        "subtitle": "Open-access abstract · Plants · 2026-11-11",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13807950",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Dryland riparian forests depend on river-derived water in arid landscapes, but the relative associations of regional climate, local soil moisture, and biodiversity with ecosystem multifunctionality (EMF) remain uncertain. We analysed data from 516 plots in Populus euphratica forests across northwestern China. EMF was quantified from eight vegetation and soil attributes using averaging and multi-threshold approaches. We combined species richness, Rao’s quadratic entropy, community-weighted trait axes, climate principal components, and soil principal components in mixed-effects models, hierarchical partitioning and partial least-squares path models. EMF declined from near- to far-riparian plots, whereas soil water content did not differ significantly among distance bands. Hydroclimatic stress was negatively associated with EMF, especially in far-riparian plots and at higher thresholds, while soil moisture was positively associated mainly at low-to-intermediate thresholds. The relative explanatory contributions of biodiversity varied across riparian positions and predefined functional thresholds: RaoQ contributed most near rivers at lower thresholds, species richness was more important at intermediate and far positions, and community-weighted traits became prominent under selected high-threshold conditions. Species richness and community-weighted trait axes also changed with riparian distance, whereas RaoQ was comparatively stable. In the PLS-PMs, modelled direct abiotic associations were generally stronger than indirect associations involving biodiversity. Given the observational study design and correlational analyses, these findings indicate context-dependent associations among climate, soil moisture, biodiversity and ecosystem multifunctionality rather than causal relationships."
+        ],
+        "terms": [
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "soil moisture",
+            "definition": "The amount of water held in soil under specified measurement conditions."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nWe combined _____, Rao’s quadratic entropy, community-weighted trait axes, climate principal components, and soil principal components in mixed-effects models, hierarchical partitioning and partial least-squares path models.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "carbon dioxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+              },
+              {
+                "id": "b",
+                "text": "extrapolation",
+                "explanation": "This is not the expression used in this sentence. Estimating values beyond the range covered by the available observations."
+              },
+              {
+                "id": "c",
+                "text": "fine particulate matter",
+                "explanation": "This is not the expression used in this sentence. Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller."
+              },
+              {
+                "id": "d",
+                "text": "species richness",
+                "explanation": "The original abstract uses this expression. The number of different species present in a defined area or sample."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: species richness. The number of different species present in a defined area or sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nDryland riparian forests depend on river-derived water in arid landscapes, but the relative associations of regional climate, local _____, and biodiversity with ecosystem multifunctionality (EMF) remain uncertain.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "time series",
+                "explanation": "This is not the expression used in this sentence. An ordered sequence of estimates or observations over time."
+              },
+              {
+                "id": "b",
+                "text": "soil moisture",
+                "explanation": "The original abstract uses this expression. The amount of water held in soil under specified measurement conditions."
+              },
+              {
+                "id": "c",
+                "text": "habitat fragmentation",
+                "explanation": "This is not the expression used in this sentence. The division of a continuous habitat into smaller, more isolated patches."
+              },
+              {
+                "id": "d",
+                "text": "carbon content",
+                "explanation": "This is not the expression used in this sentence. The amount or fraction of carbon in a material such as fuel."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: soil moisture. The amount of water held in soil under specified measurement conditions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nDryland riparian forests depend on river-derived water in arid landscapes, but the relative associations of regional climate, local soil moisture, and biodiversity with ecosystem multifunctionality (EMF) remain uncertain. We analysed data from 516 plots in Populus euphratica forests across northwestern China. EMF was quantified from eight vegetation and soil attributes using averaging and multi-threshold approaches. We combined species richness, Rao’s quadratic entropy, community-weighted trait axes, climate principal components, and soil principal components in mixed-effects models, hierarchical partitioning and partial least-squares path models. EMF declined from near- to far-riparian plots, whereas soil water content did not differ significantly among distance bands. Hydroclimatic stress was negatively associated with EMF, especially in far-riparian plots and at higher thresholds, while soil moisture was positively associated mainly at low-to-intermediate thresholds. The relative explanatory contributions of biodiversity varied across riparian positions and predefined functional thresholds: RaoQ contributed most near rivers at lower thresholds, species richness was more important at intermediate and far positions, and community-weighted traits became prominent under selected high-threshold conditions. Species richness and community-weighted trait axes also changed with riparian distance, whereas RaoQ was comparatively stable. In the PLS-PMs, modelled direct abiotic associations were generally stronger than indirect associations involving biodiversity. Given the observational study design and correlational analyses, these findings indicate context-dependent associations among climate, soil moisture, biodiversity and ecosystem multifunctionality rather than causal relationships.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-11",
+        "addedAt": "2026-11-29T20:57:21Z"
+      }
+    },
+    {
+      "title": "The debt burden of tropical cyclones and climate change",
+      "paragraphs": [
+        "Meeting global climate mitigation and adaptation goals is expected to require trillions of dollars annually by 2035, yet many countries face constraints in accessing capital necessary to achieve these goals. We estimate the long-run economic effects of exposure to tropical cyclones and long-term warming on countries’ sovereign debt burdens and access to finance. We find that tropical cyclones contribute ∼20% of the debt burden among cyclone-exposed countries, while Gross Domestic Product (GDP) levels are ∼12% lower due to combined cyclone and temperature impacts across all countries. These impacts translate into higher credit risks and borrowing costs for the hottest countries, placing greater financial constraints on countries that are least responsible for climate change yet highly exposed to climate risks.",
+        "Addressing climate change through mitigation and adaptation is expected to require more than $6 trillion in global investment annually by 2035. Yet many countries face significant barriers to accessing this finance, including low or absent credit ratings, large debt burdens, and high borrowing costs. Climate change may further amplify these barriers, creating a “vicious cycle” in which mounting economic losses reduce the capacity of countries to invest in adaptation and mitigation. We provide evidence that the cost and availability of capital for many countries have already been shaped by both historical exposure to naturally-occurring tropical cyclones (TCs) and anthropogenic warming. Our empirical estimates suggest that, on average across TC-exposed countries, 20% of debt-to-GDP ratios are attributable to TCs from 1980 to 2019. Across all countries, GDP levels are on average 12% lower due to the combined impacts of baseline naturally-occurring TCs and anthropogenic warming. In a separate correlational machine-learning analysis, we estimate that these macroeconomic impacts are associated with an increased likelihood of hotter countries receiving credit ratings below investment grade (<BBB–), as well as persistent credit risk premiums of at least 1 basis point in 64 countries and 5 basis points in highly exposed countries. We provide estimates for 181 countries, including many TC-affected and/or hot countries that do not have bond yield data. Future increases in temperature and TC activity may further worsen sovereign credit conditions, potentially undermining climate resilience and long-run development prospects."
+      ],
+      "authors": "June Choi, Renzhi Jing, Christopher W. Callahan, Marshall Burke, Noah S. Diffenbaugh",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2603924123",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "b8f29955b5178cde5c2d1564507e2b6c4bd328aa55ede9275084c9fa4e4bc8a4",
+      "pmcid": "PMC13798080",
+      "publishedAt": "2026-11-17",
+      "addedAt": "2026-11-29T20:57:21Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13798080",
+        "kind": "article",
+        "title": "The debt burden of tropical cyclones and climate change",
+        "authors": "June Choi, Renzhi Jing, Christopher W. Callahan, Marshall Burke, Noah S. Diffenbaugh",
+        "organization": "Proceedings of the National Academy of Sciences of the United States of America",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13798080/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "b8f29955b5178cde5c2d1564507e2b6c4bd328aa55ede9275084c9fa4e4bc8a4",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-17",
+        "doi": "10.1073/pnas.2603924123"
+      },
+      "lesson": {
+        "id": "literature-pmc13798080",
+        "version": 1,
+        "title": "The debt burden of tropical cyclones and climate change",
+        "subtitle": "Open-access abstract · Proceedings of the National Academy of Sciences of the United States of America · 2026-11-17",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13798080",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Meeting global climate mitigation and adaptation goals is expected to require trillions of dollars annually by 2035, yet many countries face constraints in accessing capital necessary to achieve these goals. We estimate the long-run economic effects of exposure to tropical cyclones and long-term warming on countries’ sovereign debt burdens and access to finance. We find that tropical cyclones contribute ∼20% of the debt burden among cyclone-exposed countries, while Gross Domestic Product (GDP) levels are ∼12% lower due to combined cyclone and temperature impacts across all countries. These impacts translate into higher credit risks and borrowing costs for the hottest countries, placing greater financial constraints on countries that are least responsible for climate change yet highly exposed to climate risks.",
+          "Addressing climate change through mitigation and adaptation is expected to require more than $6 trillion in global investment annually by 2035. Yet many countries face significant barriers to accessing this finance, including low or absent credit ratings, large debt burdens, and high borrowing costs. Climate change may further amplify these barriers, creating a “vicious cycle” in which mounting economic losses reduce the capacity of countries to invest in adaptation and mitigation. We provide evidence that the cost and availability of capital for many countries have already been shaped by both historical exposure to naturally-occurring tropical cyclones (TCs) and anthropogenic warming. Our empirical estimates suggest that, on average across TC-exposed countries, 20% of debt-to-GDP ratios are attributable to TCs from 1980 to 2019. Across all countries, GDP levels are on average 12% lower due to the combined impacts of baseline naturally-occurring TCs and anthropogenic warming. In a separate correlational machine-learning analysis, we estimate that these macroeconomic impacts are associated with an increased likelihood of hotter countries receiving credit ratings below investment grade (<BBB–), as well as persistent credit risk premiums of at least 1 basis point in 64 countries and 5 basis points in highly exposed countries. We provide estimates for 181 countries, including many TC-affected and/or hot countries that do not have bond yield data. Future increases in temperature and TC activity may further worsen sovereign credit conditions, potentially undermining climate resilience and long-run development prospects."
+        ],
+        "terms": [
+          {
+            "term": "climate mitigation",
+            "definition": "Actions that reduce greenhouse-gas sources or enhance their sinks."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nMeeting global _____ and adaptation goals is expected to require trillions of dollars annually by 2035, yet many countries face constraints in accessing capital necessary to achieve these goals.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "quality assurance",
+                "explanation": "This is not the expression used in this sentence. Planned review activities used to assess whether quality objectives are being met."
+              },
+              {
+                "id": "b",
+                "text": "tipping point",
+                "explanation": "This is not the expression used in this sentence. A threshold beyond which a system may shift into a substantially different state."
+              },
+              {
+                "id": "c",
+                "text": "climate mitigation",
+                "explanation": "The original abstract uses this expression. Actions that reduce greenhouse-gas sources or enhance their sinks."
+              },
+              {
+                "id": "d",
+                "text": "regression analysis",
+                "explanation": "This is not the expression used in this sentence. Statistical modeling of the relationship between a response and explanatory variables."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: climate mitigation. Actions that reduce greenhouse-gas sources or enhance their sinks. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nAcross all countries, GDP levels are on average 12% lower due to the combined impacts of _____ naturally-occurring TCs and anthropogenic warming.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "precision",
+                "explanation": "This is not the expression used in this sentence. Agreement among repeated measurements or estimates."
+              },
+              {
+                "id": "b",
+                "text": "uncertainty",
+                "explanation": "This is not the expression used in this sentence. Incomplete knowledge about the true value of a quantity."
+              },
+              {
+                "id": "c",
+                "text": "baseline",
+                "explanation": "The original abstract uses this expression. A reference state or period against which a change is assessed."
+              },
+              {
+                "id": "d",
+                "text": "life cycle assessment",
+                "explanation": "This is not the expression used in this sentence. A method for evaluating environmental impacts across defined stages of a product or service's life."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: baseline. A reference state or period against which a change is assessed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nAddressing climate change through mitigation and adaptation is expected to require more than $6 trillion in global investment annually by 2035. Yet many countries face significant barriers to accessing this finance, including low or absent credit ratings, large debt burdens, and high borrowing costs. Climate change may further amplify these barriers, creating a “vicious cycle” in which mounting economic losses reduce the capacity of countries to invest in adaptation and mitigation. We provide evidence that the cost and availability of capital for many countries have already been shaped by both historical exposure to naturally-occurring tropical cyclones (TCs) and anthropogenic warming. Our empirical estimates suggest that, on average across TC-exposed countries, 20% of debt-to-GDP ratios are attributable to TCs from 1980 to 2019. Across all countries, GDP levels are on average 12% lower due to the combined impacts of baseline naturally-occurring TCs and anthropogenic warming. In a separate correlational machine-learning analysis, we estimate that these macroeconomic impacts are associated with an increased likelihood of hotter countries receiving credit ratings below investment grade (<BBB–), as well as persistent credit risk premiums of at least 1 basis point in 64 countries and 5 basis points in highly exposed countries. We provide estimates for 181 countries, including many TC-affected and/or hot countries that do not have bond yield data. Future increases in temperature and TC activity may further worsen sovereign credit conditions, potentially undermining climate resilience and long-run development prospects.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-17",
+        "addedAt": "2026-11-29T20:57:21Z"
+      }
     }
   ],
   "vocabulary": [
@@ -12196,9 +12639,46 @@
       "evidence": "However, reduced torpor use may also elevate predation risk, highlighting an important ecological trade-off.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-c2a017487bad07af2de3",
+      "term": "climate mitigation",
+      "meaning": "Actions that reduce greenhouse-gas sources or enhance their sinks.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "Meeting global climate mitigation and adaptation goals is expected to require trillions of dollars annually by 2035, yet many countries face constraints in accessing capital necessary to achieve these goals.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13798080",
+      "location": "Abstract · paragraph 1",
+      "evidence": "Meeting global climate mitigation and adaptation goals is expected to require trillions of dollars annually by 2035, yet many countries face constraints in accessing capital necessary to achieve these goals.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-11-29T20:57:21Z",
+      "added": 3,
+      "total": 80,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 279,
+        "xmlInspected": 43,
+        "cachedSkipped": 376,
+        "unavailable": 0,
+        "ineligible": 21,
+        "duplicate": 0,
+        "insufficientTerms": 19,
+        "passes": 2
+      }
+    },
     {
       "checkedAt": "2026-11-28T20:36:55Z",
       "added": 3,
@@ -12660,22 +13140,6 @@
         "ineligible": 3,
         "duplicate": 0,
         "insufficientTerms": 2,
-        "passes": 1
-      }
-    },
-    {
-      "checkedAt": "2026-11-08T18:06:59Z",
-      "added": 0,
-      "total": 39,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 264,
-        "xmlInspected": 1,
-        "cachedSkipped": 217,
-        "unavailable": 0,
-        "ineligible": 1,
-        "duplicate": 0,
-        "insufficientTerms": 0,
         "passes": 1
       }
     }
@@ -13394,6 +13858,166 @@
       {
         "pmcid": "PMC13813925",
         "checkedAt": "2026-11-28T20:36:55Z"
+      },
+      {
+        "pmcid": "PMC13735441",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13741482",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13752485",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13753433",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13754002",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13755521",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13760045",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13761542",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13766564",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13769278",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13777276",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13777993",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13793555",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13799078",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13800078",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13800303",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13800720",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13801123",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13802120",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13804445",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13804904",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13806023",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13806531",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13807598",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13807879",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13808646",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13808850",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13809099",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13809115",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13811784",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13812125",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13812141",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13812334",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13812537",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13813022",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13813953",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13814136",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13814532",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13814971",
+        "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13815297",
+        "checkedAt": "2026-11-29T20:57:21Z"
       }
     ]
   }
