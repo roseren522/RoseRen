@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-11-29T20:57:21Z",
-  "lastAddedAt": "2026-11-29T20:57:21Z",
+  "lastCheckedAt": "2026-12-04T05:35:36Z",
+  "lastAddedAt": "2026-12-04T05:35:36Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -11797,6 +11797,443 @@
         "publishedAt": "2026-11-17",
         "addedAt": "2026-11-29T20:57:21Z"
       }
+    },
+    {
+      "title": "GPL-DETR: A novel framework for ship detection in complex optical remote sensing images",
+      "paragraphs": [
+        "Aiming at the key problems of inaccurate edge recognition, poor multiscale feature representation, and low small target detection accuracy in ship detection of low-resolution optical remote sensing images under complex sea-land environments, this study proposes a novel enhanced real-time DETR framework named GPL-DETR. We designed three novel functional modules for the characteristics of maritime ship targets and integrated them into the baseline: First, the Global Edge Information Transfer (GEIT) module fuses multi-scale edge information into the backbone network’s multiscale features, enhancing the model’s perception of ship target contours and solving the problem of edge detail loss in remote sensing images. Different from existing trainable Sobel‑based edge branches, GEIT further introduces contour‑aware auxiliary loss to constrain edge feature learning toward ship‑specific contours, rather than generic image edges. Second, the Parallel Atrous Convolution Attention Pyramid Network (PAC-APN) module is embedded into the intra-scale feature interaction mechanism, using parallel atrous convolution with channel‑gated feature recalibration to avoid redundant feature response, to deeply extract local and contextual information, improving the model’s representation capability for complex ship target patterns; Third， the Small Target Feature Enhancement Network (STFEM) module optimizes the feature fusion strategy for small targets, using Scale-Permuted Depthwise Convolution (SPDConv) and improved CSP-Light OmniKernel to enhance the extraction and identification ability of small ship target features, reducing missed and false detections. Experimental results show that on the HRSC2016 dataset, compared with RT-DETR, GPL-DETR improves precision, recall, mAP@50, and mAP@50:95 by 7.0%, 9.3%, 10.5%, and 7.4% respectively; on the DOTA-v1.5 dataset, the small target mAP@50 is improved by 9.2%, which fully verifies the model’s effectiveness and generalization. Ablation experiments confirm the independent contribution and synergistic effect of each module, and targeted scenario analysis shows that GPL-DETR has obvious advantages in edge detection, sparse detection, and small target detection scenarios of optical remote sensing ship images. The proposed GPL-DETR provides a robust and accurate technical solution for ship detection in complex remote sensing scenarios, and can be extended to other remote sensing small target detection tasks, with important practical value for maritime monitoring, maritime security and environmental monitoring."
+      ],
+      "authors": "Qichang Zhao, Yiquan Wu, Aidi Chen, Dandan Zhi",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0363835",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "6769a9dabc4fe49fb6299139e750b1f980f99c8c815d378f14b453b25102d96e",
+      "pmcid": "PMC13822995",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-04T05:35:36Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13822995",
+        "kind": "article",
+        "title": "GPL-DETR: A novel framework for ship detection in complex optical remote sensing images",
+        "authors": "Qichang Zhao, Yiquan Wu, Aidi Chen, Dandan Zhi",
+        "organization": "PLOS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13822995/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "6769a9dabc4fe49fb6299139e750b1f980f99c8c815d378f14b453b25102d96e",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-01",
+        "doi": "10.1371/journal.pone.0363835"
+      },
+      "lesson": {
+        "id": "literature-pmc13822995",
+        "version": 1,
+        "title": "GPL-DETR: A novel framework for ship detection in complex optical remote sensing images",
+        "subtitle": "Open-access abstract · PLOS One · 2026-12-01",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13822995",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Aiming at the key problems of inaccurate edge recognition, poor multiscale feature representation, and low small target detection accuracy in ship detection of low-resolution optical remote sensing images under complex sea-land environments, this study proposes a novel enhanced real-time DETR framework named GPL-DETR. We designed three novel functional modules for the characteristics of maritime ship targets and integrated them into the baseline: First, the Global Edge Information Transfer (GEIT) module fuses multi-scale edge information into the backbone network’s multiscale features, enhancing the model’s perception of ship target contours and solving the problem of edge detail loss in remote sensing images. Different from existing trainable Sobel‑based edge branches, GEIT further introduces contour‑aware auxiliary loss to constrain edge feature learning toward ship‑specific contours, rather than generic image edges. Second, the Parallel Atrous Convolution Attention Pyramid Network (PAC-APN) module is embedded into the intra-scale feature interaction mechanism, using parallel atrous convolution with channel‑gated feature recalibration to avoid redundant feature response, to deeply extract local and contextual information, improving the model’s representation capability for complex ship target patterns; Third， the Small Target Feature Enhancement Network (STFEM) module optimizes the feature fusion strategy for small targets, using Scale-Permuted Depthwise Convolution (SPDConv) and improved CSP-Light OmniKernel to enhance the extraction and identification ability of small ship target features, reducing missed and false detections. Experimental results show that on the HRSC2016 dataset, compared with RT-DETR, GPL-DETR improves precision, recall, mAP@50, and mAP@50:95 by 7.0%, 9.3%, 10.5%, and 7.4% respectively; on the DOTA-v1.5 dataset, the small target mAP@50 is improved by 9.2%, which fully verifies the model’s effectiveness and generalization. Ablation experiments confirm the independent contribution and synergistic effect of each module, and targeted scenario analysis shows that GPL-DETR has obvious advantages in edge detection, sparse detection, and small target detection scenarios of optical remote sensing ship images. The proposed GPL-DETR provides a robust and accurate technical solution for ship detection in complex remote sensing scenarios, and can be extended to other remote sensing small target detection tasks, with important practical value for maritime monitoring, maritime security and environmental monitoring."
+        ],
+        "terms": [
+          {
+            "term": "remote sensing",
+            "definition": "Obtaining information about a target without direct contact, commonly using satellite or airborne sensors."
+          },
+          {
+            "term": "precision",
+            "definition": "Agreement among repeated measurements or estimates."
+          },
+          {
+            "term": "accuracy",
+            "definition": "The extent to which an estimate avoids systematic departure from the true value."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nAiming at the key problems of inaccurate edge recognition, poor multiscale feature representation, and low small target detection accuracy in ship detection of low-resolution optical _____ images under complex sea-land environments, this study proposes a novel enhanced real-time DETR framework named GPL-DETR.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "remote sensing",
+                "explanation": "The original abstract uses this expression. Obtaining information about a target without direct contact, commonly using satellite or airborne sensors."
+              },
+              {
+                "id": "b",
+                "text": "quality objectives",
+                "explanation": "This is not the expression used in this sentence. Explicit requirements for the quality and usefulness of collected data."
+              },
+              {
+                "id": "c",
+                "text": "ecosystem services",
+                "explanation": "This is not the expression used in this sentence. Benefits people obtain from ecosystems, such as water regulation and food provision."
+              },
+              {
+                "id": "d",
+                "text": "confounding",
+                "explanation": "This is not the expression used in this sentence. A distortion in an estimated association caused by a factor related to both the exposure and the outcome."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: remote sensing. Obtaining information about a target without direct contact, commonly using satellite or airborne sensors. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nExperimental results show that on the HRSC2016 dataset, compared with RT-DETR, GPL-DETR improves _____, recall, mAP@50, and mAP@50:95 by 7.0%, 9.3%, 10.5%, and 7.4% respectively; on the DOTA-v1.5 dataset, the small target mAP@50 is improved by 9.2%, which fully verifies the model’s effectiveness and generalization.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "measurement campaigns",
+                "explanation": "This is not the expression used in this sentence. Organised periods of measurements designed to collect new observations."
+              },
+              {
+                "id": "b",
+                "text": "covariance",
+                "explanation": "This is not the expression used in this sentence. A measure of how two quantities depart from their means together."
+              },
+              {
+                "id": "c",
+                "text": "precision",
+                "explanation": "The original abstract uses this expression. Agreement among repeated measurements or estimates."
+              },
+              {
+                "id": "d",
+                "text": "model evaluation",
+                "explanation": "This is not the expression used in this sentence. Assessing model outputs against relevant observations or other evidence."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: precision. Agreement among repeated measurements or estimates. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nAiming at the key problems of inaccurate edge recognition, poor multiscale feature representation, and low small target detection accuracy in ship detection of low-resolution optical remote sensing images under complex sea-land environments, this study proposes a novel enhanced real-time DETR framework named GPL-DETR. We designed three novel functional modules for the characteristics of maritime ship targets and integrated them into the baseline: First, the Global Edge Information Transfer (GEIT) module fuses multi-scale edge information into the backbone network’s multiscale features, enhancing the model’s perception of ship target contours and solving the problem of edge detail loss in remote sensing images. Different from existing trainable Sobel‑based edge branches, GEIT further introduces contour‑aware auxiliary loss to constrain edge feature learning toward ship‑specific contours, rather than generic image edges. Second, the Parallel Atrous Convolution Attention Pyramid Network (PAC-APN) module is embedded into the intra-scale feature interaction mechanism, using parallel atrous convolution with channel‑gated feature recalibration to avoid redundant feature response, to deeply extract local and contextual information, improving the model’s representation capability for complex ship target patterns; Third， the Small Target Feature Enhancement Network (STFEM) module optimizes the feature fusion strategy for small targets, using Scale-Permuted Depthwise Convolution (SPDConv) and improved CSP-Light OmniKernel to enhance the extraction and identification ability of small ship target features, reducing missed and false detections. Experimental results show that on the HRSC2016 dataset, compared with RT-DETR, GPL-DETR improves precision, recall, mAP@50, and mAP@50:95 by 7.0%, 9.3%, 10.5%, and 7.4% respectively; on the DOTA-v1.5 dataset, the small target mAP@50 is improved by 9.2%, which fully verifies the model’s effectiveness and generalization. Ablation experiments confirm the independent contribution and synergistic effect of each module, and targeted scenario analysis shows that GPL-DETR has obvious advantages in edge detection, sparse detection, and small target detection scenarios of optical remote sensing ship images. The proposed GPL-DETR provides a robust and accurate technical solution for ship detection in complex remote sensing scenarios, and can be extended to other remote sensing small target detection tasks, with important practical value for maritime monitoring, maritime security and environmental monitoring.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-01",
+        "addedAt": "2026-12-04T05:35:36Z"
+      }
+    },
+    {
+      "title": "Occurrence and temporal variability of micropollutants during 2024 in a southern Brazilian watershed",
+      "paragraphs": [
+        "Surface water pollution by micropollutants derived from agricultural and urban activities is a growing concern for the environment and human health. This study evaluated surface water quality and the occurrence of micropollutants in a small watershed located in southern Brazil. Samples were collected at four strategic points within the basin, with physicochemical and microbiological analyses performed during four sampling campaigns, and analyses of pesticides, pharmaceuticals, geochemical elements (Ca, Cu, Fe, K, Mg, Mn and Zn), and suspected plastic particles conducted twice per season (eight sampling campaigns) throughout 2024. Eighteen pesticide active ingredients were detected, including 2,4-D, imidacloprid, tebuconazole, and carbendazim, with concentration patterns consistent with agricultural uses and compound persistence. Among the pharmaceuticals, albendazole may reflect the influence of human and livestock consumption, while caffeine concentrations varied with hydrological conditions, suggesting the influence of intermittent anthropogenic inputs. The presence of geochemical elements (Ca, Cu, Fe, K, Mg) may reflect contributions from natural geological sources and anthropogenic activities, including agricultural practices. Suspected plastic particles reached their highest abundance during spring, with a predominance of small fibers (< 5 mm), particularly black, blue, and white particles. Multivariate analysis revealed that temporal variation among the sampling periods in 2024 explained more than 50% of the data variability. These results demonstrate the occurrence of multiple classes of micropollutants in the Guarda Mor River and highlight the importance of continued monitoring across different hydrological and temporal conditions to better characterize contaminant occurrence and support effective watershed management."
+      ],
+      "authors": "Gabriela Dias Dezorzi, Silvana Isabel Schneider, Luana dos Santos Peçanha, Allan Augusto Kokkonen, Franciele Fátima Machado, Marlon de Castro Vasconcelos, Grasiela Lopes Leães Pinho, Gustavo Brunetto, Jean Paolo Gomes Minella, Renato Zanella, Osmar Damian Prestes, Barbara Clasen",
+      "journal": "Environmental Monitoring and Assessment",
+      "doi": "10.1007/s10661-026-16208-x",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "ba3893ecab3261f6c891b1c27e51307d55d1ca72674a3f00eaabb508d45baf5e",
+      "pmcid": "PMC13820184",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-04T05:35:36Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13820184",
+        "kind": "article",
+        "title": "Occurrence and temporal variability of micropollutants during 2024 in a southern Brazilian watershed",
+        "authors": "Gabriela Dias Dezorzi, Silvana Isabel Schneider, Luana dos Santos Peçanha, Allan Augusto Kokkonen, Franciele Fátima Machado, Marlon de Castro Vasconcelos, Grasiela Lopes Leães Pinho, Gustavo Brunetto, Jean Paolo Gomes Minella, Renato Zanella, Osmar Damian Prestes, Barbara Clasen",
+        "organization": "Environmental Monitoring and Assessment",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820184/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "ba3893ecab3261f6c891b1c27e51307d55d1ca72674a3f00eaabb508d45baf5e",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-01",
+        "doi": "10.1007/s10661-026-16208-x"
+      },
+      "lesson": {
+        "id": "literature-pmc13820184",
+        "version": 1,
+        "title": "Occurrence and temporal variability of micropollutants during 2024 in a southern Brazilian watershed",
+        "subtitle": "Open-access abstract · Environmental Monitoring and Assessment · 2026-12-01",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13820184",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Surface water pollution by micropollutants derived from agricultural and urban activities is a growing concern for the environment and human health. This study evaluated surface water quality and the occurrence of micropollutants in a small watershed located in southern Brazil. Samples were collected at four strategic points within the basin, with physicochemical and microbiological analyses performed during four sampling campaigns, and analyses of pesticides, pharmaceuticals, geochemical elements (Ca, Cu, Fe, K, Mg, Mn and Zn), and suspected plastic particles conducted twice per season (eight sampling campaigns) throughout 2024. Eighteen pesticide active ingredients were detected, including 2,4-D, imidacloprid, tebuconazole, and carbendazim, with concentration patterns consistent with agricultural uses and compound persistence. Among the pharmaceuticals, albendazole may reflect the influence of human and livestock consumption, while caffeine concentrations varied with hydrological conditions, suggesting the influence of intermittent anthropogenic inputs. The presence of geochemical elements (Ca, Cu, Fe, K, Mg) may reflect contributions from natural geological sources and anthropogenic activities, including agricultural practices. Suspected plastic particles reached their highest abundance during spring, with a predominance of small fibers (< 5 mm), particularly black, blue, and white particles. Multivariate analysis revealed that temporal variation among the sampling periods in 2024 explained more than 50% of the data variability. These results demonstrate the occurrence of multiple classes of micropollutants in the Guarda Mor River and highlight the importance of continued monitoring across different hydrological and temporal conditions to better characterize contaminant occurrence and support effective watershed management."
+        ],
+        "terms": [
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          },
+          {
+            "term": "watershed",
+            "definition": "An area of land that drains water toward a common outlet."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nMultivariate analysis revealed that temporal variation among the sampling periods in 2024 explained more than 50% of the data _____.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "bioavailability",
+                "explanation": "This is not the expression used in this sentence. The extent to which a substance is available for uptake or biological action under specified conditions."
+              },
+              {
+                "id": "b",
+                "text": "watershed",
+                "explanation": "This is not the expression used in this sentence. An area of land that drains water toward a common outlet."
+              },
+              {
+                "id": "c",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "d",
+                "text": "leaching",
+                "explanation": "This is not the expression used in this sentence. Movement of dissolved material through soil with draining water."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis study evaluated surface water quality and the occurrence of micropollutants in a small _____ located in southern Brazil.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "confounding",
+                "explanation": "This is not the expression used in this sentence. A distortion in an estimated association caused by a factor related to both the exposure and the outcome."
+              },
+              {
+                "id": "b",
+                "text": "carbon sequestration",
+                "explanation": "This is not the expression used in this sentence. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "c",
+                "text": "watershed",
+                "explanation": "The original abstract uses this expression. An area of land that drains water toward a common outlet."
+              },
+              {
+                "id": "d",
+                "text": "microplastics",
+                "explanation": "This is not the expression used in this sentence. Small plastic particles, commonly defined as being less than five millimetres in size."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: watershed. An area of land that drains water toward a common outlet. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nSurface water pollution by micropollutants derived from agricultural and urban activities is a growing concern for the environment and human health. This study evaluated surface water quality and the occurrence of micropollutants in a small watershed located in southern Brazil. Samples were collected at four strategic points within the basin, with physicochemical and microbiological analyses performed during four sampling campaigns, and analyses of pesticides, pharmaceuticals, geochemical elements (Ca, Cu, Fe, K, Mg, Mn and Zn), and suspected plastic particles conducted twice per season (eight sampling campaigns) throughout 2024. Eighteen pesticide active ingredients were detected, including 2,4-D, imidacloprid, tebuconazole, and carbendazim, with concentration patterns consistent with agricultural uses and compound persistence. Among the pharmaceuticals, albendazole may reflect the influence of human and livestock consumption, while caffeine concentrations varied with hydrological conditions, suggesting the influence of intermittent anthropogenic inputs. The presence of geochemical elements (Ca, Cu, Fe, K, Mg) may reflect contributions from natural geological sources and anthropogenic activities, including agricultural practices. Suspected plastic particles reached their highest abundance during spring, with a predominance of small fibers (< 5 mm), particularly black, blue, and white particles. Multivariate analysis revealed that temporal variation among the sampling periods in 2024 explained more than 50% of the data variability. These results demonstrate the occurrence of multiple classes of micropollutants in the Guarda Mor River and highlight the importance of continued monitoring across different hydrological and temporal conditions to better characterize contaminant occurrence and support effective watershed management.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-01",
+        "addedAt": "2026-12-04T05:35:36Z"
+      }
+    },
+    {
+      "title": "Spatial Prioritization for Balancing Multi‐Taxa Biodiversity, Manageable Carbon, and Water Yield Toward China's 30 by 30 Conservation Targets",
+      "paragraphs": [
+        "Expanding protected areas to meet the “30 by 30” target requires balancing biodiversity representation with Nature's Contributions to People, yet the consequences of integrating diverse taxa and conservation objectives remain insufficiently resolved at national scales. Here, a minimum‐shortfall framework integrates comprehensive multi‐taxa distribution data with manageable carbon and water yield across China. Retaining existing protected areas, a 30% total land‐area budget meets representation targets for 67.47% of species, retaining 54.51% of manageable carbon and 40.78% of water yield. Additional conservation priorities concentrate in the Hengduan Mountains, the Hainan Mountains, and Guangdong–Guangxi Hills. Spatial trade‐off analysis reveals that integrating carbon and water goals shifts these priorities toward northeastern forests and humid southern regions, respectively. At this budget, reducing carbon priority increases widespread‐species target attainment and water‐yield retention, whereas reducing water priority decreases both. Under biodiversity‐only prioritization, reducing plant priority also lowers insect attainment, whereas reducing vertebrate or insect priority increases attainment in the other groups. Cost‐layer sensitivity analysis demonstrates that compared to area‐based costs, incorporating human footprint costs retains more carbon but yields lower widespread‐species target attainment. These findings identify critical trade‐offs among biodiversity conservation, carbon retention, and water yield, guiding China's protected‐area expansion toward the “30 by 30” goal."
+      ],
+      "authors": "Huizhong Fan, Ziyan Liao, Binhao Hao, Yongjun Zhang, Yibo Hu, Gexia Qiao, Youhua Chen, Fuwen Wei",
+      "journal": "Advanced Science",
+      "doi": "10.1002/advs.202521077",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "605eb86f8b709552c2ab00e3d8ff5977a775c810bd143062acab07e34c7a2300",
+      "pmcid": "PMC13824522",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-04T05:35:36Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13824522",
+        "kind": "article",
+        "title": "Spatial Prioritization for Balancing Multi‐Taxa Biodiversity, Manageable Carbon, and Water Yield Toward China's 30 by 30 Conservation Targets",
+        "authors": "Huizhong Fan, Ziyan Liao, Binhao Hao, Yongjun Zhang, Yibo Hu, Gexia Qiao, Youhua Chen, Fuwen Wei",
+        "organization": "Advanced Science",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824522/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "605eb86f8b709552c2ab00e3d8ff5977a775c810bd143062acab07e34c7a2300",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-01",
+        "doi": "10.1002/advs.202521077"
+      },
+      "lesson": {
+        "id": "literature-pmc13824522",
+        "version": 1,
+        "title": "Spatial Prioritization for Balancing Multi‐Taxa Biodiversity, Manageable Carbon, and Water Yield Toward China's 30 by 30 Conservation Targets",
+        "subtitle": "Open-access abstract · Advanced Science · 2026-12-01",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13824522",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Expanding protected areas to meet the “30 by 30” target requires balancing biodiversity representation with Nature's Contributions to People, yet the consequences of integrating diverse taxa and conservation objectives remain insufficiently resolved at national scales. Here, a minimum‐shortfall framework integrates comprehensive multi‐taxa distribution data with manageable carbon and water yield across China. Retaining existing protected areas, a 30% total land‐area budget meets representation targets for 67.47% of species, retaining 54.51% of manageable carbon and 40.78% of water yield. Additional conservation priorities concentrate in the Hengduan Mountains, the Hainan Mountains, and Guangdong–Guangxi Hills. Spatial trade‐off analysis reveals that integrating carbon and water goals shifts these priorities toward northeastern forests and humid southern regions, respectively. At this budget, reducing carbon priority increases widespread‐species target attainment and water‐yield retention, whereas reducing water priority decreases both. Under biodiversity‐only prioritization, reducing plant priority also lowers insect attainment, whereas reducing vertebrate or insect priority increases attainment in the other groups. Cost‐layer sensitivity analysis demonstrates that compared to area‐based costs, incorporating human footprint costs retains more carbon but yields lower widespread‐species target attainment. These findings identify critical trade‐offs among biodiversity conservation, carbon retention, and water yield, guiding China's protected‐area expansion toward the “30 by 30” goal."
+        ],
+        "terms": [
+          {
+            "term": "sensitivity analysis",
+            "definition": "Examining how a result responds to changes in selected inputs or assumptions."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nCost‐layer _____ demonstrates that compared to area‐based costs, incorporating human footprint costs retains more carbon but yields lower widespread‐species target attainment.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "soil moisture",
+                "explanation": "This is not the expression used in this sentence. The amount of water held in soil under specified measurement conditions."
+              },
+              {
+                "id": "b",
+                "text": "trade-off",
+                "explanation": "This is not the expression used in this sentence. A situation in which improving one outcome comes at the expense of another."
+              },
+              {
+                "id": "c",
+                "text": "sensitivity analysis",
+                "explanation": "The original abstract uses this expression. Examining how a result responds to changes in selected inputs or assumptions."
+              },
+              {
+                "id": "d",
+                "text": "sustainability",
+                "explanation": "This is not the expression used in this sentence. The capacity to maintain environmental, social or economic conditions over time within stated constraints."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: sensitivity analysis. Examining how a result responds to changes in selected inputs or assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nExpanding protected areas to meet the “30 by 30” target requires balancing _____ representation with Nature's Contributions to People, yet the consequences of integrating diverse taxa and conservation objectives remain insufficiently resolved at national scales.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "systematic review",
+                "explanation": "This is not the expression used in this sentence. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "b",
+                "text": "double counting",
+                "explanation": "This is not the expression used in this sentence. Including the same activity or emissions more than once in a total."
+              },
+              {
+                "id": "c",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "d",
+                "text": "measurement campaigns",
+                "explanation": "This is not the expression used in this sentence. Organised periods of measurements designed to collect new observations."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nExpanding protected areas to meet the “30 by 30” target requires balancing biodiversity representation with Nature's Contributions to People, yet the consequences of integrating diverse taxa and conservation objectives remain insufficiently resolved at national scales. Here, a minimum‐shortfall framework integrates comprehensive multi‐taxa distribution data with manageable carbon and water yield across China. Retaining existing protected areas, a 30% total land‐area budget meets representation targets for 67.47% of species, retaining 54.51% of manageable carbon and 40.78% of water yield. Additional conservation priorities concentrate in the Hengduan Mountains, the Hainan Mountains, and Guangdong–Guangxi Hills. Spatial trade‐off analysis reveals that integrating carbon and water goals shifts these priorities toward northeastern forests and humid southern regions, respectively. At this budget, reducing carbon priority increases widespread‐species target attainment and water‐yield retention, whereas reducing water priority decreases both. Under biodiversity‐only prioritization, reducing plant priority also lowers insect attainment, whereas reducing vertebrate or insect priority increases attainment in the other groups. Cost‐layer sensitivity analysis demonstrates that compared to area‐based costs, incorporating human footprint costs retains more carbon but yields lower widespread‐species target attainment. These findings identify critical trade‐offs among biodiversity conservation, carbon retention, and water yield, guiding China's protected‐area expansion toward the “30 by 30” goal.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-01",
+        "addedAt": "2026-12-04T05:35:36Z"
+      }
     }
   ],
   "vocabulary": [
@@ -12660,9 +13097,46 @@
       "evidence": "Meeting global climate mitigation and adaptation goals is expected to require trillions of dollars annually by 2035, yet many countries face constraints in accessing capital necessary to achieve these goals.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-1fa5ec1566b77ed14cbc",
+      "term": "watershed",
+      "meaning": "An area of land that drains water toward a common outlet.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "This study evaluated surface water quality and the occurrence of micropollutants in a small watershed located in southern Brazil.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13820184",
+      "location": "Abstract · paragraph 1",
+      "evidence": "This study evaluated surface water quality and the occurrence of micropollutants in a small watershed located in southern Brazil.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-04T05:35:36Z",
+      "added": 3,
+      "total": 83,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 281,
+        "xmlInspected": 16,
+        "cachedSkipped": 3,
+        "unavailable": 0,
+        "ineligible": 9,
+        "duplicate": 0,
+        "insufficientTerms": 4,
+        "passes": 1
+      }
+    },
     {
       "checkedAt": "2026-11-29T20:57:21Z",
       "added": 3,
@@ -13126,415 +13600,11 @@
         "insufficientTerms": 10,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-09T13:15:43Z",
-      "added": 3,
-      "total": 42,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 271,
-        "xmlInspected": 8,
-        "cachedSkipped": 1,
-        "unavailable": 0,
-        "ineligible": 3,
-        "duplicate": 0,
-        "insufficientTerms": 2,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13712740",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13728167",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13735200",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13745277",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13753081",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13753082",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13754001",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13754036",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13754695",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13763779",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13764900",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13769688",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13770266",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13770547",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13770771",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13774315",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13776799",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13777253",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13777518",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13777519",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13777607",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13777922",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13780286",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13780419",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781121",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781124",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781333",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781345",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781363",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781472",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781629",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13781845",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13782116",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13784785",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13785426",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13785466",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13787161",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13787815",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13788993",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13789566",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13789967",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13791147",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13791165",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13791406",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13791650",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13792090",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13792685",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13792739",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13792859",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13793118",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13793168",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13793244",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13793369",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13793437",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13794826",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13795272",
-        "checkedAt": "2026-11-25T21:59:55Z"
-      },
-      {
-        "pmcid": "PMC13705788",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13709588",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13709670",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13725843",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13735486",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13737116",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13746908",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13749325",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13749436",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13750573",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13750629",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13756087",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13768181",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13768743",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13777412",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13781785",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13782057",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13782070",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13782196",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13794316",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13794366",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13794417",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13794787",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13795681",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13795730",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13795975",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13797906",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13797982",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13798113",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13798131",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13800608",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13800644",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13801049",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13801130",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13801290",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13801343",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13804864",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13806472",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13808130",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13808432",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
-      {
-        "pmcid": "PMC13808625",
-        "checkedAt": "2026-11-26T21:57:40Z"
-      },
       {
         "pmcid": "PMC13777093",
         "checkedAt": "2026-11-27T21:40:18Z"
@@ -14018,6 +14088,58 @@
       {
         "pmcid": "PMC13815297",
         "checkedAt": "2026-11-29T20:57:21Z"
+      },
+      {
+        "pmcid": "PMC13821011",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13821309",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13821508",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13822368",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13823023",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13823048",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13823833",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13824520",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13824647",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13824754",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13824892",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13825009",
+        "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13825020",
+        "checkedAt": "2026-12-04T05:35:36Z"
       }
     ]
   }
