@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-05T13:45:11Z",
-  "lastAddedAt": "2026-12-05T13:45:11Z",
+  "lastCheckedAt": "2026-12-05T20:56:19Z",
+  "lastAddedAt": "2026-12-05T20:56:19Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -12688,6 +12688,451 @@
         "publishedAt": "2026-12-03",
         "addedAt": "2026-12-05T13:45:11Z"
       }
+    },
+    {
+      "title": "Monarch or Menace of the Glen? Gauging Deer Browse Pressure in Upland Birchwoods",
+      "paragraphs": [
+        "Biodiversity and societal benefits provided by forests in Scotland are threatened by iconic native deer, yet scientifically robust protocols to gauge the severity of deer impacts are poorly developed. We implemented a transplant approach using five woody and five herbaceous plant species to assess deer impacts at 15 upland birchwood sites. We used camera traps at sites with woody transplants to estimate deer abundance. We tracked deer browsing, invertebrate attack, and other damage, and recorded survival, growth and flowering of transplants over 12–15 months. We compared survival and growth of browsed and unbrowsed woody individuals, and survival, growth and flowering of caged and uncaged herbaceous individuals. Probabilities that seedlings were browsed by deer were higher than probabilities of damage by other biotic stressors. Browse probabilities were high for woody species (0.90–1.00) and herbaceous species (0.68–0.93) and increased as deer abundance increased for woody species. Browsing did not reduce survival of woody species but reduced growth of three species. Exposure to browsing reduced survival of two herbaceous species, flowering of three species, and growth of all five. Restoration of birchwoods is a conservation priority for the Scottish Government, but present deer abundances inhibit recruitment of both tree and herbaceous species. Our finding that browse rates are a function of deer abundance demonstrates that our transplant methodology is sensitive to changes in deer browse pressure and therefore a valuable tool to gauge browse severity. Using plant sentinels could help guide and evaluate deer management efforts aiming to conserve and restore woodlands, even in heavily impacted landscapes with depauperate plant communities."
+      ],
+      "authors": "Hannah E. Kirkland, Elaine M. Brice, Bernd Blossey",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.74749",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "95c7b1cc4c7fd1e83120e6fb2ca21a1615f0af459b25c7a092dbd698f3afad7d",
+      "pmcid": "PMC13831277",
+      "publishedAt": "2026-12-03",
+      "addedAt": "2026-12-05T20:56:19Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13831277",
+        "kind": "article",
+        "title": "Monarch or Menace of the Glen? Gauging Deer Browse Pressure in Upland Birchwoods",
+        "authors": "Hannah E. Kirkland, Elaine M. Brice, Bernd Blossey",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831277/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "95c7b1cc4c7fd1e83120e6fb2ca21a1615f0af459b25c7a092dbd698f3afad7d",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-03",
+        "doi": "10.1002/ece3.74749"
+      },
+      "lesson": {
+        "id": "literature-pmc13831277",
+        "version": 1,
+        "title": "Monarch or Menace of the Glen? Gauging Deer Browse Pressure in Upland Birchwoods",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-03",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13831277",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Biodiversity and societal benefits provided by forests in Scotland are threatened by iconic native deer, yet scientifically robust protocols to gauge the severity of deer impacts are poorly developed. We implemented a transplant approach using five woody and five herbaceous plant species to assess deer impacts at 15 upland birchwood sites. We used camera traps at sites with woody transplants to estimate deer abundance. We tracked deer browsing, invertebrate attack, and other damage, and recorded survival, growth and flowering of transplants over 12–15 months. We compared survival and growth of browsed and unbrowsed woody individuals, and survival, growth and flowering of caged and uncaged herbaceous individuals. Probabilities that seedlings were browsed by deer were higher than probabilities of damage by other biotic stressors. Browse probabilities were high for woody species (0.90–1.00) and herbaceous species (0.68–0.93) and increased as deer abundance increased for woody species. Browsing did not reduce survival of woody species but reduced growth of three species. Exposure to browsing reduced survival of two herbaceous species, flowering of three species, and growth of all five. Restoration of birchwoods is a conservation priority for the Scottish Government, but present deer abundances inhibit recruitment of both tree and herbaceous species. Our finding that browse rates are a function of deer abundance demonstrates that our transplant methodology is sensitive to changes in deer browse pressure and therefore a valuable tool to gauge browse severity. Using plant sentinels could help guide and evaluate deer management efforts aiming to conserve and restore woodlands, even in heavily impacted landscapes with depauperate plant communities."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "restoration",
+            "definition": "Actions intended to assist the recovery of a degraded ecosystem or system."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ and societal benefits provided by forests in Scotland are threatened by iconic native deer, yet scientifically robust protocols to gauge the severity of deer impacts are poorly developed.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "microplastics",
+                "explanation": "This is not the expression used in this sentence. Small plastic particles, commonly defined as being less than five millimetres in size."
+              },
+              {
+                "id": "b",
+                "text": "mineralisation",
+                "explanation": "This is not the expression used in this sentence. Conversion of organic nitrogen into inorganic forms."
+              },
+              {
+                "id": "c",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "d",
+                "text": "spatial resolution",
+                "explanation": "This is not the expression used in this sentence. The spatial detail represented by an observation, image or model grid."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ of birchwoods is a conservation priority for the Scottish Government, but present deer abundances inhibit recruitment of both tree and herbaceous species.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "covariance",
+                "explanation": "This is not the expression used in this sentence. A measure of how two quantities depart from their means together."
+              },
+              {
+                "id": "b",
+                "text": "carbon footprint",
+                "explanation": "This is not the expression used in this sentence. An estimate of greenhouse-gas emissions associated with a defined activity, product or organisation."
+              },
+              {
+                "id": "c",
+                "text": "double counting",
+                "explanation": "This is not the expression used in this sentence. Including the same activity or emissions more than once in a total."
+              },
+              {
+                "id": "d",
+                "text": "restoration",
+                "explanation": "The original abstract uses this expression. Actions intended to assist the recovery of a degraded ecosystem or system."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: restoration. Actions intended to assist the recovery of a degraded ecosystem or system. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nBiodiversity and societal benefits provided by forests in Scotland are threatened by iconic native deer, yet scientifically robust protocols to gauge the severity of deer impacts are poorly developed. We implemented a transplant approach using five woody and five herbaceous plant species to assess deer impacts at 15 upland birchwood sites. We used camera traps at sites with woody transplants to estimate deer abundance. We tracked deer browsing, invertebrate attack, and other damage, and recorded survival, growth and flowering of transplants over 12–15 months. We compared survival and growth of browsed and unbrowsed woody individuals, and survival, growth and flowering of caged and uncaged herbaceous individuals. Probabilities that seedlings were browsed by deer were higher than probabilities of damage by other biotic stressors. Browse probabilities were high for woody species (0.90–1.00) and herbaceous species (0.68–0.93) and increased as deer abundance increased for woody species. Browsing did not reduce survival of woody species but reduced growth of three species. Exposure to browsing reduced survival of two herbaceous species, flowering of three species, and growth of all five. Restoration of birchwoods is a conservation priority for the Scottish Government, but present deer abundances inhibit recruitment of both tree and herbaceous species. Our finding that browse rates are a function of deer abundance demonstrates that our transplant methodology is sensitive to changes in deer browse pressure and therefore a valuable tool to gauge browse severity. Using plant sentinels could help guide and evaluate deer management efforts aiming to conserve and restore woodlands, even in heavily impacted landscapes with depauperate plant communities.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-03",
+        "addedAt": "2026-12-05T20:56:19Z"
+      }
+    },
+    {
+      "title": "Association between toxic workplace environment and quality of life among academic staff in Egyptian universities: a cross-sectional study",
+      "paragraphs": [
+        "Toxic workplace environments represent an important psychosocial concern in higher education institutions. However, evidence examining the association between perceived workplace toxicity and multidimensional general quality of life among academic staff, particularly in Egyptian universities, remains limited.",
+        "To examine the association between perceived workplace toxicity and the four domains of quality of life among academic staff working in Egyptian universities.",
+        "A descriptive cross-sectional study was conducted using an online survey of 293 academic staff questionnaire records from governmental and private universities in Egypt between February and April 2024. Data were collected using the Alvarado Work Environment Scale of Toxicity (AWEST) and the World Health Organization Quality of Life–BREF (WHOQOL-BREF). Descriptive statistics, Pearson’s correlation coefficients, and multiple linear regression analyses with heteroscedasticity-consistent robust standard errors were employed.",
+        "The mean total workplace toxicity score was 126.29 ± 28.63. Mean WHOQOL-BREF scores were 47.86 ± 15.37 for physical health, 48.68 ± 15.30 for psychological health, 57.81 ± 18.48 for social relationships, and 48.87 ± 17.31 for environment. Workplace toxicity was significantly and negatively correlated with all four domains, with the strongest associations observed for social relationships (r = −0.419) and environment (r = −0.407), followed by psychological health (r = −0.379) and physical health (r = −0.292; all p < 0.001). In fully adjusted regression models (n = 255), workplace toxicity remained inversely associated with psychological health (B = −0.144, 95% CI [−0.206, −0.083]), social relationships (B = −0.174, 95% CI [−0.248, −0.099]), and environment (B = −0.168, 95% CI [−0.243, −0.093]; all p < 0.001). The association with physical health was weaker (B = −0.082, 95% CI [−0.163, −0.001], p = 0.047). Income adequacy, marital status, and university type were also significantly associated with selected quality-of-life domains.",
+        "Higher perceived workplace toxicity was associated with lower quality-of-life scores among academic staff, particularly in the psychological, social, and environmental domains. These findings highlight the relevance of psychosocial workplace conditions in higher education. However, the cross-sectional design precludes causal inference. Further longitudinal research is recommended."
+      ],
+      "authors": "Lamiaa Abd El Hakeem Ali Ahmed, Maha Ibrahim El Bayoumy Ali, Rasha Ibrahim, Abdelaziz Hendy, Randa Alsunitan, Soheir Mohammed Ahmed Ali, Rasha Abdulhalim Abdulmoaty Alqadi, Mahmoud Abdelwahab Khedr, Basma Elsayed Mohamed Othman",
+      "journal": "Frontiers in Public Health",
+      "doi": "10.3389/fpubh.2026.2011858",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "198f1a5a1c118b2b35b47ffbe263f2d7a30b1bf98426c720985b92e84b0da726",
+      "pmcid": "PMC13796223",
+      "publishedAt": "2026-11-11",
+      "addedAt": "2026-12-05T20:56:19Z",
+      "topic": "Research methods",
+      "source": {
+        "id": "literature-pmc13796223",
+        "kind": "article",
+        "title": "Association between toxic workplace environment and quality of life among academic staff in Egyptian universities: a cross-sectional study",
+        "authors": "Lamiaa Abd El Hakeem Ali Ahmed, Maha Ibrahim El Bayoumy Ali, Rasha Ibrahim, Abdelaziz Hendy, Randa Alsunitan, Soheir Mohammed Ahmed Ali, Rasha Abdulhalim Abdulmoaty Alqadi, Mahmoud Abdelwahab Khedr, Basma Elsayed Mohamed Othman",
+        "organization": "Frontiers in Public Health",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796223/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "198f1a5a1c118b2b35b47ffbe263f2d7a30b1bf98426c720985b92e84b0da726",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-11",
+        "doi": "10.3389/fpubh.2026.2011858"
+      },
+      "lesson": {
+        "id": "literature-pmc13796223",
+        "version": 1,
+        "title": "Association between toxic workplace environment and quality of life among academic staff in Egyptian universities: a cross-sectional study",
+        "subtitle": "Open-access abstract · Frontiers in Public Health · 2026-11-11",
+        "topic": "Research methods",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13796223",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Toxic workplace environments represent an important psychosocial concern in higher education institutions. However, evidence examining the association between perceived workplace toxicity and multidimensional general quality of life among academic staff, particularly in Egyptian universities, remains limited.",
+          "To examine the association between perceived workplace toxicity and the four domains of quality of life among academic staff working in Egyptian universities.",
+          "A descriptive cross-sectional study was conducted using an online survey of 293 academic staff questionnaire records from governmental and private universities in Egypt between February and April 2024. Data were collected using the Alvarado Work Environment Scale of Toxicity (AWEST) and the World Health Organization Quality of Life–BREF (WHOQOL-BREF). Descriptive statistics, Pearson’s correlation coefficients, and multiple linear regression analyses with heteroscedasticity-consistent robust standard errors were employed.",
+          "The mean total workplace toxicity score was 126.29 ± 28.63. Mean WHOQOL-BREF scores were 47.86 ± 15.37 for physical health, 48.68 ± 15.30 for psychological health, 57.81 ± 18.48 for social relationships, and 48.87 ± 17.31 for environment. Workplace toxicity was significantly and negatively correlated with all four domains, with the strongest associations observed for social relationships (r = −0.419) and environment (r = −0.407), followed by psychological health (r = −0.379) and physical health (r = −0.292; all p < 0.001). In fully adjusted regression models (n = 255), workplace toxicity remained inversely associated with psychological health (B = −0.144, 95% CI [−0.206, −0.083]), social relationships (B = −0.174, 95% CI [−0.248, −0.099]), and environment (B = −0.168, 95% CI [−0.243, −0.093]; all p < 0.001). The association with physical health was weaker (B = −0.082, 95% CI [−0.163, −0.001], p = 0.047). Income adequacy, marital status, and university type were also significantly associated with selected quality-of-life domains.",
+          "Higher perceived workplace toxicity was associated with lower quality-of-life scores among academic staff, particularly in the psychological, social, and environmental domains. These findings highlight the relevance of psychosocial workplace conditions in higher education. However, the cross-sectional design precludes causal inference. Further longitudinal research is recommended."
+        ],
+        "terms": [
+          {
+            "term": "causal inference",
+            "definition": "Reasoning about the effects of interventions or causes under explicit assumptions."
+          },
+          {
+            "term": "correlation",
+            "definition": "A statistical relationship in how two quantities vary together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nHowever, the cross-sectional design precludes _____.",
+            "paragraphs": [
+              5
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "accuracy",
+                "explanation": "This is not the expression used in this sentence. The extent to which an estimate avoids systematic departure from the true value."
+              },
+              {
+                "id": "b",
+                "text": "causal inference",
+                "explanation": "The original abstract uses this expression. Reasoning about the effects of interventions or causes under explicit assumptions."
+              },
+              {
+                "id": "c",
+                "text": "temporal matching",
+                "explanation": "This is not the expression used in this sentence. Aligning observations and model outputs to compatible time periods and conventions."
+              },
+              {
+                "id": "d",
+                "text": "fine particulate matter",
+                "explanation": "This is not the expression used in this sentence. Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: causal inference. Reasoning about the effects of interventions or causes under explicit assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nDescriptive statistics, Pearson’s _____ coefficients, and multiple linear regression analyses with heteroscedasticity-consistent robust standard errors were employed.",
+            "paragraphs": [
+              3
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "b",
+                "text": "correlation",
+                "explanation": "The original abstract uses this expression. A statistical relationship in how two quantities vary together."
+              },
+              {
+                "id": "c",
+                "text": "stationary combustion",
+                "explanation": "This is not the expression used in this sentence. Fuel burning in stationary equipment or installations."
+              },
+              {
+                "id": "d",
+                "text": "temporal resolution",
+                "explanation": "This is not the expression used in this sentence. The time interval or level of temporal detail represented by data."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: correlation. A statistical relationship in how two quantities vary together. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nHigher perceived workplace toxicity was associated with lower quality-of-life scores among academic staff, particularly in the psychological, social, and environmental domains. These findings highlight the relevance of psychosocial workplace conditions in higher education. However, the cross-sectional design precludes causal inference. Further longitudinal research is recommended.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-11",
+        "addedAt": "2026-12-05T20:56:19Z"
+      }
+    },
+    {
+      "title": "Examining subterranean animal communities in oceanic islands through the lens of functional ecology and island biogeography theory",
+      "paragraphs": [
+        "Understanding how eco-evolutionary processes shape biodiversity across geological timescales is central to island biogeography. Oceanic archipelagos offer natural laboratories for testing these dynamics, particularly in environmentally stable habitats. Here, we examine how ecological sorting, evolutionary history and island age shape taxonomic and functional diversity in subterranean arthropod communities across the Canary Islands. We compiled records collected over 40 years and quantified functional structure using n-dimensional hypervolumes derived from morphological and ecological traits. To assess relationships among functional, spatial and ecological distances across young, mature and senescent islands, we combined Mantel tests with null models. Our results reveal four main patterns. First, functional trait space converged across islands despite strong age-related differences in species richness. Second, individual species contribute proportionally less to total trait space on mature islands. Third, correlations among functional, geographical and ecological distances were strongest on mature islands, although statistical support was limited to Tenerife. Finally, Tenerife showed deviations from null expectations consistent with non-random assembly, whereas other mature islands showed weaker or contrasting patterns. Overall, our results suggest that functional structuring may strengthen as species richness approaches island carrying capacity, but this signal is island-specific and depends on geological and ecological history."
+      ],
+      "authors": "Alejandro Martinez, Stefano Mammola, Antonio J Pérez-Delgado, Rafael García, Heriberto López, Diego Fontaneto, Pedro Oromí",
+      "journal": "Proceedings of the Royal Society B: Biological Sciences",
+      "doi": "10.1098/rspb.2026.0041",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "50864a567221d4082302742984c04cc90c5656c570f6410116fc74a603bde9d1",
+      "pmcid": "PMC13823399",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-05T20:56:19Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13823399",
+        "kind": "article",
+        "title": "Examining subterranean animal communities in oceanic islands through the lens of functional ecology and island biogeography theory",
+        "authors": "Alejandro Martinez, Stefano Mammola, Antonio J Pérez-Delgado, Rafael García, Heriberto López, Diego Fontaneto, Pedro Oromí",
+        "organization": "Proceedings of the Royal Society B: Biological Sciences",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823399/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "50864a567221d4082302742984c04cc90c5656c570f6410116fc74a603bde9d1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-01",
+        "doi": "10.1098/rspb.2026.0041"
+      },
+      "lesson": {
+        "id": "literature-pmc13823399",
+        "version": 1,
+        "title": "Examining subterranean animal communities in oceanic islands through the lens of functional ecology and island biogeography theory",
+        "subtitle": "Open-access abstract · Proceedings of the Royal Society B: Biological Sciences · 2026-12-01",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13823399",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Understanding how eco-evolutionary processes shape biodiversity across geological timescales is central to island biogeography. Oceanic archipelagos offer natural laboratories for testing these dynamics, particularly in environmentally stable habitats. Here, we examine how ecological sorting, evolutionary history and island age shape taxonomic and functional diversity in subterranean arthropod communities across the Canary Islands. We compiled records collected over 40 years and quantified functional structure using n-dimensional hypervolumes derived from morphological and ecological traits. To assess relationships among functional, spatial and ecological distances across young, mature and senescent islands, we combined Mantel tests with null models. Our results reveal four main patterns. First, functional trait space converged across islands despite strong age-related differences in species richness. Second, individual species contribute proportionally less to total trait space on mature islands. Third, correlations among functional, geographical and ecological distances were strongest on mature islands, although statistical support was limited to Tenerife. Finally, Tenerife showed deviations from null expectations consistent with non-random assembly, whereas other mature islands showed weaker or contrasting patterns. Overall, our results suggest that functional structuring may strengthen as species richness approaches island carrying capacity, but this signal is island-specific and depends on geological and ecological history."
+        ],
+        "terms": [
+          {
+            "term": "functional diversity",
+            "definition": "Variation in the traits of organisms that influence ecosystem processes."
+          },
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nHere, we examine how ecological sorting, evolutionary history and island age shape taxonomic and _____ in subterranean arthropod communities across the Canary Islands.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "functional diversity",
+                "explanation": "The original abstract uses this expression. Variation in the traits of organisms that influence ecosystem processes."
+              },
+              {
+                "id": "b",
+                "text": "albedo",
+                "explanation": "This is not the expression used in this sentence. The fraction of incoming radiation reflected by a surface or system."
+              },
+              {
+                "id": "c",
+                "text": "trophic level",
+                "explanation": "This is not the expression used in this sentence. A position in a food web defined by the source of an organism's energy."
+              },
+              {
+                "id": "d",
+                "text": "fuel consumption",
+                "explanation": "This is not the expression used in this sentence. The amount of fuel used over a defined period and boundary."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: functional diversity. Variation in the traits of organisms that influence ecosystem processes. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nFirst, functional trait space converged across islands despite strong age-related differences in _____.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "eutrophication",
+                "explanation": "This is not the expression used in this sentence. Nutrient enrichment of a water body that can stimulate excessive biological growth."
+              },
+              {
+                "id": "b",
+                "text": "species richness",
+                "explanation": "The original abstract uses this expression. The number of different species present in a defined area or sample."
+              },
+              {
+                "id": "c",
+                "text": "meta-analysis",
+                "explanation": "This is not the expression used in this sentence. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "d",
+                "text": "carbon neutrality",
+                "explanation": "This is not the expression used in this sentence. A balance between specified carbon emissions and removals over a defined boundary and period."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: species richness. The number of different species present in a defined area or sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUnderstanding how eco-evolutionary processes shape biodiversity across geological timescales is central to island biogeography. Oceanic archipelagos offer natural laboratories for testing these dynamics, particularly in environmentally stable habitats. Here, we examine how ecological sorting, evolutionary history and island age shape taxonomic and functional diversity in subterranean arthropod communities across the Canary Islands. We compiled records collected over 40 years and quantified functional structure using n-dimensional hypervolumes derived from morphological and ecological traits. To assess relationships among functional, spatial and ecological distances across young, mature and senescent islands, we combined Mantel tests with null models. Our results reveal four main patterns. First, functional trait space converged across islands despite strong age-related differences in species richness. Second, individual species contribute proportionally less to total trait space on mature islands. Third, correlations among functional, geographical and ecological distances were strongest on mature islands, although statistical support was limited to Tenerife. Finally, Tenerife showed deviations from null expectations consistent with non-random assembly, whereas other mature islands showed weaker or contrasting patterns. Overall, our results suggest that functional structuring may strengthen as species richness approaches island carrying capacity, but this signal is island-specific and depends on geological and ecological history.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-01",
+        "addedAt": "2026-12-05T20:56:19Z"
+      }
     }
   ],
   "vocabulary": [
@@ -13576,6 +14021,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-05T20:56:19Z",
+      "added": 3,
+      "total": 89,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 279,
+        "xmlInspected": 35,
+        "cachedSkipped": 68,
+        "unavailable": 0,
+        "ineligible": 22,
+        "duplicate": 0,
+        "insufficientTerms": 10,
+        "passes": 2
+      }
+    },
+    {
       "checkedAt": "2026-12-05T13:45:11Z",
       "added": 3,
       "total": 86,
@@ -14038,227 +14499,11 @@
         "insufficientTerms": 20,
         "passes": 3
       }
-    },
-    {
-      "checkedAt": "2026-11-10T20:02:07Z",
-      "added": 3,
-      "total": 48,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 271,
-        "xmlInspected": 41,
-        "cachedSkipped": 125,
-        "unavailable": 0,
-        "ineligible": 28,
-        "duplicate": 0,
-        "insufficientTerms": 10,
-        "passes": 2
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13721432",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13726165",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13727255",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13729303",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13729312",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13734722",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13738208",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13746820",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13760033",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13763833",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13764020",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13768229",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13772896",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13779335",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13780445",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13781171",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13781328",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13781538",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13782059",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13782093",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13782602",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13782930",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13783132",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13783910",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13784600",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13784816",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13794228",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13798692",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13798965",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13799019",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13799021",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13799402",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13800630",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13802339",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13804176",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13804673",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13805855",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13807067",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13807116",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13807412",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13807585",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13808275",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13808382",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13809337",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13809407",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13810603",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13810606",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13811750",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13813076",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
-      {
-        "pmcid": "PMC13813925",
-        "checkedAt": "2026-11-28T20:36:55Z"
-      },
       {
         "pmcid": "PMC13735441",
         "checkedAt": "2026-11-29T20:57:21Z"
@@ -14482,6 +14727,134 @@
       {
         "pmcid": "PMC13833273",
         "checkedAt": "2026-12-05T13:45:11Z"
+      },
+      {
+        "pmcid": "PMC13753081",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13771532",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13774043",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13782602",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13782832",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13782930",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13785426",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13791165",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13792739",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13794417",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13795272",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13801638",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13801717",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13804079",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13809523",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13813076",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13817871",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13819018",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13821143",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13822985",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13823396",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13823554",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13823903",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13825855",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13826963",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13827721",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13830463",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13830502",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13830993",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13831019",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13831272",
+        "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13832452",
+        "checkedAt": "2026-12-05T20:56:19Z"
       }
     ]
   }
