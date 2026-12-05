@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-04T05:35:36Z",
-  "lastAddedAt": "2026-12-04T05:35:36Z",
+  "lastCheckedAt": "2026-12-05T13:45:11Z",
+  "lastAddedAt": "2026-12-05T13:45:11Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -12234,6 +12234,460 @@
         "publishedAt": "2026-12-01",
         "addedAt": "2026-12-04T05:35:36Z"
       }
+    },
+    {
+      "title": "National co-distribution patterns of chronic obstructive pulmonary disease and lung cancer incidence and associated exposure profiles across 204 countries and territories",
+      "paragraphs": [
+        "Chronic obstructive pulmonary disease (COPD) and lung cancer share established risk factors, but their national co-distribution is incompletely described. We examined incidence-based co-distribution archetypes and associated exposure profiles across 204 countries and territories.",
+        "Using Global Burden of Disease (GBD) 2021 estimates, we classified countries by the relative quartile positions of age-standardized COPD and lung cancer incidence. Random forest (RF) models and Shapley additive explanations (SHAP) described exposure associations. Separately, official GBD population attributable fractions (PAFs) provided context on attributable mortality.",
+        "The Consistent, COPD-dominant, and lung cancer-dominant archetypes included 77, 60, and 67 countries and territories, respectively. Lung cancer-dominant examples included Australia, Canada, and the Russian Federation; COPD-dominant examples included India, Brazil, and the Democratic Republic of the Congo. China, Mongolia, and the United States of America had Consistent assignments. Tobacco had the highest global lung cancer mortality PAF (62.6%, 95% uncertainty interval [UI] 58.3–66.4). For COPD mortality, air pollution had the highest PAF (45.8%, 95% UI 38.2–54.1), followed by tobacco (40.5%, 32.9–47.7) and occupational particulate matter, gases, and fumes (6.6%, 2.0–12.1).",
+        "National COPD–lung cancer co-distribution archetypes show heterogeneous exposure associations. These descriptive ecological findings may inform integrated prevention priorities but do not establish individual-level comorbidity or causal effects."
+      ],
+      "authors": "Chun Wei, Sizhong Chen, Li Ding, Ting Zhou, Fan Huang, Xialin Zhang, Xinlin Yu, Cheng Ma, Jian Cao, Xingming Li, Yong Wang, Ran Cui",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0364067",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "1c21dcdabe64dd0e0e2eb2f10d1630c31c1703855986974bba438148ac45596f",
+      "pmcid": "PMC13833074",
+      "publishedAt": "2026-12-03",
+      "addedAt": "2026-12-05T13:45:11Z",
+      "topic": "Atmospheric processes",
+      "source": {
+        "id": "literature-pmc13833074",
+        "kind": "article",
+        "title": "National co-distribution patterns of chronic obstructive pulmonary disease and lung cancer incidence and associated exposure profiles across 204 countries and territories",
+        "authors": "Chun Wei, Sizhong Chen, Li Ding, Ting Zhou, Fan Huang, Xialin Zhang, Xinlin Yu, Cheng Ma, Jian Cao, Xingming Li, Yong Wang, Ran Cui",
+        "organization": "PLOS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833074/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "1c21dcdabe64dd0e0e2eb2f10d1630c31c1703855986974bba438148ac45596f",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-03",
+        "doi": "10.1371/journal.pone.0364067"
+      },
+      "lesson": {
+        "id": "literature-pmc13833074",
+        "version": 1,
+        "title": "National co-distribution patterns of chronic obstructive pulmonary disease and lung cancer incidence and associated exposure profiles across 204 countries and territories",
+        "subtitle": "Open-access abstract · PLOS One · 2026-12-03",
+        "topic": "Atmospheric processes",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13833074",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Chronic obstructive pulmonary disease (COPD) and lung cancer share established risk factors, but their national co-distribution is incompletely described. We examined incidence-based co-distribution archetypes and associated exposure profiles across 204 countries and territories.",
+          "Using Global Burden of Disease (GBD) 2021 estimates, we classified countries by the relative quartile positions of age-standardized COPD and lung cancer incidence. Random forest (RF) models and Shapley additive explanations (SHAP) described exposure associations. Separately, official GBD population attributable fractions (PAFs) provided context on attributable mortality.",
+          "The Consistent, COPD-dominant, and lung cancer-dominant archetypes included 77, 60, and 67 countries and territories, respectively. Lung cancer-dominant examples included Australia, Canada, and the Russian Federation; COPD-dominant examples included India, Brazil, and the Democratic Republic of the Congo. China, Mongolia, and the United States of America had Consistent assignments. Tobacco had the highest global lung cancer mortality PAF (62.6%, 95% uncertainty interval [UI] 58.3–66.4). For COPD mortality, air pollution had the highest PAF (45.8%, 95% UI 38.2–54.1), followed by tobacco (40.5%, 32.9–47.7) and occupational particulate matter, gases, and fumes (6.6%, 2.0–12.1).",
+          "National COPD–lung cancer co-distribution archetypes show heterogeneous exposure associations. These descriptive ecological findings may inform integrated prevention priorities but do not establish individual-level comorbidity or causal effects."
+        ],
+        "terms": [
+          {
+            "term": "particulate matter",
+            "definition": "A mixture of solid particles and liquid droplets suspended in air."
+          },
+          {
+            "term": "random forest",
+            "definition": "An ensemble method that combines predictions from multiple decision trees."
+          },
+          {
+            "term": "uncertainty",
+            "definition": "Incomplete knowledge about the true value of a quantity."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nFor COPD mortality, air pollution had the highest PAF (45.8%, 95% UI 38.2–54.1), followed by tobacco (40.5%, 32.9–47.7) and occupational _____, gases, and fumes (6.6%, 2.0–12.1).",
+            "paragraphs": [
+              3
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "quality control",
+                "explanation": "This is not the expression used in this sentence. Routine checks used to identify errors and maintain consistency in an inventory."
+              },
+              {
+                "id": "b",
+                "text": "particulate matter",
+                "explanation": "The original abstract uses this expression. A mixture of solid particles and liquid droplets suspended in air."
+              },
+              {
+                "id": "c",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "d",
+                "text": "overfitting",
+                "explanation": "This is not the expression used in this sentence. Fitting patterns specific to the training data that do not generalise well to new data."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: particulate matter. A mixture of solid particles and liquid droplets suspended in air. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ (RF) models and Shapley additive explanations (SHAP) described exposure associations.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "random forest",
+                "explanation": "The original abstract uses this expression. An ensemble method that combines predictions from multiple decision trees."
+              },
+              {
+                "id": "b",
+                "text": "biomagnification",
+                "explanation": "This is not the expression used in this sentence. An increase in a substance's concentration at higher trophic levels in a food web."
+              },
+              {
+                "id": "c",
+                "text": "model evaluation",
+                "explanation": "This is not the expression used in this sentence. Assessing model outputs against relevant observations or other evidence."
+              },
+              {
+                "id": "d",
+                "text": "energy efficiency",
+                "explanation": "This is not the expression used in this sentence. The amount of useful output obtained for a given energy input."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: random forest. An ensemble method that combines predictions from multiple decision trees. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nNational COPD–lung cancer co-distribution archetypes show heterogeneous exposure associations. These descriptive ecological findings may inform integrated prevention priorities but do not establish individual-level comorbidity or causal effects.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-03",
+        "addedAt": "2026-12-05T13:45:11Z"
+      }
+    },
+    {
+      "title": "Prediction of Heat-Related Illness Warning Periods Under Climate Change: Development of a Machine Learning–Based Method",
+      "paragraphs": [
+        "Climate change has increased the frequency and intensity of extreme heat, raising concerns about heat-related illness (HRI). Predicting HRI cases and identifying periods of elevated risk can support public health preparedness. In South Korea, the current heatwave warning system is based on apparent temperature. Warnings based on predicted HRI cases could complement the current heatwave warning system by identifying additional periods of elevated HRI risk. Because HRI risk varies according to climatic, demographic, and regional characteristics, region-specific assessment can provide additional information for heat-risk management.",
+        "This study aimed to predict daily HRI cases across 16 regions in South Korea using machine learning models and to identify periods of elevated HRI risk based on the predicted cases.",
+        "We used linear regression (LR), random forest (RF), extreme gradient boosting (XGB), and long short-term memory (LSTM) models with meteorological, heat-related, and regional characteristic features. HRI risk criteria (levels 1‐4) were applied to the predicted cases, and level 3 and 4 days were defined as HRI warning days. To assess the complementary role of HRI warnings based on predicted cases, the complementary warning probability (CWP) was defined as the proportion of days when observed HRI cases reached the corresponding risk level among days when predicted HRI cases reached level 3 or 4, but no corresponding Korea Meteorological Administration (KMA) heatwave warning was issued. A hockey stick regression model was used to examine rapid increases in HRI cases associated with wet-bulb globe temperature (WBGT) across regions and periods. Future HRI cases were projected across 16 regions from 2024 to 2070 under 4 shared socioeconomic pathway (SSP) scenarios.",
+        "Among the evaluated models, the LSTM model showed the best nationwide predictive performance during the 2022‐2023 test period (mean squared error=96.92; R2=0.86) and generally showed favorable predictive performance across regions compared with LR, RF, and XGB models. Relative WBGT and the proportion of older adults living alone were identified as key predictors. The HRI warnings based on predicted cases identified additional high-risk days without corresponding KMA heatwave warnings. Among these additional days, the CWP was 0.71 for level 3 and 1.00 for level 4. Across the SSP scenarios, additional HRI warning days without corresponding KMA heatwave warnings increased from 1 to 6 days at level 3 and 3 to 11 days at level 4 in 2040 to 12 to 27 days and 10 to 18 days, respectively, in 2070.",
+        "This study developed a machine learning approach to predict regional HRI cases and identify periods of elevated risk. Warnings based on predicted HRI cases identified additional high-risk periods without corresponding KMA heatwave warnings, which indicates their potential to complement the current heatwave warning system. The results also demonstrate regional variation in HRI risk and indicate how this risk could change under future climate scenarios."
+      ],
+      "authors": "Geunsoo Jang, Giphil Cho, Jeonghwa Seo, Hiroshi Nishiura, Hyojung Lee",
+      "journal": "JMIR Public Health and Surveillance",
+      "doi": "10.2196/102245",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "469bbae510f0f2ba4de5333f1c20183c0de775820ecc4fc1c4db43355e809aae",
+      "pmcid": "PMC13826985",
+      "publishedAt": "2026-12-02",
+      "addedAt": "2026-12-05T13:45:11Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13826985",
+        "kind": "article",
+        "title": "Prediction of Heat-Related Illness Warning Periods Under Climate Change: Development of a Machine Learning–Based Method",
+        "authors": "Geunsoo Jang, Giphil Cho, Jeonghwa Seo, Hiroshi Nishiura, Hyojung Lee",
+        "organization": "JMIR Public Health and Surveillance",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826985/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "469bbae510f0f2ba4de5333f1c20183c0de775820ecc4fc1c4db43355e809aae",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-02",
+        "doi": "10.2196/102245"
+      },
+      "lesson": {
+        "id": "literature-pmc13826985",
+        "version": 1,
+        "title": "Prediction of Heat-Related Illness Warning Periods Under Climate Change: Development of a Machine Learning–Based Method",
+        "subtitle": "Open-access abstract · JMIR Public Health and Surveillance · 2026-12-02",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13826985",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Climate change has increased the frequency and intensity of extreme heat, raising concerns about heat-related illness (HRI). Predicting HRI cases and identifying periods of elevated risk can support public health preparedness. In South Korea, the current heatwave warning system is based on apparent temperature. Warnings based on predicted HRI cases could complement the current heatwave warning system by identifying additional periods of elevated HRI risk. Because HRI risk varies according to climatic, demographic, and regional characteristics, region-specific assessment can provide additional information for heat-risk management.",
+          "This study aimed to predict daily HRI cases across 16 regions in South Korea using machine learning models and to identify periods of elevated HRI risk based on the predicted cases.",
+          "We used linear regression (LR), random forest (RF), extreme gradient boosting (XGB), and long short-term memory (LSTM) models with meteorological, heat-related, and regional characteristic features. HRI risk criteria (levels 1‐4) were applied to the predicted cases, and level 3 and 4 days were defined as HRI warning days. To assess the complementary role of HRI warnings based on predicted cases, the complementary warning probability (CWP) was defined as the proportion of days when observed HRI cases reached the corresponding risk level among days when predicted HRI cases reached level 3 or 4, but no corresponding Korea Meteorological Administration (KMA) heatwave warning was issued. A hockey stick regression model was used to examine rapid increases in HRI cases associated with wet-bulb globe temperature (WBGT) across regions and periods. Future HRI cases were projected across 16 regions from 2024 to 2070 under 4 shared socioeconomic pathway (SSP) scenarios.",
+          "Among the evaluated models, the LSTM model showed the best nationwide predictive performance during the 2022‐2023 test period (mean squared error=96.92; R2=0.86) and generally showed favorable predictive performance across regions compared with LR, RF, and XGB models. Relative WBGT and the proportion of older adults living alone were identified as key predictors. The HRI warnings based on predicted cases identified additional high-risk days without corresponding KMA heatwave warnings. Among these additional days, the CWP was 0.71 for level 3 and 1.00 for level 4. Across the SSP scenarios, additional HRI warning days without corresponding KMA heatwave warnings increased from 1 to 6 days at level 3 and 3 to 11 days at level 4 in 2040 to 12 to 27 days and 10 to 18 days, respectively, in 2070.",
+          "This study developed a machine learning approach to predict regional HRI cases and identify periods of elevated risk. Warnings based on predicted HRI cases identified additional high-risk periods without corresponding KMA heatwave warnings, which indicates their potential to complement the current heatwave warning system. The results also demonstrate regional variation in HRI risk and indicate how this risk could change under future climate scenarios."
+        ],
+        "terms": [
+          {
+            "term": "machine learning",
+            "definition": "Methods that learn patterns from data to support prediction or other tasks."
+          },
+          {
+            "term": "random forest",
+            "definition": "An ensemble method that combines predictions from multiple decision trees."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis study aimed to predict daily HRI cases across 16 regions in South Korea using _____ models and to identify periods of elevated HRI risk based on the predicted cases.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "greenhouse gas",
+                "explanation": "This is not the expression used in this sentence. A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance."
+              },
+              {
+                "id": "b",
+                "text": "machine learning",
+                "explanation": "The original abstract uses this expression. Methods that learn patterns from data to support prediction or other tasks."
+              },
+              {
+                "id": "c",
+                "text": "monte carlo simulation",
+                "explanation": "This is not the expression used in this sentence. Repeated calculations using inputs sampled from specified probability distributions."
+              },
+              {
+                "id": "d",
+                "text": "trade-off",
+                "explanation": "This is not the expression used in this sentence. A situation in which improving one outcome comes at the expense of another."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: machine learning. Methods that learn patterns from data to support prediction or other tasks. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nWe used linear regression (LR), _____ (RF), extreme gradient boosting (XGB), and long short-term memory (LSTM) models with meteorological, heat-related, and regional characteristic features.",
+            "paragraphs": [
+              3
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "random forest",
+                "explanation": "The original abstract uses this expression. An ensemble method that combines predictions from multiple decision trees."
+              },
+              {
+                "id": "b",
+                "text": "renewable energy",
+                "explanation": "This is not the expression used in this sentence. Energy obtained from sources that are naturally replenished on human timescales."
+              },
+              {
+                "id": "c",
+                "text": "watershed",
+                "explanation": "This is not the expression used in this sentence. An area of land that drains water toward a common outlet."
+              },
+              {
+                "id": "d",
+                "text": "exposure assessment",
+                "explanation": "This is not the expression used in this sentence. The estimation or measurement of contact with a physical, chemical or biological agent."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: random forest. An ensemble method that combines predictions from multiple decision trees. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThis study developed a machine learning approach to predict regional HRI cases and identify periods of elevated risk. Warnings based on predicted HRI cases identified additional high-risk periods without corresponding KMA heatwave warnings, which indicates their potential to complement the current heatwave warning system. The results also demonstrate regional variation in HRI risk and indicate how this risk could change under future climate scenarios.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-02",
+        "addedAt": "2026-12-05T13:45:11Z"
+      }
+    },
+    {
+      "title": "Growing Environment Is More Important Than Induced Defenses for Predicting Intraspecific Variation in Chemistry and Consumption of Riparian Tree Leaves",
+      "paragraphs": [
+        "Changing climates threaten to disrupt the function of riparian areas as biodiversity hotspots and providers of important ecosystem services. In the American Southwest, leaf litter from terrestrial riparian trees, such as the foundation species Populus fremontii , provides nutrients that support aquatic species, linking these ecosystems. Changes in the trait characteristics of P. fremontii can therefore have consequences for aquatic functioning and food webs. Here, we investigated how interactive genetic and environmental effects alter the leaf traits of these trees, and subsequently how this shapes the shredding rate of an aquatic invertebrate shredder, the caddisfly larvae Phylloicus mexicanus. We used an experimental design of two common gardens spanning a temperature contrast on the warmer end of the P. fremontii range, each containing six clonal genotypes originating from across the species' climatic range. For each genotype in each garden, we then applied a herbivory treatment to simulate the increased insect activity predicted to accompany warming climates and compared this to control trees. We found significant induction effects on carbon to nitrogen ratio and phenolic glycosides, and marginal effects on condensed tannins, but these effects did not translate into effects on shredding. However, genetics (G) and environment (E) interactively shaped both leaf traits and shredding rates much more than simulated herbivory (1.4 to 45 times more for leaf traits and 18 times more for shredding rates). Interestingly, the highest shredding rates were observed when the garden climate was closer to the climate at the genotype's origin. Using only directly measured traits, variation in shredding rates was best explained by a combination of carbon to nitrogen ratio and leaf area, which are influenced by garden and environment. Our findings confirm that genetic and environmental variation in this foundation tree species directly and indirectly influence nutrient flows to aquatic systems by altering trait‐based species interactions."
+      ],
+      "authors": "Claire W. Asmussen, Olivia A. Steinmetz, Mark R. Zierden, Richard L. Lindroth, Thomas G. Whitham, Gerard J. Allan, Rebecca J. Best",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.74847",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "2866f48e29e924110719a4e3830c4441c4598923223f9da3e79283e510204b3d",
+      "pmcid": "PMC13831282",
+      "publishedAt": "2026-12-03",
+      "addedAt": "2026-12-05T13:45:11Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13831282",
+        "kind": "article",
+        "title": "Growing Environment Is More Important Than Induced Defenses for Predicting Intraspecific Variation in Chemistry and Consumption of Riparian Tree Leaves",
+        "authors": "Claire W. Asmussen, Olivia A. Steinmetz, Mark R. Zierden, Richard L. Lindroth, Thomas G. Whitham, Gerard J. Allan, Rebecca J. Best",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831282/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "2866f48e29e924110719a4e3830c4441c4598923223f9da3e79283e510204b3d",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-03",
+        "doi": "10.1002/ece3.74847"
+      },
+      "lesson": {
+        "id": "literature-pmc13831282",
+        "version": 1,
+        "title": "Growing Environment Is More Important Than Induced Defenses for Predicting Intraspecific Variation in Chemistry and Consumption of Riparian Tree Leaves",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-03",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13831282",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Changing climates threaten to disrupt the function of riparian areas as biodiversity hotspots and providers of important ecosystem services. In the American Southwest, leaf litter from terrestrial riparian trees, such as the foundation species Populus fremontii , provides nutrients that support aquatic species, linking these ecosystems. Changes in the trait characteristics of P. fremontii can therefore have consequences for aquatic functioning and food webs. Here, we investigated how interactive genetic and environmental effects alter the leaf traits of these trees, and subsequently how this shapes the shredding rate of an aquatic invertebrate shredder, the caddisfly larvae Phylloicus mexicanus. We used an experimental design of two common gardens spanning a temperature contrast on the warmer end of the P. fremontii range, each containing six clonal genotypes originating from across the species' climatic range. For each genotype in each garden, we then applied a herbivory treatment to simulate the increased insect activity predicted to accompany warming climates and compared this to control trees. We found significant induction effects on carbon to nitrogen ratio and phenolic glycosides, and marginal effects on condensed tannins, but these effects did not translate into effects on shredding. However, genetics (G) and environment (E) interactively shaped both leaf traits and shredding rates much more than simulated herbivory (1.4 to 45 times more for leaf traits and 18 times more for shredding rates). Interestingly, the highest shredding rates were observed when the garden climate was closer to the climate at the genotype's origin. Using only directly measured traits, variation in shredding rates was best explained by a combination of carbon to nitrogen ratio and leaf area, which are influenced by garden and environment. Our findings confirm that genetic and environmental variation in this foundation tree species directly and indirectly influence nutrient flows to aquatic systems by altering trait‐based species interactions."
+        ],
+        "terms": [
+          {
+            "term": "ecosystem services",
+            "definition": "Benefits people obtain from ecosystems, such as water regulation and food provision."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nChanging climates threaten to disrupt the function of riparian areas as biodiversity hotspots and providers of important _____.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "ecosystem services",
+                "explanation": "The original abstract uses this expression. Benefits people obtain from ecosystems, such as water regulation and food provision."
+              },
+              {
+                "id": "b",
+                "text": "systematic error",
+                "explanation": "This is not the expression used in this sentence. An error that consistently shifts an estimate in a particular direction."
+              },
+              {
+                "id": "c",
+                "text": "biomagnification",
+                "explanation": "This is not the expression used in this sentence. An increase in a substance's concentration at higher trophic levels in a food web."
+              },
+              {
+                "id": "d",
+                "text": "default emission factor",
+                "explanation": "This is not the expression used in this sentence. A reference factor supplied for use when an appropriate more specific factor is unavailable."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: ecosystem services. Benefits people obtain from ecosystems, such as water regulation and food provision. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nChanging climates threaten to disrupt the function of riparian areas as _____ hotspots and providers of important ecosystem services.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "land-use change",
+                "explanation": "This is not the expression used in this sentence. A change in how an area of land is used or managed."
+              },
+              {
+                "id": "b",
+                "text": "bioaccumulation",
+                "explanation": "This is not the expression used in this sentence. The build-up of a substance in an organism from environmental and dietary sources over time."
+              },
+              {
+                "id": "c",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "d",
+                "text": "double counting",
+                "explanation": "This is not the expression used in this sentence. Including the same activity or emissions more than once in a total."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nChanging climates threaten to disrupt the function of riparian areas as biodiversity hotspots and providers of important ecosystem services. In the American Southwest, leaf litter from terrestrial riparian trees, such as the foundation species Populus fremontii , provides nutrients that support aquatic species, linking these ecosystems. Changes in the trait characteristics of P. fremontii can therefore have consequences for aquatic functioning and food webs. Here, we investigated how interactive genetic and environmental effects alter the leaf traits of these trees, and subsequently how this shapes the shredding rate of an aquatic invertebrate shredder, the caddisfly larvae Phylloicus mexicanus. We used an experimental design of two common gardens spanning a temperature contrast on the warmer end of the P. fremontii range, each containing six clonal genotypes originating from across the species' climatic range. For each genotype in each garden, we then applied a herbivory treatment to simulate the increased insect activity predicted to accompany warming climates and compared this to control trees. We found significant induction effects on carbon to nitrogen ratio and phenolic glycosides, and marginal effects on condensed tannins, but these effects did not translate into effects on shredding. However, genetics (G) and environment (E) interactively shaped both leaf traits and shredding rates much more than simulated herbivory (1.4 to 45 times more for leaf traits and 18 times more for shredding rates). Interestingly, the highest shredding rates were observed when the garden climate was closer to the climate at the genotype's origin. Using only directly measured traits, variation in shredding rates was best explained by a combination of carbon to nitrogen ratio and leaf area, which are influenced by garden and environment. Our findings confirm that genetic and environmental variation in this foundation tree species directly and indirectly influence nutrient flows to aquatic systems by altering trait‐based species interactions.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-03",
+        "addedAt": "2026-12-05T13:45:11Z"
+      }
     }
   ],
   "vocabulary": [
@@ -13122,6 +13576,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-05T13:45:11Z",
+      "added": 3,
+      "total": 86,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 278,
+        "xmlInspected": 6,
+        "cachedSkipped": 2,
+        "unavailable": 0,
+        "ineligible": 3,
+        "duplicate": 0,
+        "insufficientTerms": 0,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-04T05:35:36Z",
       "added": 3,
       "total": 83,
@@ -13584,151 +14054,11 @@
         "insufficientTerms": 10,
         "passes": 2
       }
-    },
-    {
-      "checkedAt": "2026-11-09T22:43:50Z",
-      "added": 3,
-      "total": 45,
-      "vocabularyAdded": 2,
-      "screening": {
-        "candidates": 271,
-        "xmlInspected": 26,
-        "cachedSkipped": 11,
-        "unavailable": 0,
-        "ineligible": 13,
-        "duplicate": 0,
-        "insufficientTerms": 10,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13777093",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13791965",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13796461",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13797745",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13797747",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13799070",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13799172",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13800147",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13801638",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13801717",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13801773",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13802032",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13802169",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13802481",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13802805",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13803165",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13804079",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13805308",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13806704",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13806763",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13806837",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13807738",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13807802",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13807983",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13808200",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13808516",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13808627",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13809264",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13809515",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13809523",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
-      {
-        "pmcid": "PMC13810152",
-        "checkedAt": "2026-11-27T21:40:18Z"
-      },
       {
         "pmcid": "PMC13721432",
         "checkedAt": "2026-11-28T20:36:55Z"
@@ -14140,6 +14470,18 @@
       {
         "pmcid": "PMC13825020",
         "checkedAt": "2026-12-04T05:35:36Z"
+      },
+      {
+        "pmcid": "PMC13830014",
+        "checkedAt": "2026-12-05T13:45:11Z"
+      },
+      {
+        "pmcid": "PMC13833013",
+        "checkedAt": "2026-12-05T13:45:11Z"
+      },
+      {
+        "pmcid": "PMC13833273",
+        "checkedAt": "2026-12-05T13:45:11Z"
       }
     ]
   }
