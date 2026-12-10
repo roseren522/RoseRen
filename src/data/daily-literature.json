@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-05T20:56:19Z",
-  "lastAddedAt": "2026-12-05T20:56:19Z",
+  "lastCheckedAt": "2026-12-10T03:44:24Z",
+  "lastAddedAt": "2026-12-10T03:44:24Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -13133,6 +13133,435 @@
         "publishedAt": "2026-12-01",
         "addedAt": "2026-12-05T20:56:19Z"
       }
+    },
+    {
+      "title": "Responses of Native and Invasive Wetland Plants to Sea‐Level Rise in the California Delta",
+      "paragraphs": [
+        "Increasing salinity from sea‐level rise imposes osmotic and ionic stress on emergent wetland plants, yet the mechanisms governing species‐specific tolerance remain poorly understood. We investigated how salinity affects the physiology and productivity of two dominant species in California's Sacramento‐San Joaquin Delta: the native Schoenoplectus acutus and the invasive Phragmites australis . In a greenhouse experiment, we grew each species under four salinity levels (0, 2, 10, 20 ppt) and quantified stomatal conductance, leaf gas exchange, leaf water potential, aboveground productivity, and mortality. P. australis showed markedly higher salinity tolerance, maintaining greater stomatal conductance and survival than S. acutus , which experienced declines in aboveground biomass and near‐total mortality at 20 ppt. Although P. australis exhibited more negative leaf water potential than S. acutus , it maintained aboveground biomass and survival, consistent with a possible active osmotic adjustment rather than passive water stress. These contrasting responses reveal distinct water‐relations strategies underlying salinity tolerance in a native‐invasive pair and add evidence of P. australis tolerance at 20 ppt, a salinity level rarely represented in previous experimental studies. Such physiological differences, observed under controlled greenhouse conditions and without a direct test of competition, suggest that P. australis may be better able than S. acutus to persist in increasingly saline wetlands, with potential implications for restoration and native biodiversity under accelerating sea‐level rise."
+      ],
+      "authors": "Eric Romero, Rebecca H. Consaga, Paul O. Seibert, Cynthia Gerlein‐Safdi",
+      "journal": "Plant-Environment Interactions",
+      "doi": "10.1002/pei3.70262",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "12d7363d55d4132b7ebcc6135ffab5146bc579554e5f1d5df0ee8f97a451d638",
+      "pmcid": "PMC13842722",
+      "publishedAt": "2026-12-07",
+      "addedAt": "2026-12-10T03:44:24Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13842722",
+        "kind": "article",
+        "title": "Responses of Native and Invasive Wetland Plants to Sea‐Level Rise in the California Delta",
+        "authors": "Eric Romero, Rebecca H. Consaga, Paul O. Seibert, Cynthia Gerlein‐Safdi",
+        "organization": "Plant-Environment Interactions",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13842722/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "12d7363d55d4132b7ebcc6135ffab5146bc579554e5f1d5df0ee8f97a451d638",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-07",
+        "doi": "10.1002/pei3.70262"
+      },
+      "lesson": {
+        "id": "literature-pmc13842722",
+        "version": 1,
+        "title": "Responses of Native and Invasive Wetland Plants to Sea‐Level Rise in the California Delta",
+        "subtitle": "Open-access abstract · Plant-Environment Interactions · 2026-12-07",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13842722",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Increasing salinity from sea‐level rise imposes osmotic and ionic stress on emergent wetland plants, yet the mechanisms governing species‐specific tolerance remain poorly understood. We investigated how salinity affects the physiology and productivity of two dominant species in California's Sacramento‐San Joaquin Delta: the native Schoenoplectus acutus and the invasive Phragmites australis . In a greenhouse experiment, we grew each species under four salinity levels (0, 2, 10, 20 ppt) and quantified stomatal conductance, leaf gas exchange, leaf water potential, aboveground productivity, and mortality. P. australis showed markedly higher salinity tolerance, maintaining greater stomatal conductance and survival than S. acutus , which experienced declines in aboveground biomass and near‐total mortality at 20 ppt. Although P. australis exhibited more negative leaf water potential than S. acutus , it maintained aboveground biomass and survival, consistent with a possible active osmotic adjustment rather than passive water stress. These contrasting responses reveal distinct water‐relations strategies underlying salinity tolerance in a native‐invasive pair and add evidence of P. australis tolerance at 20 ppt, a salinity level rarely represented in previous experimental studies. Such physiological differences, observed under controlled greenhouse conditions and without a direct test of competition, suggest that P. australis may be better able than S. acutus to persist in increasingly saline wetlands, with potential implications for restoration and native biodiversity under accelerating sea‐level rise."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "restoration",
+            "definition": "Actions intended to assist the recovery of a degraded ecosystem or system."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nacutus to persist in increasingly saline wetlands, with potential implications for restoration and native _____ under accelerating sea‐level rise.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "time series",
+                "explanation": "This is not the expression used in this sentence. An ordered sequence of estimates or observations over time."
+              },
+              {
+                "id": "b",
+                "text": "reproducibility",
+                "explanation": "This is not the expression used in this sentence. The ability to obtain consistent results using the same data and analytical procedures."
+              },
+              {
+                "id": "c",
+                "text": "urban heat island",
+                "explanation": "This is not the expression used in this sentence. The tendency for an urban area to be warmer than its surroundings under specified conditions."
+              },
+              {
+                "id": "d",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nacutus to persist in increasingly saline wetlands, with potential implications for _____ and native biodiversity under accelerating sea‐level rise.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "restoration",
+                "explanation": "The original abstract uses this expression. Actions intended to assist the recovery of a degraded ecosystem or system."
+              },
+              {
+                "id": "b",
+                "text": "default emission factor",
+                "explanation": "This is not the expression used in this sentence. A reference factor supplied for use when an appropriate more specific factor is unavailable."
+              },
+              {
+                "id": "c",
+                "text": "correlation",
+                "explanation": "This is not the expression used in this sentence. A statistical relationship in how two quantities vary together."
+              },
+              {
+                "id": "d",
+                "text": "effect size",
+                "explanation": "This is not the expression used in this sentence. A quantitative measure of the magnitude of a difference or association."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: restoration. Actions intended to assist the recovery of a degraded ecosystem or system. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nIncreasing salinity from sea‐level rise imposes osmotic and ionic stress on emergent wetland plants, yet the mechanisms governing species‐specific tolerance remain poorly understood. We investigated how salinity affects the physiology and productivity of two dominant species in California's Sacramento‐San Joaquin Delta: the native Schoenoplectus acutus and the invasive Phragmites australis . In a greenhouse experiment, we grew each species under four salinity levels (0, 2, 10, 20 ppt) and quantified stomatal conductance, leaf gas exchange, leaf water potential, aboveground productivity, and mortality. P. australis showed markedly higher salinity tolerance, maintaining greater stomatal conductance and survival than S. acutus , which experienced declines in aboveground biomass and near‐total mortality at 20 ppt. Although P. australis exhibited more negative leaf water potential than S. acutus , it maintained aboveground biomass and survival, consistent with a possible active osmotic adjustment rather than passive water stress. These contrasting responses reveal distinct water‐relations strategies underlying salinity tolerance in a native‐invasive pair and add evidence of P. australis tolerance at 20 ppt, a salinity level rarely represented in previous experimental studies. Such physiological differences, observed under controlled greenhouse conditions and without a direct test of competition, suggest that P. australis may be better able than S. acutus to persist in increasingly saline wetlands, with potential implications for restoration and native biodiversity under accelerating sea‐level rise.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-07",
+        "addedAt": "2026-12-10T03:44:24Z"
+      }
+    },
+    {
+      "title": "Facile approaches to the self-assembly of silver nanoplates for efficient SERS detection of polyethylene microplastics and sulfathiazole antibiotics",
+      "paragraphs": [
+        "Microplastics (MPs) and antibiotic residues are two persistent contaminants of water bodies, for which sensitive and low-cost detection methods are needed. In this work, large silver nanoplates (l-SNPs) were used in two assembly configurations for the surface-enhanced Raman scattering (SERS) detection of polyethylene (PE) microplastics and of the antibiotic sulfathiazole (STZ). The l-SNPs with an average size of about 151 nm were synthesized by a seed-mediated method in which the seed size and volume were varied to tune the localized surface plasmon resonance from the visible to the near-infrared region. For PE detection, the l-SNPs and the PE MPs were co-self-assembled at a water–hexane interface through electrostatic interaction, giving a densely packed, particle-decorated SERS substrate with a limit of detection (LOD) of 1.33 mg·L−1 and a limit of quantification (LOQ) of 4.04 mg·L−1 in deionized water with a spot-to-spot relative standard deviation (RSD) of 7.5% on one substrate and an RSD of 17.1% between nine substrates prepared from three independent l-SNP batches. PE MPs were also detected in spiked tap water at 20–50 mg·L−1. For STZ detection, the l-SNPs were assembled into a planar film on a copper substrate (l-SNPs/Cu), onto which the STZ solution was deposited directly, giving an LOD of 0.040 mg·L−1 and an LOQ of 0.121 mg·L−1. The results show that the same l-SNPs can be adapted, through the way they are assembled, to a particulate analyte and to a small dissolved molecule, which makes l-SNP-based SERS substrates suitable for environmental monitoring."
+      ],
+      "authors": "Anh Thi Ngoc Quang, Phan Van Phuoc, Thu Anh Nguyen, Sy Van Vu, Nhu-Bao Trinh, Van-Nam Dao, Van-Dung Le, Khuong Quoc Vo",
+      "journal": "Beilstein Journal of Nanotechnology",
+      "doi": "10.3762/bjnano.17.117",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "0f165c10b04256c53441d06a4915c971a5484433bdfbd81a05bee45d7b23388b",
+      "pmcid": "PMC13842653",
+      "publishedAt": "2026-12-02",
+      "addedAt": "2026-12-10T03:44:24Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13842653",
+        "kind": "article",
+        "title": "Facile approaches to the self-assembly of silver nanoplates for efficient SERS detection of polyethylene microplastics and sulfathiazole antibiotics",
+        "authors": "Anh Thi Ngoc Quang, Phan Van Phuoc, Thu Anh Nguyen, Sy Van Vu, Nhu-Bao Trinh, Van-Nam Dao, Van-Dung Le, Khuong Quoc Vo",
+        "organization": "Beilstein Journal of Nanotechnology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13842653/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "0f165c10b04256c53441d06a4915c971a5484433bdfbd81a05bee45d7b23388b",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-02",
+        "doi": "10.3762/bjnano.17.117"
+      },
+      "lesson": {
+        "id": "literature-pmc13842653",
+        "version": 1,
+        "title": "Facile approaches to the self-assembly of silver nanoplates for efficient SERS detection of polyethylene microplastics and sulfathiazole antibiotics",
+        "subtitle": "Open-access abstract · Beilstein Journal of Nanotechnology · 2026-12-02",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13842653",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Microplastics (MPs) and antibiotic residues are two persistent contaminants of water bodies, for which sensitive and low-cost detection methods are needed. In this work, large silver nanoplates (l-SNPs) were used in two assembly configurations for the surface-enhanced Raman scattering (SERS) detection of polyethylene (PE) microplastics and of the antibiotic sulfathiazole (STZ). The l-SNPs with an average size of about 151 nm were synthesized by a seed-mediated method in which the seed size and volume were varied to tune the localized surface plasmon resonance from the visible to the near-infrared region. For PE detection, the l-SNPs and the PE MPs were co-self-assembled at a water–hexane interface through electrostatic interaction, giving a densely packed, particle-decorated SERS substrate with a limit of detection (LOD) of 1.33 mg·L−1 and a limit of quantification (LOQ) of 4.04 mg·L−1 in deionized water with a spot-to-spot relative standard deviation (RSD) of 7.5% on one substrate and an RSD of 17.1% between nine substrates prepared from three independent l-SNP batches. PE MPs were also detected in spiked tap water at 20–50 mg·L−1. For STZ detection, the l-SNPs were assembled into a planar film on a copper substrate (l-SNPs/Cu), onto which the STZ solution was deposited directly, giving an LOD of 0.040 mg·L−1 and an LOQ of 0.121 mg·L−1. The results show that the same l-SNPs can be adapted, through the way they are assembled, to a particulate analyte and to a small dissolved molecule, which makes l-SNP-based SERS substrates suitable for environmental monitoring."
+        ],
+        "terms": [
+          {
+            "term": "standard deviation",
+            "definition": "A measure of how widely values are dispersed around their mean."
+          },
+          {
+            "term": "microplastics",
+            "definition": "Small plastic particles, commonly defined as being less than five millimetres in size."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nFor PE detection, the l-SNPs and the PE MPs were co-self-assembled at a water–hexane interface through electrostatic interaction, giving a densely packed, particle-decorated SERS substrate with a limit of detection (LOD) of 1.33 mg·L−1 and a limit of quantification (LOQ) of 4.04 mg·L−1 in deionized water with a spot-to-spot relative _____ (RSD) of 7.5% on one substrate and an RSD of 17.1% between nine substrates prepared from three independent l-SNP batches.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "regression analysis",
+                "explanation": "This is not the expression used in this sentence. Statistical modeling of the relationship between a response and explanatory variables."
+              },
+              {
+                "id": "b",
+                "text": "standard deviation",
+                "explanation": "The original abstract uses this expression. A measure of how widely values are dispersed around their mean."
+              },
+              {
+                "id": "c",
+                "text": "aerosol optical depth",
+                "explanation": "This is not the expression used in this sentence. A measure of the attenuation of light by aerosols through an atmospheric column."
+              },
+              {
+                "id": "d",
+                "text": "nitrous oxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas N₂O."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: standard deviation. A measure of how widely values are dispersed around their mean. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ (MPs) and antibiotic residues are two persistent contaminants of water bodies, for which sensitive and low-cost detection methods are needed.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "microplastics",
+                "explanation": "The original abstract uses this expression. Small plastic particles, commonly defined as being less than five millimetres in size."
+              },
+              {
+                "id": "b",
+                "text": "carbon footprint",
+                "explanation": "This is not the expression used in this sentence. An estimate of greenhouse-gas emissions associated with a defined activity, product or organisation."
+              },
+              {
+                "id": "c",
+                "text": "hourly averages",
+                "explanation": "This is not the expression used in this sentence. Values averaged over an hour rather than measured at a single instant."
+              },
+              {
+                "id": "d",
+                "text": "variability",
+                "explanation": "This is not the expression used in this sentence. Real differences across time, space, or members of a population."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: microplastics. Small plastic particles, commonly defined as being less than five millimetres in size. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nMicroplastics (MPs) and antibiotic residues are two persistent contaminants of water bodies, for which sensitive and low-cost detection methods are needed. In this work, large silver nanoplates (l-SNPs) were used in two assembly configurations for the surface-enhanced Raman scattering (SERS) detection of polyethylene (PE) microplastics and of the antibiotic sulfathiazole (STZ). The l-SNPs with an average size of about 151 nm were synthesized by a seed-mediated method in which the seed size and volume were varied to tune the localized surface plasmon resonance from the visible to the near-infrared region. For PE detection, the l-SNPs and the PE MPs were co-self-assembled at a water–hexane interface through electrostatic interaction, giving a densely packed, particle-decorated SERS substrate with a limit of detection (LOD) of 1.33 mg·L−1 and a limit of quantification (LOQ) of 4.04 mg·L−1 in deionized water with a spot-to-spot relative standard deviation (RSD) of 7.5% on one substrate and an RSD of 17.1% between nine substrates prepared from three independent l-SNP batches. PE MPs were also detected in spiked tap water at 20–50 mg·L−1. For STZ detection, the l-SNPs were assembled into a planar film on a copper substrate (l-SNPs/Cu), onto which the STZ solution was deposited directly, giving an LOD of 0.040 mg·L−1 and an LOQ of 0.121 mg·L−1. The results show that the same l-SNPs can be adapted, through the way they are assembled, to a particulate analyte and to a small dissolved molecule, which makes l-SNP-based SERS substrates suitable for environmental monitoring.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-02",
+        "addedAt": "2026-12-10T03:44:24Z"
+      }
+    },
+    {
+      "title": "Drivers of benthic and planktonic algal community composition and diversity in a dynamic floodplain system",
+      "paragraphs": [
+        "The patterns of alpha diversity and local contribution to beta diversity were examined for phytoplankton and phytobenthos collected from 18 sampling locations across the Danube River floodplain, considering a gradient of network connectivity (NC). We expected that (1) diversity of phytoplankton would be greatest at intermediate levels of network connectivity, (2) benthic diversity show greater temporal stability due to the stabilising effect of substrate, and (3) stochastic processes would be the main drivers of phytoplankton community dynamics, with their effects modulated by network connectivity. Diversity, local contribution to beta diversity (LCBD), and community composition were analysed using multivariate ordination, variance partitioning, and partial least squares regression against hydrology, time, and environment. A total of 573 algal taxa (449 phytoplankton; 405 phytobenthos) were identified. The results demonstrated that despite undergoing considerable temporal turnover and variation in LCBD from year to year, planktonic communities were primarily driven by hydrological variability, and environmental conditions. In contrast, benthic communities exhibited much less temporal variability, and were primarily structured by substrate type, shading, and water chemistry. Therefore, algal communities in floodplain ecosystems are structured by contrasting processes depending on habitat characteristics (benthic vs planktonic). Benthic assemblages were primarily structured by local habitat conditions such as substrate stability and macrophyte cover, indicating strong environmental filtering linked to persistent benthic niches, whereas planktonic assemblages showed weaker links to measured environmental drivers and stronger responses to hydrological variability and connectivity-mediated dispersal. Preserving habitat mosaics and maintaining network connectivity gradients that support both hydrological exchange and habitat heterogeneity are vital for maintaining the biodiversity of floodplain ecosystems."
+      ],
+      "authors": "Olena P. Bilous, Elisabeth Bondar-Kunze, Andrea Funk, Oleksandr Polishchuk, Marco Cantonati, Bart Van de Vijver, Zlatko Levkov, Saúl Blanco, Marie-Christine Moser, Thomas Hein",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0364220",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "2a3e67693072c42752968d605b6888132d7fb8cc5322d326ca7ef67bfeea411a",
+      "pmcid": "PMC13843965",
+      "publishedAt": "2026-12-07",
+      "addedAt": "2026-12-10T03:44:24Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13843965",
+        "kind": "article",
+        "title": "Drivers of benthic and planktonic algal community composition and diversity in a dynamic floodplain system",
+        "authors": "Olena P. Bilous, Elisabeth Bondar-Kunze, Andrea Funk, Oleksandr Polishchuk, Marco Cantonati, Bart Van de Vijver, Zlatko Levkov, Saúl Blanco, Marie-Christine Moser, Thomas Hein",
+        "organization": "PLOS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843965/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "2a3e67693072c42752968d605b6888132d7fb8cc5322d326ca7ef67bfeea411a",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-07",
+        "doi": "10.1371/journal.pone.0364220"
+      },
+      "lesson": {
+        "id": "literature-pmc13843965",
+        "version": 1,
+        "title": "Drivers of benthic and planktonic algal community composition and diversity in a dynamic floodplain system",
+        "subtitle": "Open-access abstract · PLOS One · 2026-12-07",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13843965",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The patterns of alpha diversity and local contribution to beta diversity were examined for phytoplankton and phytobenthos collected from 18 sampling locations across the Danube River floodplain, considering a gradient of network connectivity (NC). We expected that (1) diversity of phytoplankton would be greatest at intermediate levels of network connectivity, (2) benthic diversity show greater temporal stability due to the stabilising effect of substrate, and (3) stochastic processes would be the main drivers of phytoplankton community dynamics, with their effects modulated by network connectivity. Diversity, local contribution to beta diversity (LCBD), and community composition were analysed using multivariate ordination, variance partitioning, and partial least squares regression against hydrology, time, and environment. A total of 573 algal taxa (449 phytoplankton; 405 phytobenthos) were identified. The results demonstrated that despite undergoing considerable temporal turnover and variation in LCBD from year to year, planktonic communities were primarily driven by hydrological variability, and environmental conditions. In contrast, benthic communities exhibited much less temporal variability, and were primarily structured by substrate type, shading, and water chemistry. Therefore, algal communities in floodplain ecosystems are structured by contrasting processes depending on habitat characteristics (benthic vs planktonic). Benthic assemblages were primarily structured by local habitat conditions such as substrate stability and macrophyte cover, indicating strong environmental filtering linked to persistent benthic niches, whereas planktonic assemblages showed weaker links to measured environmental drivers and stronger responses to hydrological variability and connectivity-mediated dispersal. Preserving habitat mosaics and maintaining network connectivity gradients that support both hydrological exchange and habitat heterogeneity are vital for maintaining the biodiversity of floodplain ecosystems."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nPreserving habitat mosaics and maintaining network connectivity gradients that support both hydrological exchange and habitat heterogeneity are vital for maintaining the _____ of floodplain ecosystems.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "normal distribution",
+                "explanation": "This is not the expression used in this sentence. A symmetric probability distribution often used for relatively small uncertainties."
+              },
+              {
+                "id": "b",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "c",
+                "text": "radiative forcing",
+                "explanation": "This is not the expression used in this sentence. A change in the net energy flux in the Earth system caused by a specified driver."
+              },
+              {
+                "id": "d",
+                "text": "double counting",
+                "explanation": "This is not the expression used in this sentence. Including the same activity or emissions more than once in a total."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe results demonstrated that despite undergoing considerable temporal turnover and variation in LCBD from year to year, planktonic communities were primarily driven by hydrological _____, and environmental conditions.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "b",
+                "text": "neural network",
+                "explanation": "This is not the expression used in this sentence. A computational model built from connected units whose parameters are adjusted using data."
+              },
+              {
+                "id": "c",
+                "text": "monitoring networks",
+                "explanation": "This is not the expression used in this sentence. Organised systems of observation sites and measurement programmes."
+              },
+              {
+                "id": "d",
+                "text": "decarbonization",
+                "explanation": "This is not the expression used in this sentence. The reduction of carbon dioxide emissions associated with an activity or system."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe patterns of alpha diversity and local contribution to beta diversity were examined for phytoplankton and phytobenthos collected from 18 sampling locations across the Danube River floodplain, considering a gradient of network connectivity (NC). We expected that (1) diversity of phytoplankton would be greatest at intermediate levels of network connectivity, (2) benthic diversity show greater temporal stability due to the stabilising effect of substrate, and (3) stochastic processes would be the main drivers of phytoplankton community dynamics, with their effects modulated by network connectivity. Diversity, local contribution to beta diversity (LCBD), and community composition were analysed using multivariate ordination, variance partitioning, and partial least squares regression against hydrology, time, and environment. A total of 573 algal taxa (449 phytoplankton; 405 phytobenthos) were identified. The results demonstrated that despite undergoing considerable temporal turnover and variation in LCBD from year to year, planktonic communities were primarily driven by hydrological variability, and environmental conditions. In contrast, benthic communities exhibited much less temporal variability, and were primarily structured by substrate type, shading, and water chemistry. Therefore, algal communities in floodplain ecosystems are structured by contrasting processes depending on habitat characteristics (benthic vs planktonic). Benthic assemblages were primarily structured by local habitat conditions such as substrate stability and macrophyte cover, indicating strong environmental filtering linked to persistent benthic niches, whereas planktonic assemblages showed weaker links to measured environmental drivers and stronger responses to hydrological variability and connectivity-mediated dispersal. Preserving habitat mosaics and maintaining network connectivity gradients that support both hydrological exchange and habitat heterogeneity are vital for maintaining the biodiversity of floodplain ecosystems.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-07",
+        "addedAt": "2026-12-10T03:44:24Z"
+      }
     }
   ],
   "vocabulary": [
@@ -14021,6 +14450,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-10T03:44:24Z",
+      "added": 3,
+      "total": 92,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 282,
+        "xmlInspected": 19,
+        "cachedSkipped": 3,
+        "unavailable": 0,
+        "ineligible": 14,
+        "duplicate": 0,
+        "insufficientTerms": 2,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-05T20:56:19Z",
       "added": 3,
       "total": 89,
@@ -14483,187 +14928,11 @@
         "insufficientTerms": 19,
         "passes": 3
       }
-    },
-    {
-      "checkedAt": "2026-11-11T19:52:59Z",
-      "added": 3,
-      "total": 51,
-      "vocabularyAdded": 2,
-      "screening": {
-        "candidates": 271,
-        "xmlInspected": 78,
-        "cachedSkipped": 450,
-        "unavailable": 0,
-        "ineligible": 55,
-        "duplicate": 0,
-        "insufficientTerms": 20,
-        "passes": 3
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13735441",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13741482",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13752485",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13753433",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13754002",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13755521",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13760045",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13761542",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13766564",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13769278",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13777276",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13777993",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13793555",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13799078",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13800078",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13800303",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13800720",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13801123",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13802120",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13804445",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13804904",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13806023",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13806531",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13807598",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13807879",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13808646",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13808850",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13809099",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13809115",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13811784",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13812125",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13812141",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13812334",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13812537",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13813022",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13813953",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13814136",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13814532",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13814971",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
-      {
-        "pmcid": "PMC13815297",
-        "checkedAt": "2026-11-29T20:57:21Z"
-      },
       {
         "pmcid": "PMC13821011",
         "checkedAt": "2026-12-04T05:35:36Z"
@@ -14855,6 +15124,70 @@
       {
         "pmcid": "PMC13832452",
         "checkedAt": "2026-12-05T20:56:19Z"
+      },
+      {
+        "pmcid": "PMC13835842",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13836931",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13838070",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13838131",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13838734",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13839309",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13843466",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13843702",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13843901",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13844240",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13844298",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13844766",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13844776",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13845051",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13845242",
+        "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13846488",
+        "checkedAt": "2026-12-10T03:44:24Z"
       }
     ]
   }
