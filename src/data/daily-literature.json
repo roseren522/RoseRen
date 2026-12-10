@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-10T03:44:24Z",
-  "lastAddedAt": "2026-12-10T03:44:24Z",
+  "lastCheckedAt": "2026-12-10T20:02:38Z",
+  "lastAddedAt": "2026-12-10T20:02:38Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -13562,6 +13562,447 @@
         "publishedAt": "2026-12-07",
         "addedAt": "2026-12-10T03:44:24Z"
       }
+    },
+    {
+      "title": "Data‐Driven Design of MXenes for Energy Storage: From Structure Engineering to AI‐Guided Discovery",
+      "paragraphs": [
+        "The global transition toward electrification and renewable energy demands advanced high‐performance and sustainable energy storage systems. MXenes, a family of 2D transition metal carbides and nitrides, have emerged as promising candidates due to their high electrical conductivity, tunable surface chemistry, and layered structures enabling efficient ion transport. In recent years, the integration of artificial intelligence (AI), machine learning (ML), and data‐driven methodologies has revolutionized materials research by enabling accelerated discovery, predictive modeling, and rational design of high‐performance MXene‐based materials. This review provides a comprehensive overview of the latest advances in data‐driven strategies for the design and optimization of MXenes and their derivatives. Particular emphasis is placed on the application of ML algorithms for predicting electrochemical properties, identifying structure–property relationships, screening novel compositions, optimizing synthesis parameters, and enhancing device performance. Finally, the review highlights current challenges, emerging trends, and future opportunities for developing scalable, intelligent, and sustainable data‐driven MXene energy storage technologies, providing valuable insights for researchers seeking to advance the field of advanced electrochemical energy storage."
+      ],
+      "authors": "Digambar S. Sawant, Sampada V. Chavan, Heena S. Mulla, Chetankumar D. Chavare, Shriniwas B. Kulkarni, Deepak P. Dubal, Gaurav M. Lohar",
+      "journal": "Advanced Science",
+      "doi": "10.1002/advs.79101",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "7c14852863f7a9ce644f580c9d54e95301acb859f8f9f5c8054c044ad4349035",
+      "pmcid": "PMC13842458",
+      "publishedAt": "2026-12-07",
+      "addedAt": "2026-12-10T20:02:38Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13842458",
+        "kind": "article",
+        "title": "Data‐Driven Design of MXenes for Energy Storage: From Structure Engineering to AI‐Guided Discovery",
+        "authors": "Digambar S. Sawant, Sampada V. Chavan, Heena S. Mulla, Chetankumar D. Chavare, Shriniwas B. Kulkarni, Deepak P. Dubal, Gaurav M. Lohar",
+        "organization": "Advanced Science",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13842458/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "7c14852863f7a9ce644f580c9d54e95301acb859f8f9f5c8054c044ad4349035",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-07",
+        "doi": "10.1002/advs.79101"
+      },
+      "lesson": {
+        "id": "literature-pmc13842458",
+        "version": 1,
+        "title": "Data‐Driven Design of MXenes for Energy Storage: From Structure Engineering to AI‐Guided Discovery",
+        "subtitle": "Open-access abstract · Advanced Science · 2026-12-07",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13842458",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The global transition toward electrification and renewable energy demands advanced high‐performance and sustainable energy storage systems. MXenes, a family of 2D transition metal carbides and nitrides, have emerged as promising candidates due to their high electrical conductivity, tunable surface chemistry, and layered structures enabling efficient ion transport. In recent years, the integration of artificial intelligence (AI), machine learning (ML), and data‐driven methodologies has revolutionized materials research by enabling accelerated discovery, predictive modeling, and rational design of high‐performance MXene‐based materials. This review provides a comprehensive overview of the latest advances in data‐driven strategies for the design and optimization of MXenes and their derivatives. Particular emphasis is placed on the application of ML algorithms for predicting electrochemical properties, identifying structure–property relationships, screening novel compositions, optimizing synthesis parameters, and enhancing device performance. Finally, the review highlights current challenges, emerging trends, and future opportunities for developing scalable, intelligent, and sustainable data‐driven MXene energy storage technologies, providing valuable insights for researchers seeking to advance the field of advanced electrochemical energy storage."
+        ],
+        "terms": [
+          {
+            "term": "machine learning",
+            "definition": "Methods that learn patterns from data to support prediction or other tasks."
+          },
+          {
+            "term": "renewable energy",
+            "definition": "Energy obtained from sources that are naturally replenished on human timescales."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nIn recent years, the integration of artificial intelligence (AI), _____ (ML), and data‐driven methodologies has revolutionized materials research by enabling accelerated discovery, predictive modeling, and rational design of high‐performance MXene‐based materials.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "nitrogen fixation",
+                "explanation": "This is not the expression used in this sentence. The conversion of molecular nitrogen into chemically reactive nitrogen compounds."
+              },
+              {
+                "id": "b",
+                "text": "machine learning",
+                "explanation": "The original abstract uses this expression. Methods that learn patterns from data to support prediction or other tasks."
+              },
+              {
+                "id": "c",
+                "text": "nitrification",
+                "explanation": "This is not the expression used in this sentence. The biological oxidation of reduced nitrogen, commonly from ammonium toward nitrate."
+              },
+              {
+                "id": "d",
+                "text": "nitrogen deposition",
+                "explanation": "This is not the expression used in this sentence. The transfer of atmospheric nitrogen compounds to surfaces by wet and dry processes."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: machine learning. Methods that learn patterns from data to support prediction or other tasks. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe global transition toward electrification and _____ demands advanced high‐performance and sustainable energy storage systems.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "source categories",
+                "explanation": "This is not the expression used in this sentence. Groups of emissions sources defined for inventory reporting."
+              },
+              {
+                "id": "b",
+                "text": "ground truth",
+                "explanation": "This is not the expression used in this sentence. Reference observations used to assess or interpret remotely obtained data."
+              },
+              {
+                "id": "c",
+                "text": "overfitting",
+                "explanation": "This is not the expression used in this sentence. Fitting patterns specific to the training data that do not generalise well to new data."
+              },
+              {
+                "id": "d",
+                "text": "renewable energy",
+                "explanation": "The original abstract uses this expression. Energy obtained from sources that are naturally replenished on human timescales."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: renewable energy. Energy obtained from sources that are naturally replenished on human timescales. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe global transition toward electrification and renewable energy demands advanced high‐performance and sustainable energy storage systems. MXenes, a family of 2D transition metal carbides and nitrides, have emerged as promising candidates due to their high electrical conductivity, tunable surface chemistry, and layered structures enabling efficient ion transport. In recent years, the integration of artificial intelligence (AI), machine learning (ML), and data‐driven methodologies has revolutionized materials research by enabling accelerated discovery, predictive modeling, and rational design of high‐performance MXene‐based materials. This review provides a comprehensive overview of the latest advances in data‐driven strategies for the design and optimization of MXenes and their derivatives. Particular emphasis is placed on the application of ML algorithms for predicting electrochemical properties, identifying structure–property relationships, screening novel compositions, optimizing synthesis parameters, and enhancing device performance. Finally, the review highlights current challenges, emerging trends, and future opportunities for developing scalable, intelligent, and sustainable data‐driven MXene energy storage technologies, providing valuable insights for researchers seeking to advance the field of advanced electrochemical energy storage.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-07",
+        "addedAt": "2026-12-10T20:02:38Z"
+      }
+    },
+    {
+      "title": "Anuran Responses Across Urbanization Gradients: Systematic Review and Meta‐Analysis",
+      "paragraphs": [
+        "Urbanization has transformed landscapes worldwide and is regarded as a major threat to biodiversity. However, its effects on anurans have been reported inconsistently. We conducted a systematic review and meta‐analysis of observational studies along urban–rural and urban–natural gradients, focusing on species richness, abundance, genetic diversity, and morphological change. We searched PubMed, Scopus, and the Web of Science platform (Core Collection, BIOSIS Citation Index, and Zoological Record) on September 29, 2024. Eligible studies reported at least one focal outcome related to species richness, abundance, genetic diversity, or morphological change along an explicit urbanization gradient. Studies contributed to quantitative synthesis when they included a quantitative urbanization metric and met prespecified replication and gradient structure criteria. We identified 44 eligible reports from 42 studies worldwide. Species richness and abundance were synthesized qualitatively and, where eligible, quantitatively using random‐effects meta‐analysis of correlation coefficients oriented so that higher values represented greater urbanization, whereas genetic outcomes, morphology/body size, and body condition were synthesized qualitatively only. Among the 23 studies that assessed species richness, nine contributed to the primary meta‐analysis, which showed a significant negative association with urbanization (k = 9; pooled r = −0.561, 95% CI [−0.684, −0.407]). A similar pattern was observed in a sensitivity analysis restricted to impervious surface urbanization measures. Abundance responses were predominantly negative but not uniform, and the pooled association was not significant. Most studies assessing genetic differentiation reported increased differentiation among populations, suggesting reduced connectivity in urban landscapes, whereas within‐population diversity was either unchanged or reduced. Morphology/body size and body condition showed heterogeneous responses that varied between species, sexes, and traits. Declines in species richness and recurrent genetic signals of reduced connectivity emerged as the most consistent patterns in the available literature."
+      ],
+      "authors": "Kae Okoshi, Yusuke Ogawa, Karin Tsuchida, Nagisa Tasaki, Satoru Tachibana, Kanto Nishikawa",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.74739",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "704c6230ed1037dd6db3d7d4296561bdff0275c0d763cb00545a29a7c91febef",
+      "pmcid": "PMC13839300",
+      "publishedAt": "2026-12-05",
+      "addedAt": "2026-12-10T20:02:38Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13839300",
+        "kind": "article",
+        "title": "Anuran Responses Across Urbanization Gradients: Systematic Review and Meta‐Analysis",
+        "authors": "Kae Okoshi, Yusuke Ogawa, Karin Tsuchida, Nagisa Tasaki, Satoru Tachibana, Kanto Nishikawa",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839300/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "704c6230ed1037dd6db3d7d4296561bdff0275c0d763cb00545a29a7c91febef",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-05",
+        "doi": "10.1002/ece3.74739"
+      },
+      "lesson": {
+        "id": "literature-pmc13839300",
+        "version": 1,
+        "title": "Anuran Responses Across Urbanization Gradients: Systematic Review and Meta‐Analysis",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-05",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13839300",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Urbanization has transformed landscapes worldwide and is regarded as a major threat to biodiversity. However, its effects on anurans have been reported inconsistently. We conducted a systematic review and meta‐analysis of observational studies along urban–rural and urban–natural gradients, focusing on species richness, abundance, genetic diversity, and morphological change. We searched PubMed, Scopus, and the Web of Science platform (Core Collection, BIOSIS Citation Index, and Zoological Record) on September 29, 2024. Eligible studies reported at least one focal outcome related to species richness, abundance, genetic diversity, or morphological change along an explicit urbanization gradient. Studies contributed to quantitative synthesis when they included a quantitative urbanization metric and met prespecified replication and gradient structure criteria. We identified 44 eligible reports from 42 studies worldwide. Species richness and abundance were synthesized qualitatively and, where eligible, quantitatively using random‐effects meta‐analysis of correlation coefficients oriented so that higher values represented greater urbanization, whereas genetic outcomes, morphology/body size, and body condition were synthesized qualitatively only. Among the 23 studies that assessed species richness, nine contributed to the primary meta‐analysis, which showed a significant negative association with urbanization (k = 9; pooled r = −0.561, 95% CI [−0.684, −0.407]). A similar pattern was observed in a sensitivity analysis restricted to impervious surface urbanization measures. Abundance responses were predominantly negative but not uniform, and the pooled association was not significant. Most studies assessing genetic differentiation reported increased differentiation among populations, suggesting reduced connectivity in urban landscapes, whereas within‐population diversity was either unchanged or reduced. Morphology/body size and body condition showed heterogeneous responses that varied between species, sexes, and traits. Declines in species richness and recurrent genetic signals of reduced connectivity emerged as the most consistent patterns in the available literature."
+        ],
+        "terms": [
+          {
+            "term": "sensitivity analysis",
+            "definition": "Examining how a result responds to changes in selected inputs or assumptions."
+          },
+          {
+            "term": "systematic review",
+            "definition": "A review using explicit, reproducible methods to identify and assess relevant research."
+          },
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "correlation",
+            "definition": "A statistical relationship in how two quantities vary together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nA similar pattern was observed in a _____ restricted to impervious surface urbanization measures.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "remote sensing",
+                "explanation": "This is not the expression used in this sentence. Obtaining information about a target without direct contact, commonly using satellite or airborne sensors."
+              },
+              {
+                "id": "b",
+                "text": "sensitivity analysis",
+                "explanation": "The original abstract uses this expression. Examining how a result responds to changes in selected inputs or assumptions."
+              },
+              {
+                "id": "c",
+                "text": "denitrification",
+                "explanation": "This is not the expression used in this sentence. Microbial reduction of oxidised nitrogen compounds to gaseous nitrogen products."
+              },
+              {
+                "id": "d",
+                "text": "volatilisation",
+                "explanation": "This is not the expression used in this sentence. Transfer of a substance into the gaseous phase."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: sensitivity analysis. Examining how a result responds to changes in selected inputs or assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nWe conducted a _____ and meta‐analysis of observational studies along urban–rural and urban–natural gradients, focusing on species richness, abundance, genetic diversity, and morphological change.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "systematic review",
+                "explanation": "The original abstract uses this expression. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "b",
+                "text": "eutrophication",
+                "explanation": "This is not the expression used in this sentence. Nutrient enrichment of a water body that can stimulate excessive biological growth."
+              },
+              {
+                "id": "c",
+                "text": "evapotranspiration",
+                "explanation": "This is not the expression used in this sentence. The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+              },
+              {
+                "id": "d",
+                "text": "systematic error",
+                "explanation": "This is not the expression used in this sentence. An error that consistently shifts an estimate in a particular direction."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: systematic review. A review using explicit, reproducible methods to identify and assess relevant research. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUrbanization has transformed landscapes worldwide and is regarded as a major threat to biodiversity. However, its effects on anurans have been reported inconsistently. We conducted a systematic review and meta‐analysis of observational studies along urban–rural and urban–natural gradients, focusing on species richness, abundance, genetic diversity, and morphological change. We searched PubMed, Scopus, and the Web of Science platform (Core Collection, BIOSIS Citation Index, and Zoological Record) on September 29, 2024. Eligible studies reported at least one focal outcome related to species richness, abundance, genetic diversity, or morphological change along an explicit urbanization gradient. Studies contributed to quantitative synthesis when they included a quantitative urbanization metric and met prespecified replication and gradient structure criteria. We identified 44 eligible reports from 42 studies worldwide. Species richness and abundance were synthesized qualitatively and, where eligible, quantitatively using random‐effects meta‐analysis of correlation coefficients oriented so that higher values represented greater urbanization, whereas genetic outcomes, morphology/body size, and body condition were synthesized qualitatively only. Among the 23 studies that assessed species richness, nine contributed to the primary meta‐analysis, which showed a significant negative association with urbanization (k = 9; pooled r = −0.561, 95% CI [−0.684, −0.407]). A similar pattern was observed in a sensitivity analysis restricted to impervious surface urbanization measures. Abundance responses were predominantly negative but not uniform, and the pooled association was not significant. Most studies assessing genetic differentiation reported increased differentiation among populations, suggesting reduced connectivity in urban landscapes, whereas within‐population diversity was either unchanged or reduced. Morphology/body size and body condition showed heterogeneous responses that varied between species, sexes, and traits. Declines in species richness and recurrent genetic signals of reduced connectivity emerged as the most consistent patterns in the available literature.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-05",
+        "addedAt": "2026-12-10T20:02:38Z"
+      }
+    },
+    {
+      "title": "Short-term air pollution exposure and clinical severity of acute pulmonary embolism in the emergency department: A retrospective observational study",
+      "paragraphs": [
+        "Early severity assessment plays a central role in guiding monitoring and disposition decisions for patients with acute pulmonary embolism (PE) in the emergency department (ED). Although established risk stratification tools are based on clinical variables, the influence of short-term environmental conditions on disease severity at presentation remains unclear. This study aimed to evaluate whether short-term exposure to ambient air pollutants is associated with higher clinical severity of acute PE at emergency department presentation. We conducted a retrospective observational study of adults with PE, as confirmed by computed tomography pulmonary angiography, who presented between January 2020 and 2025. Clinical severity was defined using a combined Pulmonary Embolism Severity Index and 2019 European Society of Cardiology risk classification. Daily concentrations of particulate matter ≤2.5 µm in aerodynamic diameter, particulate matter ≤10 µm in aerodynamic diameter, sulfur dioxide, nitrogen dioxide, nitric oxide, nitrogen oxides, and atmospheric pressure were obtained from regional monitoring stations, and acute (3-day) and subacute (7-day) exposure windows preceding admission were calculated. Associations between environmental exposures and higher-risk clinical presentation were assessed using multivariable logistic regression with collinearity control. The primary analyses were conducted in 168 patients with complete clinical and environmental data. Higher particulate matter ≤2.5 µm in aerodynamic diameter exposure was independently associated with a higher-risk PE profile at presentation in both Lag-3 (adjusted odds ratio: 1.35, 95% confidence interval: 1.14–1.61; P < .001) and Lag-7 analyses (adjusted odds ratio: 1.25, 95% confidence interval: 1.08–1.45; P = .003), while atmospheric pressure showed an inverse association."
+      ],
+      "authors": "Mustafa Selçuk Ayar, Fatih Çalışkan, Ahmet Dursun Demir, Nurhan Köksal",
+      "journal": "Medicine",
+      "doi": "10.1097/md.0000000000051771",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "5edbd35bba5d49854a825b6431fae7c76ef4e7b98b5badfa193904e268f21f46",
+      "pmcid": "PMC13844172",
+      "publishedAt": "2026-12-01",
+      "addedAt": "2026-12-10T20:02:38Z",
+      "topic": "Atmospheric processes",
+      "source": {
+        "id": "literature-pmc13844172",
+        "kind": "article",
+        "title": "Short-term air pollution exposure and clinical severity of acute pulmonary embolism in the emergency department: A retrospective observational study",
+        "authors": "Mustafa Selçuk Ayar, Fatih Çalışkan, Ahmet Dursun Demir, Nurhan Köksal",
+        "organization": "Medicine",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844172/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "5edbd35bba5d49854a825b6431fae7c76ef4e7b98b5badfa193904e268f21f46",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-01",
+        "doi": "10.1097/md.0000000000051771"
+      },
+      "lesson": {
+        "id": "literature-pmc13844172",
+        "version": 1,
+        "title": "Short-term air pollution exposure and clinical severity of acute pulmonary embolism in the emergency department: A retrospective observational study",
+        "subtitle": "Open-access abstract · Medicine · 2026-12-01",
+        "topic": "Atmospheric processes",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13844172",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Early severity assessment plays a central role in guiding monitoring and disposition decisions for patients with acute pulmonary embolism (PE) in the emergency department (ED). Although established risk stratification tools are based on clinical variables, the influence of short-term environmental conditions on disease severity at presentation remains unclear. This study aimed to evaluate whether short-term exposure to ambient air pollutants is associated with higher clinical severity of acute PE at emergency department presentation. We conducted a retrospective observational study of adults with PE, as confirmed by computed tomography pulmonary angiography, who presented between January 2020 and 2025. Clinical severity was defined using a combined Pulmonary Embolism Severity Index and 2019 European Society of Cardiology risk classification. Daily concentrations of particulate matter ≤2.5 µm in aerodynamic diameter, particulate matter ≤10 µm in aerodynamic diameter, sulfur dioxide, nitrogen dioxide, nitric oxide, nitrogen oxides, and atmospheric pressure were obtained from regional monitoring stations, and acute (3-day) and subacute (7-day) exposure windows preceding admission were calculated. Associations between environmental exposures and higher-risk clinical presentation were assessed using multivariable logistic regression with collinearity control. The primary analyses were conducted in 168 patients with complete clinical and environmental data. Higher particulate matter ≤2.5 µm in aerodynamic diameter exposure was independently associated with a higher-risk PE profile at presentation in both Lag-3 (adjusted odds ratio: 1.35, 95% confidence interval: 1.14–1.61; P < .001) and Lag-7 analyses (adjusted odds ratio: 1.25, 95% confidence interval: 1.08–1.45; P = .003), while atmospheric pressure showed an inverse association."
+        ],
+        "terms": [
+          {
+            "term": "confidence interval",
+            "definition": "An interval produced by a statistical procedure with a stated long-run coverage under its assumptions."
+          },
+          {
+            "term": "particulate matter",
+            "definition": "A mixture of solid particles and liquid droplets suspended in air."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nHigher particulate matter ≤2.5 µm in aerodynamic diameter exposure was independently associated with a higher-risk PE profile at presentation in both Lag-3 (adjusted odds ratio: 1.35, 95% _____: 1.14–1.61; P < .001) and Lag-7 analyses (adjusted odds ratio: 1.25, 95% _____: 1.08–1.45; P = .003), while atmospheric pressure showed an inverse association.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "confidence interval",
+                "explanation": "The original abstract uses this expression. An interval produced by a statistical procedure with a stated long-run coverage under its assumptions."
+              },
+              {
+                "id": "b",
+                "text": "quality control",
+                "explanation": "This is not the expression used in this sentence. Routine checks used to identify errors and maintain consistency in an inventory."
+              },
+              {
+                "id": "c",
+                "text": "life cycle assessment",
+                "explanation": "This is not the expression used in this sentence. A method for evaluating environmental impacts across defined stages of a product or service's life."
+              },
+              {
+                "id": "d",
+                "text": "monte carlo simulation",
+                "explanation": "This is not the expression used in this sentence. Repeated calculations using inputs sampled from specified probability distributions."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: confidence interval. An interval produced by a statistical procedure with a stated long-run coverage under its assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nDaily concentrations of _____ ≤2.5 µm in aerodynamic diameter, _____ ≤10 µm in aerodynamic diameter, sulfur dioxide, nitrogen dioxide, nitric oxide, nitrogen oxides, and atmospheric pressure were obtained from regional monitoring stations, and acute (3-day) and subacute (7-day) exposure windows preceding admission were calculated.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "biomagnification",
+                "explanation": "This is not the expression used in this sentence. An increase in a substance's concentration at higher trophic levels in a food web."
+              },
+              {
+                "id": "b",
+                "text": "temporal resolution",
+                "explanation": "This is not the expression used in this sentence. The time interval or level of temporal detail represented by data."
+              },
+              {
+                "id": "c",
+                "text": "particulate matter",
+                "explanation": "The original abstract uses this expression. A mixture of solid particles and liquid droplets suspended in air."
+              },
+              {
+                "id": "d",
+                "text": "sustainability",
+                "explanation": "This is not the expression used in this sentence. The capacity to maintain environmental, social or economic conditions over time within stated constraints."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: particulate matter. A mixture of solid particles and liquid droplets suspended in air. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nEarly severity assessment plays a central role in guiding monitoring and disposition decisions for patients with acute pulmonary embolism (PE) in the emergency department (ED). Although established risk stratification tools are based on clinical variables, the influence of short-term environmental conditions on disease severity at presentation remains unclear. This study aimed to evaluate whether short-term exposure to ambient air pollutants is associated with higher clinical severity of acute PE at emergency department presentation. We conducted a retrospective observational study of adults with PE, as confirmed by computed tomography pulmonary angiography, who presented between January 2020 and 2025. Clinical severity was defined using a combined Pulmonary Embolism Severity Index and 2019 European Society of Cardiology risk classification. Daily concentrations of particulate matter ≤2.5 µm in aerodynamic diameter, particulate matter ≤10 µm in aerodynamic diameter, sulfur dioxide, nitrogen dioxide, nitric oxide, nitrogen oxides, and atmospheric pressure were obtained from regional monitoring stations, and acute (3-day) and subacute (7-day) exposure windows preceding admission were calculated. Associations between environmental exposures and higher-risk clinical presentation were assessed using multivariable logistic regression with collinearity control. The primary analyses were conducted in 168 patients with complete clinical and environmental data. Higher particulate matter ≤2.5 µm in aerodynamic diameter exposure was independently associated with a higher-risk PE profile at presentation in both Lag-3 (adjusted odds ratio: 1.35, 95% confidence interval: 1.14–1.61; P < .001) and Lag-7 analyses (adjusted odds ratio: 1.25, 95% confidence interval: 1.08–1.45; P = .003), while atmospheric pressure showed an inverse association.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-01",
+        "addedAt": "2026-12-10T20:02:38Z"
+      }
     }
   ],
   "vocabulary": [
@@ -14450,6 +14891,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-10T20:02:38Z",
+      "added": 3,
+      "total": 95,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 285,
+        "xmlInspected": 21,
+        "cachedSkipped": 23,
+        "unavailable": 0,
+        "ineligible": 13,
+        "duplicate": 0,
+        "insufficientTerms": 5,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-10T03:44:24Z",
       "added": 3,
       "total": 92,
@@ -14912,22 +15369,6 @@
         "insufficientTerms": 2,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-12T20:29:22Z",
-      "added": 3,
-      "total": 54,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 272,
-        "xmlInspected": 73,
-        "cachedSkipped": 321,
-        "unavailable": 0,
-        "ineligible": 51,
-        "duplicate": 0,
-        "insufficientTerms": 19,
-        "passes": 3
-      }
     }
   ],
   "screened": {
@@ -15188,6 +15629,78 @@
       {
         "pmcid": "PMC13846488",
         "checkedAt": "2026-12-10T03:44:24Z"
+      },
+      {
+        "pmcid": "PMC13833744",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13834688",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13836164",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13838752",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13839123",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13839414",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13839483",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13840409",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13841994",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13842322",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13842621",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13843469",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13844183",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13844440",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13844791",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13848304",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13848989",
+        "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13850044",
+        "checkedAt": "2026-12-10T20:02:38Z"
       }
     ]
   }
