@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-10T20:02:38Z",
-  "lastAddedAt": "2026-12-10T20:02:38Z",
+  "lastCheckedAt": "2026-12-11T21:17:21Z",
+  "lastAddedAt": "2026-12-11T21:17:21Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -14003,6 +14003,439 @@
         "publishedAt": "2026-12-01",
         "addedAt": "2026-12-10T20:02:38Z"
       }
+    },
+    {
+      "title": "Rooted-type Eu2O3/Cu single-atom catalyst for highly selective and stable CO2 electroreduction to CH4",
+      "paragraphs": [
+        "The electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by renewable energy offers a promising route toward carbon neutrality, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved. Herein, we report a rooted-type catalyst in which Eu2O3 nanoparticles are anchored on a carbon support containing Cu single-atom sites (Eu2O3/Cu SAs) for electrocatalytic CO2RR to CH4. The Eu2O3/Cu SAs catalyst achieves a CH4 faradaic efficiency (FE) of 68.5% alongside a CH4 partial current density of 274.1 mA cm−2 at 400 mA cm−2, retaining CH4 FE above 64% over a wide current density range of 200–600 mA cm−2. The rooted geometric configuration and the electron-buffering effect jointly enhance stability, as Eu2O3 suppresses the reduction and aggregation of the Cu single atoms, which enables the catalyst to retain a stable CH4 FE for 22 h at 400 mA cm−2. Mechanistic studies reveal that Eu2O3 promotes water dissociation to raise the adsorbed hydrogen (*H) coverage, and the tightly embedded structure facilitates the transfer of abundant *H to the Cu sites for deep hydrogenation of *CO to CH4. This work establishes a synergistic design strategy that simultaneously promotes hydrogenation kinetics and structural stability for efficient CO2RR."
+      ],
+      "authors": "Hangjuan Wu, Yanteng Xiao, Yuyuan Wu, Yao Dai, Zhengfang Tian, Shenghua Chen",
+      "journal": "Chemical Science",
+      "doi": "10.1039/d6sc08005g",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "license": "CC BY 3.0",
+      "abstractSha256": "a1d657496ba7f16e2f09d2194eebf6a398b353b213a3aea92cf03102069d9196",
+      "pmcid": "PMC13836928",
+      "publishedAt": "2026-12-04",
+      "addedAt": "2026-12-11T21:17:21Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13836928",
+        "kind": "article",
+        "title": "Rooted-type Eu2O3/Cu single-atom catalyst for highly selective and stable CO2 electroreduction to CH4",
+        "authors": "Hangjuan Wu, Yanteng Xiao, Yuyuan Wu, Yao Dai, Zhengfang Tian, Shenghua Chen",
+        "organization": "Chemical Science",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836928/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "a1d657496ba7f16e2f09d2194eebf6a398b353b213a3aea92cf03102069d9196",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "publishedAt": "2026-12-04",
+        "doi": "10.1039/d6sc08005g"
+      },
+      "lesson": {
+        "id": "literature-pmc13836928",
+        "version": 1,
+        "title": "Rooted-type Eu2O3/Cu single-atom catalyst for highly selective and stable CO2 electroreduction to CH4",
+        "subtitle": "Open-access abstract · Chemical Science · 2026-12-04",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13836928",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by renewable energy offers a promising route toward carbon neutrality, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved. Herein, we report a rooted-type catalyst in which Eu2O3 nanoparticles are anchored on a carbon support containing Cu single-atom sites (Eu2O3/Cu SAs) for electrocatalytic CO2RR to CH4. The Eu2O3/Cu SAs catalyst achieves a CH4 faradaic efficiency (FE) of 68.5% alongside a CH4 partial current density of 274.1 mA cm−2 at 400 mA cm−2, retaining CH4 FE above 64% over a wide current density range of 200–600 mA cm−2. The rooted geometric configuration and the electron-buffering effect jointly enhance stability, as Eu2O3 suppresses the reduction and aggregation of the Cu single atoms, which enables the catalyst to retain a stable CH4 FE for 22 h at 400 mA cm−2. Mechanistic studies reveal that Eu2O3 promotes water dissociation to raise the adsorbed hydrogen (*H) coverage, and the tightly embedded structure facilitates the transfer of abundant *H to the Cu sites for deep hydrogenation of *CO to CH4. This work establishes a synergistic design strategy that simultaneously promotes hydrogenation kinetics and structural stability for efficient CO2RR."
+        ],
+        "terms": [
+          {
+            "term": "carbon neutrality",
+            "definition": "A balance between specified carbon emissions and removals over a defined boundary and period."
+          },
+          {
+            "term": "renewable energy",
+            "definition": "Energy obtained from sources that are naturally replenished on human timescales."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by renewable energy offers a promising route toward _____, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "carbon neutrality",
+                "explanation": "The original abstract uses this expression. A balance between specified carbon emissions and removals over a defined boundary and period."
+              },
+              {
+                "id": "b",
+                "text": "propagation of error",
+                "explanation": "This is not the expression used in this sentence. Combining input uncertainties to estimate uncertainty in a calculated result."
+              },
+              {
+                "id": "c",
+                "text": "evapotranspiration",
+                "explanation": "This is not the expression used in this sentence. The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+              },
+              {
+                "id": "d",
+                "text": "mineralisation",
+                "explanation": "This is not the expression used in this sentence. Conversion of organic nitrogen into inorganic forms."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: carbon neutrality. A balance between specified carbon emissions and removals over a defined boundary and period. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by _____ offers a promising route toward carbon neutrality, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "trophic level",
+                "explanation": "This is not the expression used in this sentence. A position in a food web defined by the source of an organism's energy."
+              },
+              {
+                "id": "b",
+                "text": "carbon content",
+                "explanation": "This is not the expression used in this sentence. The amount or fraction of carbon in a material such as fuel."
+              },
+              {
+                "id": "c",
+                "text": "renewable energy",
+                "explanation": "The original abstract uses this expression. Energy obtained from sources that are naturally replenished on human timescales."
+              },
+              {
+                "id": "d",
+                "text": "sustainability",
+                "explanation": "This is not the expression used in this sentence. The capacity to maintain environmental, social or economic conditions over time within stated constraints."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: renewable energy. Energy obtained from sources that are naturally replenished on human timescales. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by renewable energy offers a promising route toward carbon neutrality, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved. Herein, we report a rooted-type catalyst in which Eu2O3 nanoparticles are anchored on a carbon support containing Cu single-atom sites (Eu2O3/Cu SAs) for electrocatalytic CO2RR to CH4. The Eu2O3/Cu SAs catalyst achieves a CH4 faradaic efficiency (FE) of 68.5% alongside a CH4 partial current density of 274.1 mA cm−2 at 400 mA cm−2, retaining CH4 FE above 64% over a wide current density range of 200–600 mA cm−2. The rooted geometric configuration and the electron-buffering effect jointly enhance stability, as Eu2O3 suppresses the reduction and aggregation of the Cu single atoms, which enables the catalyst to retain a stable CH4 FE for 22 h at 400 mA cm−2. Mechanistic studies reveal that Eu2O3 promotes water dissociation to raise the adsorbed hydrogen (*H) coverage, and the tightly embedded structure facilitates the transfer of abundant *H to the Cu sites for deep hydrogenation of *CO to CH4. This work establishes a synergistic design strategy that simultaneously promotes hydrogenation kinetics and structural stability for efficient CO2RR.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-04",
+        "addedAt": "2026-12-11T21:17:21Z"
+      }
+    },
+    {
+      "title": "Institutional Responses to Avian Conservation in India: A Comparative Analysis of Vultures and the Great Indian Bustard",
+      "paragraphs": [
+        "This paper examines how institutional responses to conservation crises are shaped by valuation systems, actor coalitions and power relations. It does so through a comparative analysis of two avian conservation cases in India: the decline of Gyps vultures and the continuing conservation crisis of the Great Indian Bustard (Ardeotis nigriceps). Drawing on Original Institutional Economics and Environmental Justice, the study analyzes a purposive corpus of 68 coded source records, including judicial records, policy documents, institutional communications and scientific or non-state publications. The analysis combines thematic content analysis, process tracing, and economic framing analysis. The comparison shows that policy trajectories were shaped by the interaction between ecological characteristics and institutional valuation. In the vultures case, a clear toxicological cause (diclofenac), wide public health relevance, and the availability of safer veterinary alternatives helped translate scientific evidence into regulatory action. In the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and renewable energy expansion. This produced a more fragmented and negotiated institutional response. The paper does not present vultures and bustards as ecologically equivalent cases. Rather, it uses their differences to show how ecological legibility, stakeholder power, and the framing of costs and benefits affect institutions’ ability to act on conservation evidence. The findings contribute to international scholarship by examining how ecological evidence becomes institutionally actionable, addressing broader debates on endangered species management, biodiversity governance, and conservation implementation amid competing development priorities."
+      ],
+      "authors": "Noel Alter, Jakub Kronenberg",
+      "journal": "Environmental Management",
+      "doi": "10.1007/s00267-026-02677-w",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "adc22264c9efc680d375ddc0dbfe25d8479b4b1a5d3941e41f3e9526672db19b",
+      "pmcid": "PMC13833821",
+      "publishedAt": "2026-12-04",
+      "addedAt": "2026-12-11T21:17:21Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13833821",
+        "kind": "article",
+        "title": "Institutional Responses to Avian Conservation in India: A Comparative Analysis of Vultures and the Great Indian Bustard",
+        "authors": "Noel Alter, Jakub Kronenberg",
+        "organization": "Environmental Management",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833821/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "adc22264c9efc680d375ddc0dbfe25d8479b4b1a5d3941e41f3e9526672db19b",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-04",
+        "doi": "10.1007/s00267-026-02677-w"
+      },
+      "lesson": {
+        "id": "literature-pmc13833821",
+        "version": 1,
+        "title": "Institutional Responses to Avian Conservation in India: A Comparative Analysis of Vultures and the Great Indian Bustard",
+        "subtitle": "Open-access abstract · Environmental Management · 2026-12-04",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13833821",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "This paper examines how institutional responses to conservation crises are shaped by valuation systems, actor coalitions and power relations. It does so through a comparative analysis of two avian conservation cases in India: the decline of Gyps vultures and the continuing conservation crisis of the Great Indian Bustard (Ardeotis nigriceps). Drawing on Original Institutional Economics and Environmental Justice, the study analyzes a purposive corpus of 68 coded source records, including judicial records, policy documents, institutional communications and scientific or non-state publications. The analysis combines thematic content analysis, process tracing, and economic framing analysis. The comparison shows that policy trajectories were shaped by the interaction between ecological characteristics and institutional valuation. In the vultures case, a clear toxicological cause (diclofenac), wide public health relevance, and the availability of safer veterinary alternatives helped translate scientific evidence into regulatory action. In the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and renewable energy expansion. This produced a more fragmented and negotiated institutional response. The paper does not present vultures and bustards as ecologically equivalent cases. Rather, it uses their differences to show how ecological legibility, stakeholder power, and the framing of costs and benefits affect institutions’ ability to act on conservation evidence. The findings contribute to international scholarship by examining how ecological evidence becomes institutionally actionable, addressing broader debates on endangered species management, biodiversity governance, and conservation implementation amid competing development priorities."
+        ],
+        "terms": [
+          {
+            "term": "renewable energy",
+            "definition": "Energy obtained from sources that are naturally replenished on human timescales."
+          },
+          {
+            "term": "land-use change",
+            "definition": "A change in how an area of land is used or managed."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nIn the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and _____ expansion.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "census",
+                "explanation": "This is not the expression used in this sentence. A data collection exercise intended to cover the whole population of interest."
+              },
+              {
+                "id": "b",
+                "text": "renewable energy",
+                "explanation": "The original abstract uses this expression. Energy obtained from sources that are naturally replenished on human timescales."
+              },
+              {
+                "id": "c",
+                "text": "carbon sink",
+                "explanation": "This is not the expression used in this sentence. A system that takes up more carbon than it releases over a specified period."
+              },
+              {
+                "id": "d",
+                "text": "runoff",
+                "explanation": "This is not the expression used in this sentence. Water and associated material moving across the land surface."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: renewable energy. Energy obtained from sources that are naturally replenished on human timescales. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nIn the bustard case, conservation evidence was present, but the threat was embedded in _____, power infrastructure and renewable energy expansion.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "land-use change",
+                "explanation": "The original abstract uses this expression. A change in how an area of land is used or managed."
+              },
+              {
+                "id": "b",
+                "text": "bioavailability",
+                "explanation": "This is not the expression used in this sentence. The extent to which a substance is available for uptake or biological action under specified conditions."
+              },
+              {
+                "id": "c",
+                "text": "nitrogen deposition",
+                "explanation": "This is not the expression used in this sentence. The transfer of atmospheric nitrogen compounds to surfaces by wet and dry processes."
+              },
+              {
+                "id": "d",
+                "text": "effect size",
+                "explanation": "This is not the expression used in this sentence. A quantitative measure of the magnitude of a difference or association."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: land-use change. A change in how an area of land is used or managed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThis paper examines how institutional responses to conservation crises are shaped by valuation systems, actor coalitions and power relations. It does so through a comparative analysis of two avian conservation cases in India: the decline of Gyps vultures and the continuing conservation crisis of the Great Indian Bustard (Ardeotis nigriceps). Drawing on Original Institutional Economics and Environmental Justice, the study analyzes a purposive corpus of 68 coded source records, including judicial records, policy documents, institutional communications and scientific or non-state publications. The analysis combines thematic content analysis, process tracing, and economic framing analysis. The comparison shows that policy trajectories were shaped by the interaction between ecological characteristics and institutional valuation. In the vultures case, a clear toxicological cause (diclofenac), wide public health relevance, and the availability of safer veterinary alternatives helped translate scientific evidence into regulatory action. In the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and renewable energy expansion. This produced a more fragmented and negotiated institutional response. The paper does not present vultures and bustards as ecologically equivalent cases. Rather, it uses their differences to show how ecological legibility, stakeholder power, and the framing of costs and benefits affect institutions’ ability to act on conservation evidence. The findings contribute to international scholarship by examining how ecological evidence becomes institutionally actionable, addressing broader debates on endangered species management, biodiversity governance, and conservation implementation amid competing development priorities.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-04",
+        "addedAt": "2026-12-11T21:17:21Z"
+      }
+    },
+    {
+      "title": "Practice-based ideological education and meaning-making among youth: a narrative identity mechanism",
+      "paragraphs": [
+        "Universities in China have expanded practice-based ideological and political education (IPE), a curriculum format that sends students into volunteer service, field investigation, and community programs, yet little is known about how such participation relates to students’ psychological meaning-making. Drawing on the meaning-making model and narrative identity theory, this mixed-methods study tested whether awareness of narrative identity carries an indirect association between practice-based IPE participation and presence of meaning in life. In Study 1,600 undergraduates from four universities in Fuzhou, China, completed a self-developed ten-item participation scale, the Awareness of Narrative Identity Questionnaire, and the Meaning in Life Questionnaire. Mediation analysis with 5,000 bias-corrected bootstrap resamples showed that participation was positively associated with presence of meaning (total effect b = 0.487), and that narrative identity carried a significant part of this association (indirect effect = 0.219, 95% CI [0.173, 0.273]); no association was found with search for meaning. In Study 2, narrative interviews with 20 students selected to contrast participation levels were analyzed thematically (143 coded segments, Cohen’s kappa = 0.84). Four themes described the narrative patterns behind the statistical model: redemptive sequencing, agency and role consolidation, joining a larger collective story, and, concentrated among low-participation students, struggle without resolution. The findings suggest that practice-based IPE may function as a narrative ecology in which concrete social experiences are woven into a coherent self-story that sustains a sense of meaning; the cross-sectional survey design limits causal inference."
+      ],
+      "authors": "JingJing Lai",
+      "journal": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2026.2026246",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "c12e282a3113641a700a51aee2839d7b5af05813ad2b44a88aad74b8700c5e80",
+      "pmcid": "PMC13833772",
+      "publishedAt": "2026-11-20",
+      "addedAt": "2026-12-11T21:17:21Z",
+      "topic": "Research methods",
+      "source": {
+        "id": "literature-pmc13833772",
+        "kind": "article",
+        "title": "Practice-based ideological education and meaning-making among youth: a narrative identity mechanism",
+        "authors": "JingJing Lai",
+        "organization": "Frontiers in Psychology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833772/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "c12e282a3113641a700a51aee2839d7b5af05813ad2b44a88aad74b8700c5e80",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-20",
+        "doi": "10.3389/fpsyg.2026.2026246"
+      },
+      "lesson": {
+        "id": "literature-pmc13833772",
+        "version": 1,
+        "title": "Practice-based ideological education and meaning-making among youth: a narrative identity mechanism",
+        "subtitle": "Open-access abstract · Frontiers in Psychology · 2026-11-20",
+        "topic": "Research methods",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13833772",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Universities in China have expanded practice-based ideological and political education (IPE), a curriculum format that sends students into volunteer service, field investigation, and community programs, yet little is known about how such participation relates to students’ psychological meaning-making. Drawing on the meaning-making model and narrative identity theory, this mixed-methods study tested whether awareness of narrative identity carries an indirect association between practice-based IPE participation and presence of meaning in life. In Study 1,600 undergraduates from four universities in Fuzhou, China, completed a self-developed ten-item participation scale, the Awareness of Narrative Identity Questionnaire, and the Meaning in Life Questionnaire. Mediation analysis with 5,000 bias-corrected bootstrap resamples showed that participation was positively associated with presence of meaning (total effect b = 0.487), and that narrative identity carried a significant part of this association (indirect effect = 0.219, 95% CI [0.173, 0.273]); no association was found with search for meaning. In Study 2, narrative interviews with 20 students selected to contrast participation levels were analyzed thematically (143 coded segments, Cohen’s kappa = 0.84). Four themes described the narrative patterns behind the statistical model: redemptive sequencing, agency and role consolidation, joining a larger collective story, and, concentrated among low-participation students, struggle without resolution. The findings suggest that practice-based IPE may function as a narrative ecology in which concrete social experiences are woven into a coherent self-story that sustains a sense of meaning; the cross-sectional survey design limits causal inference."
+        ],
+        "terms": [
+          {
+            "term": "causal inference",
+            "definition": "Reasoning about the effects of interventions or causes under explicit assumptions."
+          },
+          {
+            "term": "bias",
+            "definition": "A systematic tendency to overestimate or underestimate a quantity."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe findings suggest that practice-based IPE may function as a narrative ecology in which concrete social experiences are woven into a coherent self-story that sustains a sense of meaning; the cross-sectional survey design limits _____.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "stationary combustion",
+                "explanation": "This is not the expression used in this sentence. Fuel burning in stationary equipment or installations."
+              },
+              {
+                "id": "b",
+                "text": "quality objectives",
+                "explanation": "This is not the expression used in this sentence. Explicit requirements for the quality and usefulness of collected data."
+              },
+              {
+                "id": "c",
+                "text": "systematic review",
+                "explanation": "This is not the expression used in this sentence. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "d",
+                "text": "causal inference",
+                "explanation": "The original abstract uses this expression. Reasoning about the effects of interventions or causes under explicit assumptions."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: causal inference. Reasoning about the effects of interventions or causes under explicit assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nMediation analysis with 5,000 _____-corrected bootstrap resamples showed that participation was positively associated with presence of meaning (total effect b = 0.487), and that narrative identity carried a significant part of this association (indirect effect = 0.219, 95% CI [0.173, 0.273]); no association was found with search for meaning.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "restoration",
+                "explanation": "This is not the expression used in this sentence. Actions intended to assist the recovery of a degraded ecosystem or system."
+              },
+              {
+                "id": "b",
+                "text": "correlation",
+                "explanation": "This is not the expression used in this sentence. A statistical relationship in how two quantities vary together."
+              },
+              {
+                "id": "c",
+                "text": "albedo",
+                "explanation": "This is not the expression used in this sentence. The fraction of incoming radiation reflected by a surface or system."
+              },
+              {
+                "id": "d",
+                "text": "bias",
+                "explanation": "The original abstract uses this expression. A systematic tendency to overestimate or underestimate a quantity."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: bias. A systematic tendency to overestimate or underestimate a quantity. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUniversities in China have expanded practice-based ideological and political education (IPE), a curriculum format that sends students into volunteer service, field investigation, and community programs, yet little is known about how such participation relates to students’ psychological meaning-making. Drawing on the meaning-making model and narrative identity theory, this mixed-methods study tested whether awareness of narrative identity carries an indirect association between practice-based IPE participation and presence of meaning in life. In Study 1,600 undergraduates from four universities in Fuzhou, China, completed a self-developed ten-item participation scale, the Awareness of Narrative Identity Questionnaire, and the Meaning in Life Questionnaire. Mediation analysis with 5,000 bias-corrected bootstrap resamples showed that participation was positively associated with presence of meaning (total effect b = 0.487), and that narrative identity carried a significant part of this association (indirect effect = 0.219, 95% CI [0.173, 0.273]); no association was found with search for meaning. In Study 2, narrative interviews with 20 students selected to contrast participation levels were analyzed thematically (143 coded segments, Cohen’s kappa = 0.84). Four themes described the narrative patterns behind the statistical model: redemptive sequencing, agency and role consolidation, joining a larger collective story, and, concentrated among low-participation students, struggle without resolution. The findings suggest that practice-based IPE may function as a narrative ecology in which concrete social experiences are woven into a coherent self-story that sustains a sense of meaning; the cross-sectional survey design limits causal inference.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-20",
+        "addedAt": "2026-12-11T21:17:21Z"
+      }
     }
   ],
   "vocabulary": [
@@ -14887,9 +15320,67 @@
       "evidence": "This study evaluated surface water quality and the occurrence of micropollutants in a small watershed located in southern Brazil.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-d04a89323373d5e3a2f5",
+      "term": "carbon neutrality",
+      "meaning": "A balance between specified carbon emissions and removals over a defined boundary and period.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "The electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by renewable energy offers a promising route toward carbon neutrality, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13836928",
+      "location": "Abstract · paragraph 1",
+      "evidence": "The electrocatalytic CO2 reduction reaction (CO2RR) to methane (CH4) driven by renewable energy offers a promising route toward carbon neutrality, yet it remains a challenge since sluggish multiple proton–electron coupling and various C1 intermediates are involved.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-476d5e5bdbffa0b69db0",
+      "term": "land-use change",
+      "meaning": "A change in how an area of land is used or managed.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "In the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and renewable energy expansion.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13833821",
+      "location": "Abstract · paragraph 1",
+      "evidence": "In the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and renewable energy expansion.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-11T21:17:21Z",
+      "added": 3,
+      "total": 98,
+      "vocabularyAdded": 2,
+      "screening": {
+        "candidates": 284,
+        "xmlInspected": 5,
+        "cachedSkipped": 40,
+        "unavailable": 0,
+        "ineligible": 2,
+        "duplicate": 0,
+        "insufficientTerms": 0,
+        "passes": 1
+      }
+    },
     {
       "checkedAt": "2026-12-10T20:02:38Z",
       "added": 3,
@@ -15353,79 +15844,11 @@
         "insufficientTerms": 0,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-13T20:05:35Z",
-      "added": 0,
-      "total": 54,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 272,
-        "xmlInspected": 16,
-        "cachedSkipped": 211,
-        "unavailable": 0,
-        "ineligible": 14,
-        "duplicate": 0,
-        "insufficientTerms": 2,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13821011",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13821309",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13821508",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13822368",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13823023",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13823048",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13823833",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13824520",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13824647",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13824754",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13824892",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13825009",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
-      {
-        "pmcid": "PMC13825020",
-        "checkedAt": "2026-12-04T05:35:36Z"
-      },
       {
         "pmcid": "PMC13830014",
         "checkedAt": "2026-12-05T13:45:11Z"
@@ -15701,6 +16124,14 @@
       {
         "pmcid": "PMC13850044",
         "checkedAt": "2026-12-10T20:02:38Z"
+      },
+      {
+        "pmcid": "PMC13823833",
+        "checkedAt": "2026-12-11T21:17:21Z"
+      },
+      {
+        "pmcid": "PMC13825020",
+        "checkedAt": "2026-12-11T21:17:21Z"
       }
     ]
   }
