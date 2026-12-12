@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-11T21:17:21Z",
-  "lastAddedAt": "2026-12-11T21:17:21Z",
+  "lastCheckedAt": "2026-12-12T19:59:16Z",
+  "lastAddedAt": "2026-12-12T19:59:16Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -14436,6 +14436,451 @@
         "publishedAt": "2026-11-20",
         "addedAt": "2026-12-11T21:17:21Z"
       }
+    },
+    {
+      "title": "Authenticated Facebook data for understanding the dynamics of snake assemblage and socio-ecological awareness in Bangladesh",
+      "paragraphs": [
+        "Social media platforms, particularly Facebook, have emerged as extensive but underutilised repositories of biodiversity data. In densely populated Bangladesh, where snake diversity is high yet conventional monitoring is constrained, dedicated Facebook groups facilitate the real-time reporting of snake-human encounters. This study evaluates the scientific utility of such citizen science data by analysing 5,337 validated snake encounter posts collected from four public Facebook groups between 2020 and 2025. These records were employed to quantify alpha and beta diversity, elucidate community structure, map species distributions, and assess temporal encounter patterns. A total of 77 of the 89 snake species known from Bangladesh were reported, comprising 24 venomous (51.4% of encounters) and 53 non-venomous species. Alpha diversity indices indicated a complex and stable community structure (Shannon–Wiener H′: 3.040–3.264; Simpson 1−D: 0.941–0.947), albeit with uneven species dominance; Naja kaouthia was the most frequently encountered taxon (13.8% relative abundance) and caused most snakebites. Temporal beta diversity analyses revealed moderate species turnover (βJTU=0.483) and substantial shifts in relative encounter frequencies over time, as reflected by elevated Bray–Curtis dissimilarities between early and late years (>0.74). Spatially, species richness was highest in the south-eastern and north-eastern districts, consistent with field-based observations. Seasonal activity peaked during the monsoon months (June–October), whereas encounters were significantly lower during winter (January–March; p<0.001). Male users contributed the majority of posts, and species identification requests predominated (62.9%). These findings demonstrate that, with rigorous validation, Facebook data constitute a robust resource for monitoring snake diversity, informing Red List assessments, identifying snakebite-prone areas, and fostering community engagement. The integration of such digital citizen science into conservation and public health frameworks offers a scalable model for mitigating snake-human conflict and advancing snakebite management in tropical Asia."
+      ],
+      "authors": "Najmul Hasan, Harij Uddin, Md. Habib Ullah, Abdur Rahman, Nafees Hassan Tanim, Md. Towfiq Hasan, Md. Rafiqul Islam, Ibrahim Khalil Al Haidar, Mohammad Abdul Wahed Chowdhury",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0363226",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "217ee916363f576a3cd22b24cc429e0b38807fc93eaa0d9bae6193b4fb185a1a",
+      "pmcid": "PMC13851052",
+      "publishedAt": "2026-12-09",
+      "addedAt": "2026-12-12T19:59:16Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13851052",
+        "kind": "article",
+        "title": "Authenticated Facebook data for understanding the dynamics of snake assemblage and socio-ecological awareness in Bangladesh",
+        "authors": "Najmul Hasan, Harij Uddin, Md. Habib Ullah, Abdur Rahman, Nafees Hassan Tanim, Md. Towfiq Hasan, Md. Rafiqul Islam, Ibrahim Khalil Al Haidar, Mohammad Abdul Wahed Chowdhury",
+        "organization": "PLOS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13851052/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "217ee916363f576a3cd22b24cc429e0b38807fc93eaa0d9bae6193b4fb185a1a",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-09",
+        "doi": "10.1371/journal.pone.0363226"
+      },
+      "lesson": {
+        "id": "literature-pmc13851052",
+        "version": 1,
+        "title": "Authenticated Facebook data for understanding the dynamics of snake assemblage and socio-ecological awareness in Bangladesh",
+        "subtitle": "Open-access abstract · PLOS One · 2026-12-09",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13851052",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Social media platforms, particularly Facebook, have emerged as extensive but underutilised repositories of biodiversity data. In densely populated Bangladesh, where snake diversity is high yet conventional monitoring is constrained, dedicated Facebook groups facilitate the real-time reporting of snake-human encounters. This study evaluates the scientific utility of such citizen science data by analysing 5,337 validated snake encounter posts collected from four public Facebook groups between 2020 and 2025. These records were employed to quantify alpha and beta diversity, elucidate community structure, map species distributions, and assess temporal encounter patterns. A total of 77 of the 89 snake species known from Bangladesh were reported, comprising 24 venomous (51.4% of encounters) and 53 non-venomous species. Alpha diversity indices indicated a complex and stable community structure (Shannon–Wiener H′: 3.040–3.264; Simpson 1−D: 0.941–0.947), albeit with uneven species dominance; Naja kaouthia was the most frequently encountered taxon (13.8% relative abundance) and caused most snakebites. Temporal beta diversity analyses revealed moderate species turnover (βJTU=0.483) and substantial shifts in relative encounter frequencies over time, as reflected by elevated Bray–Curtis dissimilarities between early and late years (>0.74). Spatially, species richness was highest in the south-eastern and north-eastern districts, consistent with field-based observations. Seasonal activity peaked during the monsoon months (June–October), whereas encounters were significantly lower during winter (January–March; p<0.001). Male users contributed the majority of posts, and species identification requests predominated (62.9%). These findings demonstrate that, with rigorous validation, Facebook data constitute a robust resource for monitoring snake diversity, informing Red List assessments, identifying snakebite-prone areas, and fostering community engagement. The integration of such digital citizen science into conservation and public health frameworks offers a scalable model for mitigating snake-human conflict and advancing snakebite management in tropical Asia."
+        ],
+        "terms": [
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSpatially, _____ was highest in the south-eastern and north-eastern districts, consistent with field-based observations.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "circular economy",
+                "explanation": "This is not the expression used in this sentence. An approach that aims to keep materials in use and reduce resource consumption and waste."
+              },
+              {
+                "id": "b",
+                "text": "species richness",
+                "explanation": "The original abstract uses this expression. The number of different species present in a defined area or sample."
+              },
+              {
+                "id": "c",
+                "text": "climate sensitivity",
+                "explanation": "This is not the expression used in this sentence. The change in a measure of climate, often temperature, in response to a specified forcing."
+              },
+              {
+                "id": "d",
+                "text": "correlation",
+                "explanation": "This is not the expression used in this sentence. A statistical relationship in how two quantities vary together."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: species richness. The number of different species present in a defined area or sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSocial media platforms, particularly Facebook, have emerged as extensive but underutilised repositories of _____ data.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "meta-analysis",
+                "explanation": "This is not the expression used in this sentence. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "b",
+                "text": "quality assurance",
+                "explanation": "This is not the expression used in this sentence. Planned review activities used to assess whether quality objectives are being met."
+              },
+              {
+                "id": "c",
+                "text": "quality control",
+                "explanation": "This is not the expression used in this sentence. Routine checks used to identify errors and maintain consistency in an inventory."
+              },
+              {
+                "id": "d",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nSocial media platforms, particularly Facebook, have emerged as extensive but underutilised repositories of biodiversity data. In densely populated Bangladesh, where snake diversity is high yet conventional monitoring is constrained, dedicated Facebook groups facilitate the real-time reporting of snake-human encounters. This study evaluates the scientific utility of such citizen science data by analysing 5,337 validated snake encounter posts collected from four public Facebook groups between 2020 and 2025. These records were employed to quantify alpha and beta diversity, elucidate community structure, map species distributions, and assess temporal encounter patterns. A total of 77 of the 89 snake species known from Bangladesh were reported, comprising 24 venomous (51.4% of encounters) and 53 non-venomous species. Alpha diversity indices indicated a complex and stable community structure (Shannon–Wiener H′: 3.040–3.264; Simpson 1−D: 0.941–0.947), albeit with uneven species dominance; Naja kaouthia was the most frequently encountered taxon (13.8% relative abundance) and caused most snakebites. Temporal beta diversity analyses revealed moderate species turnover (βJTU=0.483) and substantial shifts in relative encounter frequencies over time, as reflected by elevated Bray–Curtis dissimilarities between early and late years (>0.74). Spatially, species richness was highest in the south-eastern and north-eastern districts, consistent with field-based observations. Seasonal activity peaked during the monsoon months (June–October), whereas encounters were significantly lower during winter (January–March; p<0.001). Male users contributed the majority of posts, and species identification requests predominated (62.9%). These findings demonstrate that, with rigorous validation, Facebook data constitute a robust resource for monitoring snake diversity, informing Red List assessments, identifying snakebite-prone areas, and fostering community engagement. The integration of such digital citizen science into conservation and public health frameworks offers a scalable model for mitigating snake-human conflict and advancing snakebite management in tropical Asia.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-09",
+        "addedAt": "2026-12-12T19:59:16Z"
+      }
+    },
+    {
+      "title": "Comparative effectiveness of WASH interventions for reducing childhood diarrhoea in India and Bangladesh: a systematic review and meta-analysis of country-specific evidence",
+      "paragraphs": [
+        "Inadequate water, sanitation and hygiene (WASH) services remain a leading cause of childhood morbidity and mortality in low- and middle-income countries, contributing to approximately 1.6 million deaths annually. India and Bangladesh together carry a large share of the WASH-related diarrhoeal burden, and both ran national WASH programmes over the same decade. Evidence from the two countries has been synthesised within wider low- and middle-income country reviews, but not side by side, and the two national programmes differ in how far they combine infrastructure provision with behaviour change. We therefore pooled the evidence for each country separately and compared the two pooled estimates indirectly.",
+        "A systematic review and meta-analysis following PRISMA 2020 was conducted. Scopus, PubMed and ScienceDirect were searched on 15 January 2023 for studies published between 1 January 2014 and 31 December 2022, the period covering the implementation of major national WASH initiatives in India and Bangladesh. Programme repositories and reference lists were searched in addition to bibliographic databases. Eligible studies evaluated WASH interventions and reported diarrhoea in children under five, defined as 0 to 59 months. Risk of bias was assessed with Cochrane RoB 2 and ROBINS-I. Odds ratios were calculated from raw event counts and pooled with the Mantel–Haenszel method under a random effects model in RevMan 5.4.1, with subgroups by intervention type, country and study design, and a formal test for subgroup differences between countries.",
+        "Twelve studies were included. In Bangladesh, WASH interventions were associated with 33% lower odds of diarrhoea (OR 0.67; 95% CI 0.61–0.74; I2 = 26%; p < 0.001), with 33% lower odds for water quality interventions (OR 0.67), 30% lower odds for sanitation interventions (OR 0.70) and 38% lower odds for handwashing interventions (OR 0.62). In India the pooled estimate was compatible with both a moderate reduction and no effect (OR 0.86; 95% CI 0.73–1.00; I2 = 66%; p = 0.050). The formal test for subgroup differences between countries gave Q = 6.55, df = 1, p = 0.011.",
+        "Pooled estimates from Bangladesh were more protective than those from India, but the comparison is indirect. No included study compared the two countries directly, and the observed difference may also reflect study design, intervention content, setting, recall period, risk of bias and methodological differences between the included studies. The findings support context-specific, multi-component WASH strategies, although confidence in the country contrast is limited.",
+        "The systematic review was registered in the Open Science Framework (OSF) with the registration DOI https://doi.org/https://doi.org/10.17605/OSF.IO/FU9TK"
+      ],
+      "authors": "Vijeesh Kadukkatti, Peter Mac Asaga, Andrea Kaifie, Andreas Deckert, Olaf Horstick, Axel Kroeger, Peter Dambach, Valérie R. Louis, Marcel Schweiker",
+      "journal": "BMC Public Health",
+      "doi": "10.1186/s12889-026-30549-9",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "6a1ca3c1a298ab593d87b026cef28cc343d06564f3f40f206e407c36ca0a24fe",
+      "pmcid": "PMC13853989",
+      "publishedAt": "2026-12-09",
+      "addedAt": "2026-12-12T19:59:16Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13853989",
+        "kind": "article",
+        "title": "Comparative effectiveness of WASH interventions for reducing childhood diarrhoea in India and Bangladesh: a systematic review and meta-analysis of country-specific evidence",
+        "authors": "Vijeesh Kadukkatti, Peter Mac Asaga, Andrea Kaifie, Andreas Deckert, Olaf Horstick, Axel Kroeger, Peter Dambach, Valérie R. Louis, Marcel Schweiker",
+        "organization": "BMC Public Health",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853989/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "6a1ca3c1a298ab593d87b026cef28cc343d06564f3f40f206e407c36ca0a24fe",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-09",
+        "doi": "10.1186/s12889-026-30549-9"
+      },
+      "lesson": {
+        "id": "literature-pmc13853989",
+        "version": 1,
+        "title": "Comparative effectiveness of WASH interventions for reducing childhood diarrhoea in India and Bangladesh: a systematic review and meta-analysis of country-specific evidence",
+        "subtitle": "Open-access abstract · BMC Public Health · 2026-12-09",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13853989",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Inadequate water, sanitation and hygiene (WASH) services remain a leading cause of childhood morbidity and mortality in low- and middle-income countries, contributing to approximately 1.6 million deaths annually. India and Bangladesh together carry a large share of the WASH-related diarrhoeal burden, and both ran national WASH programmes over the same decade. Evidence from the two countries has been synthesised within wider low- and middle-income country reviews, but not side by side, and the two national programmes differ in how far they combine infrastructure provision with behaviour change. We therefore pooled the evidence for each country separately and compared the two pooled estimates indirectly.",
+          "A systematic review and meta-analysis following PRISMA 2020 was conducted. Scopus, PubMed and ScienceDirect were searched on 15 January 2023 for studies published between 1 January 2014 and 31 December 2022, the period covering the implementation of major national WASH initiatives in India and Bangladesh. Programme repositories and reference lists were searched in addition to bibliographic databases. Eligible studies evaluated WASH interventions and reported diarrhoea in children under five, defined as 0 to 59 months. Risk of bias was assessed with Cochrane RoB 2 and ROBINS-I. Odds ratios were calculated from raw event counts and pooled with the Mantel–Haenszel method under a random effects model in RevMan 5.4.1, with subgroups by intervention type, country and study design, and a formal test for subgroup differences between countries.",
+          "Twelve studies were included. In Bangladesh, WASH interventions were associated with 33% lower odds of diarrhoea (OR 0.67; 95% CI 0.61–0.74; I2 = 26%; p < 0.001), with 33% lower odds for water quality interventions (OR 0.67), 30% lower odds for sanitation interventions (OR 0.70) and 38% lower odds for handwashing interventions (OR 0.62). In India the pooled estimate was compatible with both a moderate reduction and no effect (OR 0.86; 95% CI 0.73–1.00; I2 = 66%; p = 0.050). The formal test for subgroup differences between countries gave Q = 6.55, df = 1, p = 0.011.",
+          "Pooled estimates from Bangladesh were more protective than those from India, but the comparison is indirect. No included study compared the two countries directly, and the observed difference may also reflect study design, intervention content, setting, recall period, risk of bias and methodological differences between the included studies. The findings support context-specific, multi-component WASH strategies, although confidence in the country contrast is limited.",
+          "The systematic review was registered in the Open Science Framework (OSF) with the registration DOI https://doi.org/https://doi.org/10.17605/OSF.IO/FU9TK"
+        ],
+        "terms": [
+          {
+            "term": "systematic review",
+            "definition": "A review using explicit, reproducible methods to identify and assess relevant research."
+          },
+          {
+            "term": "meta-analysis",
+            "definition": "A statistical synthesis of results from multiple studies addressing a related question."
+          },
+          {
+            "term": "bias",
+            "definition": "A systematic tendency to overestimate or underestimate a quantity."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nA _____ and meta-analysis following PRISMA 2020 was conducted.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "oxidative potential",
+                "explanation": "This is not the expression used in this sentence. A measure of a material's capacity to drive oxidation in a specified assay or biological context."
+              },
+              {
+                "id": "b",
+                "text": "phenology",
+                "explanation": "This is not the expression used in this sentence. The timing of recurring biological events and their relationship to environmental conditions."
+              },
+              {
+                "id": "c",
+                "text": "systematic review",
+                "explanation": "The original abstract uses this expression. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "d",
+                "text": "confidence interval",
+                "explanation": "This is not the expression used in this sentence. An interval produced by a statistical procedure with a stated long-run coverage under its assumptions."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: systematic review. A review using explicit, reproducible methods to identify and assess relevant research. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nA systematic review and _____ following PRISMA 2020 was conducted.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "baseline",
+                "explanation": "This is not the expression used in this sentence. A reference state or period against which a change is assessed."
+              },
+              {
+                "id": "b",
+                "text": "decarbonization",
+                "explanation": "This is not the expression used in this sentence. The reduction of carbon dioxide emissions associated with an activity or system."
+              },
+              {
+                "id": "c",
+                "text": "meta-analysis",
+                "explanation": "The original abstract uses this expression. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "d",
+                "text": "effect size",
+                "explanation": "This is not the expression used in this sentence. A quantitative measure of the magnitude of a difference or association."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: meta-analysis. A statistical synthesis of results from multiple studies addressing a related question. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe systematic review was registered in the Open Science Framework (OSF) with the registration DOI https://doi.org/https://doi.org/10.17605/OSF.IO/FU9TK\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-09",
+        "addedAt": "2026-12-12T19:59:16Z"
+      }
+    },
+    {
+      "title": "Understanding Community Perceptions of Threats to Two Crane Species: Implications for Conservation and Public Awareness",
+      "paragraphs": [
+        "The conservation of threatened wildlife species, such as crane birds, requires understanding the attitudes and perceptions of local peoples, whose interactions with wildlife and use of natural resources can directly influence habitat protection and species survival. A detailed community survey of the two crane species was conducted, focusing on the threats. A structured questionnaire was used for interviews with 400 respondents from 100 villages in District Bannu and Lakki Marwat, Khyber Pakhtunkhwa, Pakistan. Major threats mentioned by the respondents were illegal hunting, habitat destruction, agricultural expansion, deforestation, urbanization, and climate change. Respondents were divided into three levels of conservation awareness based on an ‘Awareness Index’ (0–10). Data analysis combined descriptive statistics, machine learning, and regression modeling in Python with the use of composite indices for awareness and threats. The regression analysis indicated that education is the most important correlate, as it had the highest positive coefficient (p < 0.001) and thus influenced awareness. Climate change (0.172), illegal hunting (0.131), and urban expansion (0.107) were the most important threats perceived by the community, indicating high awareness of large‐scale environmental pressures as well as local anthropogenic pressures on conservation. Threat scores were mostly moderate, indicating widespread moderate pressures on crane habitats, with only a few locations showing high threat levels. Awareness levels were primarily moderate (52.7%), with fewer high (29.2%) and low (18%) responses, reflecting generally limited conservation understanding. Overall, the study emphasizes how local awareness influences perceptions of conservation threats, offering key insights for developing community‐based conservation policies to protect cranes. This analysis can also be useful to other important bird species and ecosystems facing similar challenges."
+      ],
+      "authors": "Muhammad Suliman, Jingli Zhu, Hongxue Lv, Qingming Wu, Tariq Ahmad, Tahir Ullah, Aziz Ur Rahim Bacha, Muhammad Sadiq Khan, Hongfei Zou",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.74699",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "af934232dd9a285ffa460ec25952ba74e82d51d7023ca9a1ef756459e5972008",
+      "pmcid": "PMC13852062",
+      "publishedAt": "2026-12-09",
+      "addedAt": "2026-12-12T19:59:16Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13852062",
+        "kind": "article",
+        "title": "Understanding Community Perceptions of Threats to Two Crane Species: Implications for Conservation and Public Awareness",
+        "authors": "Muhammad Suliman, Jingli Zhu, Hongxue Lv, Qingming Wu, Tariq Ahmad, Tahir Ullah, Aziz Ur Rahim Bacha, Muhammad Sadiq Khan, Hongfei Zou",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852062/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "af934232dd9a285ffa460ec25952ba74e82d51d7023ca9a1ef756459e5972008",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-09",
+        "doi": "10.1002/ece3.74699"
+      },
+      "lesson": {
+        "id": "literature-pmc13852062",
+        "version": 1,
+        "title": "Understanding Community Perceptions of Threats to Two Crane Species: Implications for Conservation and Public Awareness",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-09",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13852062",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The conservation of threatened wildlife species, such as crane birds, requires understanding the attitudes and perceptions of local peoples, whose interactions with wildlife and use of natural resources can directly influence habitat protection and species survival. A detailed community survey of the two crane species was conducted, focusing on the threats. A structured questionnaire was used for interviews with 400 respondents from 100 villages in District Bannu and Lakki Marwat, Khyber Pakhtunkhwa, Pakistan. Major threats mentioned by the respondents were illegal hunting, habitat destruction, agricultural expansion, deforestation, urbanization, and climate change. Respondents were divided into three levels of conservation awareness based on an ‘Awareness Index’ (0–10). Data analysis combined descriptive statistics, machine learning, and regression modeling in Python with the use of composite indices for awareness and threats. The regression analysis indicated that education is the most important correlate, as it had the highest positive coefficient (p < 0.001) and thus influenced awareness. Climate change (0.172), illegal hunting (0.131), and urban expansion (0.107) were the most important threats perceived by the community, indicating high awareness of large‐scale environmental pressures as well as local anthropogenic pressures on conservation. Threat scores were mostly moderate, indicating widespread moderate pressures on crane habitats, with only a few locations showing high threat levels. Awareness levels were primarily moderate (52.7%), with fewer high (29.2%) and low (18%) responses, reflecting generally limited conservation understanding. Overall, the study emphasizes how local awareness influences perceptions of conservation threats, offering key insights for developing community‐based conservation policies to protect cranes. This analysis can also be useful to other important bird species and ecosystems facing similar challenges."
+        ],
+        "terms": [
+          {
+            "term": "regression analysis",
+            "definition": "Statistical modeling of the relationship between a response and explanatory variables."
+          },
+          {
+            "term": "machine learning",
+            "definition": "Methods that learn patterns from data to support prediction or other tasks."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe _____ indicated that education is the most important correlate, as it had the highest positive coefficient (p < 0.001) and thus influenced awareness.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "trophic level",
+                "explanation": "This is not the expression used in this sentence. A position in a food web defined by the source of an organism's energy."
+              },
+              {
+                "id": "b",
+                "text": "regression analysis",
+                "explanation": "The original abstract uses this expression. Statistical modeling of the relationship between a response and explanatory variables."
+              },
+              {
+                "id": "c",
+                "text": "model evaluation",
+                "explanation": "This is not the expression used in this sentence. Assessing model outputs against relevant observations or other evidence."
+              },
+              {
+                "id": "d",
+                "text": "albedo",
+                "explanation": "This is not the expression used in this sentence. The fraction of incoming radiation reflected by a surface or system."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: regression analysis. Statistical modeling of the relationship between a response and explanatory variables. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nData analysis combined descriptive statistics, _____, and regression modeling in Python with the use of composite indices for awareness and threats.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "climate adaptation",
+                "explanation": "This is not the expression used in this sentence. Adjustment to actual or expected climate and its effects."
+              },
+              {
+                "id": "b",
+                "text": "machine learning",
+                "explanation": "The original abstract uses this expression. Methods that learn patterns from data to support prediction or other tasks."
+              },
+              {
+                "id": "c",
+                "text": "fine particulate matter",
+                "explanation": "This is not the expression used in this sentence. Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller."
+              },
+              {
+                "id": "d",
+                "text": "particulate matter",
+                "explanation": "This is not the expression used in this sentence. A mixture of solid particles and liquid droplets suspended in air."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: machine learning. Methods that learn patterns from data to support prediction or other tasks. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe conservation of threatened wildlife species, such as crane birds, requires understanding the attitudes and perceptions of local peoples, whose interactions with wildlife and use of natural resources can directly influence habitat protection and species survival. A detailed community survey of the two crane species was conducted, focusing on the threats. A structured questionnaire was used for interviews with 400 respondents from 100 villages in District Bannu and Lakki Marwat, Khyber Pakhtunkhwa, Pakistan. Major threats mentioned by the respondents were illegal hunting, habitat destruction, agricultural expansion, deforestation, urbanization, and climate change. Respondents were divided into three levels of conservation awareness based on an ‘Awareness Index’ (0–10). Data analysis combined descriptive statistics, machine learning, and regression modeling in Python with the use of composite indices for awareness and threats. The regression analysis indicated that education is the most important correlate, as it had the highest positive coefficient (p < 0.001) and thus influenced awareness. Climate change (0.172), illegal hunting (0.131), and urban expansion (0.107) were the most important threats perceived by the community, indicating high awareness of large‐scale environmental pressures as well as local anthropogenic pressures on conservation. Threat scores were mostly moderate, indicating widespread moderate pressures on crane habitats, with only a few locations showing high threat levels. Awareness levels were primarily moderate (52.7%), with fewer high (29.2%) and low (18%) responses, reflecting generally limited conservation understanding. Overall, the study emphasizes how local awareness influences perceptions of conservation threats, offering key insights for developing community‐based conservation policies to protect cranes. This analysis can also be useful to other important bird species and ecosystems facing similar challenges.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-09",
+        "addedAt": "2026-12-12T19:59:16Z"
+      }
     }
   ],
   "vocabulary": [
@@ -15362,9 +15807,46 @@
       "evidence": "In the bustard case, conservation evidence was present, but the threat was embedded in land-use change, power infrastructure and renewable energy expansion.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-08be48d0e6db3581e47f",
+      "term": "meta-analysis",
+      "meaning": "A statistical synthesis of results from multiple studies addressing a related question.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "A systematic review and meta-analysis following PRISMA 2020 was conducted.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13853989",
+      "location": "Abstract · paragraph 2",
+      "evidence": "A systematic review and meta-analysis following PRISMA 2020 was conducted.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-12T19:59:16Z",
+      "added": 3,
+      "total": 101,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 289,
+        "xmlInspected": 17,
+        "cachedSkipped": 7,
+        "unavailable": 0,
+        "ineligible": 10,
+        "duplicate": 0,
+        "insufficientTerms": 4,
+        "passes": 1
+      }
+    },
     {
       "checkedAt": "2026-12-11T21:17:21Z",
       "added": 3,
@@ -15828,39 +16310,11 @@
         "insufficientTerms": 0,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-14T06:14:36Z",
-      "added": 0,
-      "total": 54,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 272,
-        "xmlInspected": 0,
-        "cachedSkipped": 227,
-        "unavailable": 0,
-        "ineligible": 0,
-        "duplicate": 0,
-        "insufficientTerms": 0,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13830014",
-        "checkedAt": "2026-12-05T13:45:11Z"
-      },
-      {
-        "pmcid": "PMC13833013",
-        "checkedAt": "2026-12-05T13:45:11Z"
-      },
-      {
-        "pmcid": "PMC13833273",
-        "checkedAt": "2026-12-05T13:45:11Z"
-      },
       {
         "pmcid": "PMC13753081",
         "checkedAt": "2026-12-05T20:56:19Z"
@@ -16132,6 +16586,62 @@
       {
         "pmcid": "PMC13825020",
         "checkedAt": "2026-12-11T21:17:21Z"
+      },
+      {
+        "pmcid": "PMC13848008",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13850059",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13850061",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13850573",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13851030",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13851049",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13851051",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13853299",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13853304",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13853430",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13855031",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13855342",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13855344",
+        "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13858014",
+        "checkedAt": "2026-12-12T19:59:16Z"
       }
     ]
   }
