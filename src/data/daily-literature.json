@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-12T19:59:16Z",
-  "lastAddedAt": "2026-12-12T19:59:16Z",
+  "lastCheckedAt": "2026-12-14T21:27:21Z",
+  "lastAddedAt": "2026-12-14T21:27:21Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -14881,6 +14881,439 @@
         "publishedAt": "2026-12-09",
         "addedAt": "2026-12-12T19:59:16Z"
       }
+    },
+    {
+      "title": "Intensified intramonthly-scale thermal volatility in lakes",
+      "paragraphs": [
+        "Multiple physical and ecological processes in lakes respond to thermal volatility at intramonthly timescales, motivating a closer examination of its characteristics, drivers and future changes. Using global lake simulations, we project increasing temperature variability at timescales of days to weeks in approximately three-quarters of lakes worldwide during the 21st century. A stochastic model attributes this increase primarily to changes in lake stratification phenology that reduce lake thermal inertia. Increases in thermal volatility are correlated with the intensification of a previously overlooked class of extreme events, characterized by large temperature swings between consecutive weeks. We show that the occurrence and event counts of these extremes increase in 67 to 72% and 83 to 88% of the studied lakes, respectively. These findings highlight the risk of climate change amplifying lake thermal volatility, underscoring the need to account for extreme temperature swings alongside long-term warming when assessing climate impacts on lacustrine ecosystems."
+      ],
+      "authors": "Haoran Shi, Lei Huang, Zeli Tan, Yan Tong, Weijia Wang, D. A. Barry, R. Iestyn Woolway",
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.aeg7799",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "6b00a9cce68ea93e22cdf048b92f0793f64f31c07ef4855a1d5516db8ca41ea3",
+      "pmcid": "PMC13860263",
+      "publishedAt": "2026-12-11",
+      "addedAt": "2026-12-14T21:27:21Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13860263",
+        "kind": "article",
+        "title": "Intensified intramonthly-scale thermal volatility in lakes",
+        "authors": "Haoran Shi, Lei Huang, Zeli Tan, Yan Tong, Weijia Wang, D. A. Barry, R. Iestyn Woolway",
+        "organization": "Science Advances",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860263/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "6b00a9cce68ea93e22cdf048b92f0793f64f31c07ef4855a1d5516db8ca41ea3",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-11",
+        "doi": "10.1126/sciadv.aeg7799"
+      },
+      "lesson": {
+        "id": "literature-pmc13860263",
+        "version": 1,
+        "title": "Intensified intramonthly-scale thermal volatility in lakes",
+        "subtitle": "Open-access abstract · Science Advances · 2026-12-11",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13860263",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Multiple physical and ecological processes in lakes respond to thermal volatility at intramonthly timescales, motivating a closer examination of its characteristics, drivers and future changes. Using global lake simulations, we project increasing temperature variability at timescales of days to weeks in approximately three-quarters of lakes worldwide during the 21st century. A stochastic model attributes this increase primarily to changes in lake stratification phenology that reduce lake thermal inertia. Increases in thermal volatility are correlated with the intensification of a previously overlooked class of extreme events, characterized by large temperature swings between consecutive weeks. We show that the occurrence and event counts of these extremes increase in 67 to 72% and 83 to 88% of the studied lakes, respectively. These findings highlight the risk of climate change amplifying lake thermal volatility, underscoring the need to account for extreme temperature swings alongside long-term warming when assessing climate impacts on lacustrine ecosystems."
+        ],
+        "terms": [
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          },
+          {
+            "term": "phenology",
+            "definition": "The timing of recurring biological events and their relationship to environmental conditions."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nUsing global lake simulations, we project increasing temperature _____ at timescales of days to weeks in approximately three-quarters of lakes worldwide during the 21st century.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "overfitting",
+                "explanation": "This is not the expression used in this sentence. Fitting patterns specific to the training data that do not generalise well to new data."
+              },
+              {
+                "id": "b",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "c",
+                "text": "census",
+                "explanation": "This is not the expression used in this sentence. A data collection exercise intended to cover the whole population of interest."
+              },
+              {
+                "id": "d",
+                "text": "representativeness",
+                "explanation": "This is not the expression used in this sentence. How well available data correspond to the conditions of interest."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nA stochastic model attributes this increase primarily to changes in lake stratification _____ that reduce lake thermal inertia.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "phenology",
+                "explanation": "The original abstract uses this expression. The timing of recurring biological events and their relationship to environmental conditions."
+              },
+              {
+                "id": "b",
+                "text": "nitrification",
+                "explanation": "This is not the expression used in this sentence. The biological oxidation of reduced nitrogen, commonly from ammonium toward nitrate."
+              },
+              {
+                "id": "c",
+                "text": "country-specific emission factors",
+                "explanation": "This is not the expression used in this sentence. Factors developed to reflect the conditions of a particular country."
+              },
+              {
+                "id": "d",
+                "text": "lognormal distribution",
+                "explanation": "This is not the expression used in this sentence. A positive-valued distribution whose logarithm follows a normal distribution."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: phenology. The timing of recurring biological events and their relationship to environmental conditions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nMultiple physical and ecological processes in lakes respond to thermal volatility at intramonthly timescales, motivating a closer examination of its characteristics, drivers and future changes. Using global lake simulations, we project increasing temperature variability at timescales of days to weeks in approximately three-quarters of lakes worldwide during the 21st century. A stochastic model attributes this increase primarily to changes in lake stratification phenology that reduce lake thermal inertia. Increases in thermal volatility are correlated with the intensification of a previously overlooked class of extreme events, characterized by large temperature swings between consecutive weeks. We show that the occurrence and event counts of these extremes increase in 67 to 72% and 83 to 88% of the studied lakes, respectively. These findings highlight the risk of climate change amplifying lake thermal volatility, underscoring the need to account for extreme temperature swings alongside long-term warming when assessing climate impacts on lacustrine ecosystems.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-11",
+        "addedAt": "2026-12-14T21:27:21Z"
+      }
+    },
+    {
+      "title": "Quiet Quitting, Quiet Firing, and Nurses’ Perceptions of the Work Environment: A Cross-Sectional Study in Two Hospitals †",
+      "paragraphs": [
+        "Objective: To determine the association between nurses’ perceptions of the work environment and their quiet quitting and quiet firing scores. Method: This cross-sectional, descriptive study adopted a census approach to reach the entire accessible population of 300 nurses working in two hospitals in the province of Trabzon. A total of 143 nurses participated in the study. Data were collected between July and December 2025 using a Personal Information Form, the Nursing Work Index-Nursing Work Environment Assessment Scale, and the Quiet Quitting and Quiet Firing Scale. Results: The mean scale scores of the participants were found to be 2.53 ± 0.50 for the Nursing Work Index-Nursing Work Environment Assessment Scale, 15.83 ± 5.34 for the Quiet Quitting Scale, and 15.91 ± 6.53 for the Quiet Firing Scale. Quiet quitting scores were found to be significantly lower among nurses with greater professional experience and longer institutional tenure, whereas both quiet quitting and quiet firing scores were significantly lower among nurses in managerial positions. Work environment assessment scale scores were observed to be significantly higher among female nurses, nurses with children, nurses with extensive professional experience, nurses with 11 or more years of service at the institution, nurses with weekly working hours of 0–40 h, nurses with a daytime-only work schedule, and nurses in managerial positions. Negative correlations were found between work environment assessment scores and both quiet quitting (r = −0.482) and quiet firing (r = −0.517). Negative correlations were also observed across all work environment subdimensions. Conclusions: It was observed that scores on the Quiet Quitting Scale and Quiet Firing Scale were higher among those dissatisfied with the work environment compared to those who were satisfied, and among individuals intending to leave the institution compared to those who did not. These findings revealed that nurses’ perceptions of quiet quitting and quiet firing are associated with their perceptions of the work environment. The cross-sectional design and the inclusion of nurses from only two hospitals limit causal inference and the generalizability of the findings."
+      ],
+      "authors": "Gamze Atalı, Burcu Genç Köse",
+      "journal": "Healthcare",
+      "doi": "10.3390/healthcare14234208",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "b8e23e7a1f9655d76f274dbbfdf9961944c034d2f0f99a84eda7de9e58e76310",
+      "pmcid": "PMC13859621",
+      "publishedAt": "2026-12-04",
+      "addedAt": "2026-12-14T21:27:21Z",
+      "topic": "Research methods",
+      "source": {
+        "id": "literature-pmc13859621",
+        "kind": "article",
+        "title": "Quiet Quitting, Quiet Firing, and Nurses’ Perceptions of the Work Environment: A Cross-Sectional Study in Two Hospitals †",
+        "authors": "Gamze Atalı, Burcu Genç Köse",
+        "organization": "Healthcare",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859621/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "b8e23e7a1f9655d76f274dbbfdf9961944c034d2f0f99a84eda7de9e58e76310",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-04",
+        "doi": "10.3390/healthcare14234208"
+      },
+      "lesson": {
+        "id": "literature-pmc13859621",
+        "version": 1,
+        "title": "Quiet Quitting, Quiet Firing, and Nurses’ Perceptions of the Work Environment: A Cross-Sectional Study in Two Hospitals †",
+        "subtitle": "Open-access abstract · Healthcare · 2026-12-04",
+        "topic": "Research methods",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13859621",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Objective: To determine the association between nurses’ perceptions of the work environment and their quiet quitting and quiet firing scores. Method: This cross-sectional, descriptive study adopted a census approach to reach the entire accessible population of 300 nurses working in two hospitals in the province of Trabzon. A total of 143 nurses participated in the study. Data were collected between July and December 2025 using a Personal Information Form, the Nursing Work Index-Nursing Work Environment Assessment Scale, and the Quiet Quitting and Quiet Firing Scale. Results: The mean scale scores of the participants were found to be 2.53 ± 0.50 for the Nursing Work Index-Nursing Work Environment Assessment Scale, 15.83 ± 5.34 for the Quiet Quitting Scale, and 15.91 ± 6.53 for the Quiet Firing Scale. Quiet quitting scores were found to be significantly lower among nurses with greater professional experience and longer institutional tenure, whereas both quiet quitting and quiet firing scores were significantly lower among nurses in managerial positions. Work environment assessment scale scores were observed to be significantly higher among female nurses, nurses with children, nurses with extensive professional experience, nurses with 11 or more years of service at the institution, nurses with weekly working hours of 0–40 h, nurses with a daytime-only work schedule, and nurses in managerial positions. Negative correlations were found between work environment assessment scores and both quiet quitting (r = −0.482) and quiet firing (r = −0.517). Negative correlations were also observed across all work environment subdimensions. Conclusions: It was observed that scores on the Quiet Quitting Scale and Quiet Firing Scale were higher among those dissatisfied with the work environment compared to those who were satisfied, and among individuals intending to leave the institution compared to those who did not. These findings revealed that nurses’ perceptions of quiet quitting and quiet firing are associated with their perceptions of the work environment. The cross-sectional design and the inclusion of nurses from only two hospitals limit causal inference and the generalizability of the findings."
+        ],
+        "terms": [
+          {
+            "term": "causal inference",
+            "definition": "Reasoning about the effects of interventions or causes under explicit assumptions."
+          },
+          {
+            "term": "generalizability",
+            "definition": "The extent to which findings apply beyond the conditions or population studied."
+          },
+          {
+            "term": "census",
+            "definition": "A data collection exercise intended to cover the whole population of interest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe cross-sectional design and the inclusion of nurses from only two hospitals limit _____ and the generalizability of the findings.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "quality assurance",
+                "explanation": "This is not the expression used in this sentence. Planned review activities used to assess whether quality objectives are being met."
+              },
+              {
+                "id": "b",
+                "text": "monitoring networks",
+                "explanation": "This is not the expression used in this sentence. Organised systems of observation sites and measurement programmes."
+              },
+              {
+                "id": "c",
+                "text": "normal distribution",
+                "explanation": "This is not the expression used in this sentence. A symmetric probability distribution often used for relatively small uncertainties."
+              },
+              {
+                "id": "d",
+                "text": "causal inference",
+                "explanation": "The original abstract uses this expression. Reasoning about the effects of interventions or causes under explicit assumptions."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: causal inference. Reasoning about the effects of interventions or causes under explicit assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe cross-sectional design and the inclusion of nurses from only two hospitals limit causal inference and the _____ of the findings.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "oxidation factor",
+                "explanation": "This is not the expression used in this sentence. The fraction of fuel carbon assumed to be oxidised during combustion."
+              },
+              {
+                "id": "b",
+                "text": "generalizability",
+                "explanation": "The original abstract uses this expression. The extent to which findings apply beyond the conditions or population studied."
+              },
+              {
+                "id": "c",
+                "text": "cross-validation",
+                "explanation": "This is not the expression used in this sentence. A procedure that evaluates a model by repeatedly separating data used for fitting from data used for assessment."
+              },
+              {
+                "id": "d",
+                "text": "microplastics",
+                "explanation": "This is not the expression used in this sentence. Small plastic particles, commonly defined as being less than five millimetres in size."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: generalizability. The extent to which findings apply beyond the conditions or population studied. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nObjective: To determine the association between nurses’ perceptions of the work environment and their quiet quitting and quiet firing scores. Method: This cross-sectional, descriptive study adopted a census approach to reach the entire accessible population of 300 nurses working in two hospitals in the province of Trabzon. A total of 143 nurses participated in the study. Data were collected between July and December 2025 using a Personal Information Form, the Nursing Work Index-Nursing Work Environment Assessment Scale, and the Quiet Quitting and Quiet Firing Scale. Results: The mean scale scores of the participants were found to be 2.53 ± 0.50 for the Nursing Work Index-Nursing Work Environment Assessment Scale, 15.83 ± 5.34 for the Quiet Quitting Scale, and 15.91 ± 6.53 for the Quiet Firing Scale. Quiet quitting scores were found to be significantly lower among nurses with greater professional experience and longer institutional tenure, whereas both quiet quitting and quiet firing scores were significantly lower among nurses in managerial positions. Work environment assessment scale scores were observed to be significantly higher among female nurses, nurses with children, nurses with extensive professional experience, nurses with 11 or more years of service at the institution, nurses with weekly working hours of 0–40 h, nurses with a daytime-only work schedule, and nurses in managerial positions. Negative correlations were found between work environment assessment scores and both quiet quitting (r = −0.482) and quiet firing (r = −0.517). Negative correlations were also observed across all work environment subdimensions. Conclusions: It was observed that scores on the Quiet Quitting Scale and Quiet Firing Scale were higher among those dissatisfied with the work environment compared to those who were satisfied, and among individuals intending to leave the institution compared to those who did not. These findings revealed that nurses’ perceptions of quiet quitting and quiet firing are associated with their perceptions of the work environment. The cross-sectional design and the inclusion of nurses from only two hospitals limit causal inference and the generalizability of the findings.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-04",
+        "addedAt": "2026-12-14T21:27:21Z"
+      }
+    },
+    {
+      "title": "Systematic Review and Meta-Analysis of Human Milk Oligosaccharide Concentrations During Lactation",
+      "paragraphs": [
+        "Background: Human milk oligosaccharides (HMOs) are highly abundant and bioactive carbohydrates in human milk. They rank as the third most abundant solid component in human milk, following lactose and fat, and are crucial for infant growth and development. Objective: This review aimed to systematically search, screen, summarize, and calculate the mean concentrations of various HMOs and their disparities between China and other countries, and to analyze the influencing factors of HMOs. Methods: The literature screening and data processing were performed according to relevant guidelines for systematic reviews (PROSPERO registration number: CRD420261549314) using Chinese and English databases, and included studies were subjected to statistical analysis. Results: A total of 58 Chinese and English publications were included. The average concentrations and dynamic trends of total HMOs and 13 specific HMOs were summarized. Meta-analysis revealed differences in HMO profiles between China and other countries, and identified that geographical environment, analytical methods, and publication year were associated with variations in HMO concentrations. Conclusions: This systematic analysis of 58 studies characterized total and 13 individual HMO concentrations across lactation. After false discovery rate (FDR) correction, significant interpopulation differences were limited to difucosyllacto-N-tetrose (DFLNT) and lacto-N-fucopentaose II (LNFP II) in colostrum, α 2,3-sialyllactose (3′-SL) in transitional milk, and lacto-N-tetraose (LNT) in mature milk (all q < 0.05), with Chinese mothers showing lower levels. Other nominal differences (e.g., total HMOs, 2′-fucosyllactose (2′-FL), 3′-SL, and DFLNT in mature milk) did not survive correction. Geographical region, analytical method, and publication year contributed to heterogeneity. These findings provide population-specific baseline data for Chinese breast milk, informing infant nutrition research and HMO-fortified product development."
+      ],
+      "authors": "Shihao Guo, Zhenyu Yang, Zheqing Zhang, Xin Wang, Jing Liao, Xiangnan Ren, Junhua Han",
+      "journal": "Nutrients",
+      "doi": "10.3390/nu18234009",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "7a91721edbf8b1175eada732e110e494e9f0f1c266e2377defaee62af5563db6",
+      "pmcid": "PMC13861861",
+      "publishedAt": "2026-11-29",
+      "addedAt": "2026-12-14T21:27:21Z",
+      "topic": "Research methods",
+      "source": {
+        "id": "literature-pmc13861861",
+        "kind": "article",
+        "title": "Systematic Review and Meta-Analysis of Human Milk Oligosaccharide Concentrations During Lactation",
+        "authors": "Shihao Guo, Zhenyu Yang, Zheqing Zhang, Xin Wang, Jing Liao, Xiangnan Ren, Junhua Han",
+        "organization": "Nutrients",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861861/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "7a91721edbf8b1175eada732e110e494e9f0f1c266e2377defaee62af5563db6",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-29",
+        "doi": "10.3390/nu18234009"
+      },
+      "lesson": {
+        "id": "literature-pmc13861861",
+        "version": 1,
+        "title": "Systematic Review and Meta-Analysis of Human Milk Oligosaccharide Concentrations During Lactation",
+        "subtitle": "Open-access abstract · Nutrients · 2026-11-29",
+        "topic": "Research methods",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13861861",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Background: Human milk oligosaccharides (HMOs) are highly abundant and bioactive carbohydrates in human milk. They rank as the third most abundant solid component in human milk, following lactose and fat, and are crucial for infant growth and development. Objective: This review aimed to systematically search, screen, summarize, and calculate the mean concentrations of various HMOs and their disparities between China and other countries, and to analyze the influencing factors of HMOs. Methods: The literature screening and data processing were performed according to relevant guidelines for systematic reviews (PROSPERO registration number: CRD420261549314) using Chinese and English databases, and included studies were subjected to statistical analysis. Results: A total of 58 Chinese and English publications were included. The average concentrations and dynamic trends of total HMOs and 13 specific HMOs were summarized. Meta-analysis revealed differences in HMO profiles between China and other countries, and identified that geographical environment, analytical methods, and publication year were associated with variations in HMO concentrations. Conclusions: This systematic analysis of 58 studies characterized total and 13 individual HMO concentrations across lactation. After false discovery rate (FDR) correction, significant interpopulation differences were limited to difucosyllacto-N-tetrose (DFLNT) and lacto-N-fucopentaose II (LNFP II) in colostrum, α 2,3-sialyllactose (3′-SL) in transitional milk, and lacto-N-tetraose (LNT) in mature milk (all q < 0.05), with Chinese mothers showing lower levels. Other nominal differences (e.g., total HMOs, 2′-fucosyllactose (2′-FL), 3′-SL, and DFLNT in mature milk) did not survive correction. Geographical region, analytical method, and publication year contributed to heterogeneity. These findings provide population-specific baseline data for Chinese breast milk, informing infant nutrition research and HMO-fortified product development."
+        ],
+        "terms": [
+          {
+            "term": "meta-analysis",
+            "definition": "A statistical synthesis of results from multiple studies addressing a related question."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ revealed differences in HMO profiles between China and other countries, and identified that geographical environment, analytical methods, and publication year were associated with variations in HMO concentrations.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "spatial resolution",
+                "explanation": "This is not the expression used in this sentence. The spatial detail represented by an observation, image or model grid."
+              },
+              {
+                "id": "b",
+                "text": "meta-analysis",
+                "explanation": "The original abstract uses this expression. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "c",
+                "text": "evapotranspiration",
+                "explanation": "This is not the expression used in this sentence. The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+              },
+              {
+                "id": "d",
+                "text": "probability density function",
+                "explanation": "This is not the expression used in this sentence. A description of the range and relative likelihood of possible values."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: meta-analysis. A statistical synthesis of results from multiple studies addressing a related question. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThese findings provide population-specific _____ data for Chinese breast milk, informing infant nutrition research and HMO-fortified product development.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "eutrophication",
+                "explanation": "This is not the expression used in this sentence. Nutrient enrichment of a water body that can stimulate excessive biological growth."
+              },
+              {
+                "id": "b",
+                "text": "baseline",
+                "explanation": "The original abstract uses this expression. A reference state or period against which a change is assessed."
+              },
+              {
+                "id": "c",
+                "text": "quality assurance",
+                "explanation": "This is not the expression used in this sentence. Planned review activities used to assess whether quality objectives are being met."
+              },
+              {
+                "id": "d",
+                "text": "systematic review",
+                "explanation": "This is not the expression used in this sentence. A review using explicit, reproducible methods to identify and assess relevant research."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: baseline. A reference state or period against which a change is assessed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nBackground: Human milk oligosaccharides (HMOs) are highly abundant and bioactive carbohydrates in human milk. They rank as the third most abundant solid component in human milk, following lactose and fat, and are crucial for infant growth and development. Objective: This review aimed to systematically search, screen, summarize, and calculate the mean concentrations of various HMOs and their disparities between China and other countries, and to analyze the influencing factors of HMOs. Methods: The literature screening and data processing were performed according to relevant guidelines for systematic reviews (PROSPERO registration number: CRD420261549314) using Chinese and English databases, and included studies were subjected to statistical analysis. Results: A total of 58 Chinese and English publications were included. The average concentrations and dynamic trends of total HMOs and 13 specific HMOs were summarized. Meta-analysis revealed differences in HMO profiles between China and other countries, and identified that geographical environment, analytical methods, and publication year were associated with variations in HMO concentrations. Conclusions: This systematic analysis of 58 studies characterized total and 13 individual HMO concentrations across lactation. After false discovery rate (FDR) correction, significant interpopulation differences were limited to difucosyllacto-N-tetrose (DFLNT) and lacto-N-fucopentaose II (LNFP II) in colostrum, α 2,3-sialyllactose (3′-SL) in transitional milk, and lacto-N-tetraose (LNT) in mature milk (all q < 0.05), with Chinese mothers showing lower levels. Other nominal differences (e.g., total HMOs, 2′-fucosyllactose (2′-FL), 3′-SL, and DFLNT in mature milk) did not survive correction. Geographical region, analytical method, and publication year contributed to heterogeneity. These findings provide population-specific baseline data for Chinese breast milk, informing infant nutrition research and HMO-fortified product development.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-29",
+        "addedAt": "2026-12-14T21:27:21Z"
+      }
     }
   ],
   "vocabulary": [
@@ -15832,6 +16265,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-14T21:27:21Z",
+      "added": 3,
+      "total": 104,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 289,
+        "xmlInspected": 14,
+        "cachedSkipped": 23,
+        "unavailable": 0,
+        "ineligible": 8,
+        "duplicate": 0,
+        "insufficientTerms": 3,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-12T19:59:16Z",
       "added": 3,
       "total": 101,
@@ -16294,155 +16743,11 @@
         "insufficientTerms": 3,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-14T11:41:24Z",
-      "added": 0,
-      "total": 54,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 272,
-        "xmlInspected": 0,
-        "cachedSkipped": 227,
-        "unavailable": 0,
-        "ineligible": 0,
-        "duplicate": 0,
-        "insufficientTerms": 0,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13753081",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13771532",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13774043",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13782602",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13782832",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13782930",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13785426",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13791165",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13792739",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13794417",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13795272",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13801638",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13801717",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13804079",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13809523",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13813076",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13817871",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13819018",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13821143",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13822985",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13823396",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13823554",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13823903",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13825855",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13826963",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13827721",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13830463",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13830502",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13830993",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13831019",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13831272",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
-      {
-        "pmcid": "PMC13832452",
-        "checkedAt": "2026-12-05T20:56:19Z"
-      },
       {
         "pmcid": "PMC13835842",
         "checkedAt": "2026-12-10T03:44:24Z"
@@ -16642,6 +16947,50 @@
       {
         "pmcid": "PMC13858014",
         "checkedAt": "2026-12-12T19:59:16Z"
+      },
+      {
+        "pmcid": "PMC13849437",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13857514",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13857963",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13858114",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13859739",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13860238",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13860267",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13860331",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13862078",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13862334",
+        "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13862629",
+        "checkedAt": "2026-12-14T21:27:21Z"
       }
     ]
   }
