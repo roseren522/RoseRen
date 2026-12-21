@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-14T21:27:21Z",
-  "lastAddedAt": "2026-12-14T21:27:21Z",
+  "lastCheckedAt": "2026-12-21T21:19:11Z",
+  "lastAddedAt": "2026-12-21T21:19:11Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -15314,6 +15314,459 @@
         "publishedAt": "2026-11-29",
         "addedAt": "2026-12-14T21:27:21Z"
       }
+    },
+    {
+      "title": "Modeling climate change impacts on soil water availability in a boreal watershed",
+      "paragraphs": [
+        "Climate change is altering hydrological processes in boreal regions, with implications for soil water availability (SWA) and agricultural water management. This study used the Soil and Water Assessment Tool (SWAT) to simulate SWA in the Upper Humber River Watershed, western Newfoundland, Canada, for historical (1980–2010) and future (2025–2100) conditions. SWAT was driven by the ensemble mean of twelve bias-corrected, statistically downscaled CMIP5 global climate models under Representative Concentration Pathways (RCPs) 2.6, 4.5, and 8.5. Mean future SWA was 5.45%, 6.66%, and 7.73% lower than the historical baseline under RCP 2.6, RCP 4.5, and RCP 8.5, respectively, and RCP 8.5 also had the steepest declining trend (−0.31 mm yr ⁻ ¹; Hamed–Rao corrected p = 0.005). The decline occurred despite higher annual precipitation and alongside warming, higher potential evapotranspiration, and increased streamflow; these concurrent changes are described but the contribution of each driver is not quantified. The Standardized Precipitation Evapotranspiration Index (SPEI) showed alternating dry and wet periods under all scenarios. Because the hydrological simulations used ensemble-mean forcing, they represent the central climate projection and underrepresent inter-model spread and extremes. The results indicate that seasonal soil-water deficits and adaptation options, including soil-moisture conservation and supplemental irrigation, warrant field-based assessment in western Newfoundland."
+      ],
+      "authors": "Kamal Islam, Joseph Daraio, Mumtaz Cheema, Gabriela Sabau, Lakshman Galagedara",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0364246",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "7aadd92b72b640c01a8d6e2f50698bad8518f727168501d7d91f56d27e8100da",
+      "pmcid": "PMC13880817",
+      "publishedAt": "2026-12-17",
+      "addedAt": "2026-12-21T21:19:11Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13880817",
+        "kind": "article",
+        "title": "Modeling climate change impacts on soil water availability in a boreal watershed",
+        "authors": "Kamal Islam, Joseph Daraio, Mumtaz Cheema, Gabriela Sabau, Lakshman Galagedara",
+        "organization": "PLOS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13880817/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "7aadd92b72b640c01a8d6e2f50698bad8518f727168501d7d91f56d27e8100da",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-17",
+        "doi": "10.1371/journal.pone.0364246"
+      },
+      "lesson": {
+        "id": "literature-pmc13880817",
+        "version": 1,
+        "title": "Modeling climate change impacts on soil water availability in a boreal watershed",
+        "subtitle": "Open-access abstract · PLOS One · 2026-12-17",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13880817",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Climate change is altering hydrological processes in boreal regions, with implications for soil water availability (SWA) and agricultural water management. This study used the Soil and Water Assessment Tool (SWAT) to simulate SWA in the Upper Humber River Watershed, western Newfoundland, Canada, for historical (1980–2010) and future (2025–2100) conditions. SWAT was driven by the ensemble mean of twelve bias-corrected, statistically downscaled CMIP5 global climate models under Representative Concentration Pathways (RCPs) 2.6, 4.5, and 8.5. Mean future SWA was 5.45%, 6.66%, and 7.73% lower than the historical baseline under RCP 2.6, RCP 4.5, and RCP 8.5, respectively, and RCP 8.5 also had the steepest declining trend (−0.31 mm yr ⁻ ¹; Hamed–Rao corrected p = 0.005). The decline occurred despite higher annual precipitation and alongside warming, higher potential evapotranspiration, and increased streamflow; these concurrent changes are described but the contribution of each driver is not quantified. The Standardized Precipitation Evapotranspiration Index (SPEI) showed alternating dry and wet periods under all scenarios. Because the hydrological simulations used ensemble-mean forcing, they represent the central climate projection and underrepresent inter-model spread and extremes. The results indicate that seasonal soil-water deficits and adaptation options, including soil-moisture conservation and supplemental irrigation, warrant field-based assessment in western Newfoundland."
+        ],
+        "terms": [
+          {
+            "term": "evapotranspiration",
+            "definition": "The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+          },
+          {
+            "term": "watershed",
+            "definition": "An area of land that drains water toward a common outlet."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          },
+          {
+            "term": "bias",
+            "definition": "A systematic tendency to overestimate or underestimate a quantity."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe decline occurred despite higher annual precipitation and alongside warming, higher potential _____, and increased streamflow; these concurrent changes are described but the contribution of each driver is not quantified.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "systematic review",
+                "explanation": "This is not the expression used in this sentence. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "b",
+                "text": "trophic level",
+                "explanation": "This is not the expression used in this sentence. A position in a food web defined by the source of an organism's energy."
+              },
+              {
+                "id": "c",
+                "text": "evapotranspiration",
+                "explanation": "The original abstract uses this expression. The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+              },
+              {
+                "id": "d",
+                "text": "mineralisation",
+                "explanation": "This is not the expression used in this sentence. Conversion of organic nitrogen into inorganic forms."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: evapotranspiration. The combined transfer of water to the atmosphere by evaporation and plant transpiration. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis study used the Soil and Water Assessment Tool (SWAT) to simulate SWA in the Upper Humber River _____, western Newfoundland, Canada, for historical (1980–2010) and future (2025–2100) conditions.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "carbon sequestration",
+                "explanation": "This is not the expression used in this sentence. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "b",
+                "text": "watershed",
+                "explanation": "The original abstract uses this expression. An area of land that drains water toward a common outlet."
+              },
+              {
+                "id": "c",
+                "text": "mineralisation",
+                "explanation": "This is not the expression used in this sentence. Conversion of organic nitrogen into inorganic forms."
+              },
+              {
+                "id": "d",
+                "text": "quality objectives",
+                "explanation": "This is not the expression used in this sentence. Explicit requirements for the quality and usefulness of collected data."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: watershed. An area of land that drains water toward a common outlet. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nClimate change is altering hydrological processes in boreal regions, with implications for soil water availability (SWA) and agricultural water management. This study used the Soil and Water Assessment Tool (SWAT) to simulate SWA in the Upper Humber River Watershed, western Newfoundland, Canada, for historical (1980–2010) and future (2025–2100) conditions. SWAT was driven by the ensemble mean of twelve bias-corrected, statistically downscaled CMIP5 global climate models under Representative Concentration Pathways (RCPs) 2.6, 4.5, and 8.5. Mean future SWA was 5.45%, 6.66%, and 7.73% lower than the historical baseline under RCP 2.6, RCP 4.5, and RCP 8.5, respectively, and RCP 8.5 also had the steepest declining trend (−0.31 mm yr ⁻ ¹; Hamed–Rao corrected p = 0.005). The decline occurred despite higher annual precipitation and alongside warming, higher potential evapotranspiration, and increased streamflow; these concurrent changes are described but the contribution of each driver is not quantified. The Standardized Precipitation Evapotranspiration Index (SPEI) showed alternating dry and wet periods under all scenarios. Because the hydrological simulations used ensemble-mean forcing, they represent the central climate projection and underrepresent inter-model spread and extremes. The results indicate that seasonal soil-water deficits and adaptation options, including soil-moisture conservation and supplemental irrigation, warrant field-based assessment in western Newfoundland.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-17",
+        "addedAt": "2026-12-21T21:19:11Z"
+      }
+    },
+    {
+      "title": "Deep transfer learning for automated power-quality disturbance detection in solar farms",
+      "paragraphs": [
+        "Solar photovoltaic integration into power grids necessitates robust power-quality monitoring to ensure grid stability. Here, we present a transfer learning (TL) framework for classifying power-quality disturbances (PQDs) using real-world operational data from a 33 kV solar farm in Norfolk, UK. Voltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional neural network (CNN) analysis. Fine-tuned ResNet50 and VGG16 models achieved over 90% accuracy in detecting voltage sags and waveform shape anomalies, validated through k-fold cross-validation and receiver operating characteristic (ROC) analysis. Among the three distance metrics evaluated for pattern matching, Euclidean distance demonstrated superior performance. This approach eliminates manual feature engineering and enables real-time disturbance detection, offering a scalable solution for predictive maintenance and enhancing grid resilience in renewable energy systems."
+      ],
+      "authors": "Nirmalkumar J. Shiroya, Maitreyee Dey, Soumya Prakash Rana, Ramit Debnath",
+      "journal": "Royal Society Open Science",
+      "doi": "10.1098/rsos.260758",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "b7674ce005030535f8d697729a2d747297a4f2ba722c6a96a24d3e6d3714799e",
+      "pmcid": "PMC13873404",
+      "publishedAt": "2026-12-16",
+      "addedAt": "2026-12-21T21:19:11Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13873404",
+        "kind": "article",
+        "title": "Deep transfer learning for automated power-quality disturbance detection in solar farms",
+        "authors": "Nirmalkumar J. Shiroya, Maitreyee Dey, Soumya Prakash Rana, Ramit Debnath",
+        "organization": "Royal Society Open Science",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873404/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "b7674ce005030535f8d697729a2d747297a4f2ba722c6a96a24d3e6d3714799e",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-16",
+        "doi": "10.1098/rsos.260758"
+      },
+      "lesson": {
+        "id": "literature-pmc13873404",
+        "version": 1,
+        "title": "Deep transfer learning for automated power-quality disturbance detection in solar farms",
+        "subtitle": "Open-access abstract · Royal Society Open Science · 2026-12-16",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13873404",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Solar photovoltaic integration into power grids necessitates robust power-quality monitoring to ensure grid stability. Here, we present a transfer learning (TL) framework for classifying power-quality disturbances (PQDs) using real-world operational data from a 33 kV solar farm in Norfolk, UK. Voltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional neural network (CNN) analysis. Fine-tuned ResNet50 and VGG16 models achieved over 90% accuracy in detecting voltage sags and waveform shape anomalies, validated through k-fold cross-validation and receiver operating characteristic (ROC) analysis. Among the three distance metrics evaluated for pattern matching, Euclidean distance demonstrated superior performance. This approach eliminates manual feature engineering and enables real-time disturbance detection, offering a scalable solution for predictive maintenance and enhancing grid resilience in renewable energy systems."
+        ],
+        "terms": [
+          {
+            "term": "renewable energy",
+            "definition": "Energy obtained from sources that are naturally replenished on human timescales."
+          },
+          {
+            "term": "neural network",
+            "definition": "A computational model built from connected units whose parameters are adjusted using data."
+          },
+          {
+            "term": "cross-validation",
+            "definition": "A procedure that evaluates a model by repeatedly separating data used for fitting from data used for assessment."
+          },
+          {
+            "term": "accuracy",
+            "definition": "The extent to which an estimate avoids systematic departure from the true value."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis approach eliminates manual feature engineering and enables real-time disturbance detection, offering a scalable solution for predictive maintenance and enhancing grid resilience in _____ systems.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "land-use change",
+                "explanation": "This is not the expression used in this sentence. A change in how an area of land is used or managed."
+              },
+              {
+                "id": "b",
+                "text": "renewable energy",
+                "explanation": "The original abstract uses this expression. Energy obtained from sources that are naturally replenished on human timescales."
+              },
+              {
+                "id": "c",
+                "text": "life cycle assessment",
+                "explanation": "This is not the expression used in this sentence. A method for evaluating environmental impacts across defined stages of a product or service's life."
+              },
+              {
+                "id": "d",
+                "text": "restoration",
+                "explanation": "This is not the expression used in this sentence. Actions intended to assist the recovery of a degraded ecosystem or system."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: renewable energy. Energy obtained from sources that are naturally replenished on human timescales. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nVoltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional _____ (CNN) analysis.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "neural network",
+                "explanation": "The original abstract uses this expression. A computational model built from connected units whose parameters are adjusted using data."
+              },
+              {
+                "id": "b",
+                "text": "phenology",
+                "explanation": "This is not the expression used in this sentence. The timing of recurring biological events and their relationship to environmental conditions."
+              },
+              {
+                "id": "c",
+                "text": "dose-response",
+                "explanation": "This is not the expression used in this sentence. The relationship between the amount of an exposure and a measured response."
+              },
+              {
+                "id": "d",
+                "text": "feedback",
+                "explanation": "This is not the expression used in this sentence. A process in which a system's response influences the conditions driving that response."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: neural network. A computational model built from connected units whose parameters are adjusted using data. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nSolar photovoltaic integration into power grids necessitates robust power-quality monitoring to ensure grid stability. Here, we present a transfer learning (TL) framework for classifying power-quality disturbances (PQDs) using real-world operational data from a 33 kV solar farm in Norfolk, UK. Voltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional neural network (CNN) analysis. Fine-tuned ResNet50 and VGG16 models achieved over 90% accuracy in detecting voltage sags and waveform shape anomalies, validated through k-fold cross-validation and receiver operating characteristic (ROC) analysis. Among the three distance metrics evaluated for pattern matching, Euclidean distance demonstrated superior performance. This approach eliminates manual feature engineering and enables real-time disturbance detection, offering a scalable solution for predictive maintenance and enhancing grid resilience in renewable energy systems.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-16",
+        "addedAt": "2026-12-21T21:19:11Z"
+      }
+    },
+    {
+      "title": "Prediction of the Global Potentially Suitable Area and Niche Dynamics of the Giant Nuthatch ( Sitta magna ) Under Different Climate Change Backgrounds",
+      "paragraphs": [
+        "Climate change threatens global biodiversity. The endangered Giant Nuthatch ( Sitta magna ) is vulnerable because of its restricted range and fragmented habitat. To assess future climate impacts on its distribution, we compiled 105 occurrence records and 24 environmental variables spanning climate, topography, vegetation, and human activities, and selected 11 key predictors. Eight algorithms—generalized linear model (GLM), generalized additive model (GAM), random forest (RF), classification tree analysis (CTA), artificial neural network (ANN), surface range envelope (SRE), flexible discriminant analysis (FDA), and maximum entropy (MaxEnt)—were fitted using BIOMOD2. Model performance was evaluated using the true skill statistic (TSS), area under the receiver operating characteristic curve (AUC), and Cohen's Kappa, and well‐performing models were combined to predict suitable habitat. Temperature seasonality (bio4), isothermality (bio3), annual temperature range (bio7), precipitation of the warmest quarter (bio18), enhanced vegetation index, and elevation were the most important predictors. Under current conditions, highly suitable habitats were concentrated in southwestern China, central and eastern Myanmar, and northwestern Thailand. Future projections under SSP126, SSP245, and SSP585 indicated an overall expansion of suitable habitat, most prominently under SSP585, whereas highly suitable habitat remained relatively stable and its centroid shifted northward. PCA‐env comparisons using ecospat showed that Schoener's D between current and future climatic niches ranged from 0.224 to 0.716. Niche equivalency and background similarity tests were significant (p < 0.01), suggesting future niche differentiation. Niche dynamic decomposition showed stability of 33.35%–73.73%, expansion of 26.27%–66.65%, and unfilling of 11.96%–49.27%. With increasing radiative forcing, niche expansion and unfilling generally increased, whereas stability tended to decline. These findings clarify the potential effects of climate change on the distribution and niche dynamics of Sitta magna and support long‐term habitat conservation and management."
+      ],
+      "authors": "Guo Li, Zhenfeng Yuan, Yunchen Li, Haotian Wang, Zetong Li, Qing Zou, Yubao Duan",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.74704",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "e697f5e1cb515992f3cf6c5e32ec9c93559f160cd6171eb78236307fa22f4872",
+      "pmcid": "PMC13864265",
+      "publishedAt": "2026-12-13",
+      "addedAt": "2026-12-21T21:19:11Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13864265",
+        "kind": "article",
+        "title": "Prediction of the Global Potentially Suitable Area and Niche Dynamics of the Giant Nuthatch ( Sitta magna ) Under Different Climate Change Backgrounds",
+        "authors": "Guo Li, Zhenfeng Yuan, Yunchen Li, Haotian Wang, Zetong Li, Qing Zou, Yubao Duan",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864265/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "e697f5e1cb515992f3cf6c5e32ec9c93559f160cd6171eb78236307fa22f4872",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-13",
+        "doi": "10.1002/ece3.74704"
+      },
+      "lesson": {
+        "id": "literature-pmc13864265",
+        "version": 1,
+        "title": "Prediction of the Global Potentially Suitable Area and Niche Dynamics of the Giant Nuthatch ( Sitta magna ) Under Different Climate Change Backgrounds",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-13",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13864265",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Climate change threatens global biodiversity. The endangered Giant Nuthatch ( Sitta magna ) is vulnerable because of its restricted range and fragmented habitat. To assess future climate impacts on its distribution, we compiled 105 occurrence records and 24 environmental variables spanning climate, topography, vegetation, and human activities, and selected 11 key predictors. Eight algorithms—generalized linear model (GLM), generalized additive model (GAM), random forest (RF), classification tree analysis (CTA), artificial neural network (ANN), surface range envelope (SRE), flexible discriminant analysis (FDA), and maximum entropy (MaxEnt)—were fitted using BIOMOD2. Model performance was evaluated using the true skill statistic (TSS), area under the receiver operating characteristic curve (AUC), and Cohen's Kappa, and well‐performing models were combined to predict suitable habitat. Temperature seasonality (bio4), isothermality (bio3), annual temperature range (bio7), precipitation of the warmest quarter (bio18), enhanced vegetation index, and elevation were the most important predictors. Under current conditions, highly suitable habitats were concentrated in southwestern China, central and eastern Myanmar, and northwestern Thailand. Future projections under SSP126, SSP245, and SSP585 indicated an overall expansion of suitable habitat, most prominently under SSP585, whereas highly suitable habitat remained relatively stable and its centroid shifted northward. PCA‐env comparisons using ecospat showed that Schoener's D between current and future climatic niches ranged from 0.224 to 0.716. Niche equivalency and background similarity tests were significant (p < 0.01), suggesting future niche differentiation. Niche dynamic decomposition showed stability of 33.35%–73.73%, expansion of 26.27%–66.65%, and unfilling of 11.96%–49.27%. With increasing radiative forcing, niche expansion and unfilling generally increased, whereas stability tended to decline. These findings clarify the potential effects of climate change on the distribution and niche dynamics of Sitta magna and support long‐term habitat conservation and management."
+        ],
+        "terms": [
+          {
+            "term": "radiative forcing",
+            "definition": "A change in the net energy flux in the Earth system caused by a specified driver."
+          },
+          {
+            "term": "neural network",
+            "definition": "A computational model built from connected units whose parameters are adjusted using data."
+          },
+          {
+            "term": "random forest",
+            "definition": "An ensemble method that combines predictions from multiple decision trees."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nWith increasing _____, niche expansion and unfilling generally increased, whereas stability tended to decline.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "radiative forcing",
+                "explanation": "The original abstract uses this expression. A change in the net energy flux in the Earth system caused by a specified driver."
+              },
+              {
+                "id": "b",
+                "text": "temporal resolution",
+                "explanation": "This is not the expression used in this sentence. The time interval or level of temporal detail represented by data."
+              },
+              {
+                "id": "c",
+                "text": "variability",
+                "explanation": "This is not the expression used in this sentence. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "d",
+                "text": "albedo",
+                "explanation": "This is not the expression used in this sentence. The fraction of incoming radiation reflected by a surface or system."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: radiative forcing. A change in the net energy flux in the Earth system caused by a specified driver. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nEight algorithms—generalized linear model (GLM), generalized additive model (GAM), random forest (RF), classification tree analysis (CTA), artificial _____ (ANN), surface range envelope (SRE), flexible discriminant analysis (FDA), and maximum entropy (MaxEnt)—were fitted using BIOMOD2.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "survey data",
+                "explanation": "This is not the expression used in this sentence. Information collected through an organised survey."
+              },
+              {
+                "id": "b",
+                "text": "oxidation factor",
+                "explanation": "This is not the expression used in this sentence. The fraction of fuel carbon assumed to be oxidised during combustion."
+              },
+              {
+                "id": "c",
+                "text": "monte carlo simulation",
+                "explanation": "This is not the expression used in this sentence. Repeated calculations using inputs sampled from specified probability distributions."
+              },
+              {
+                "id": "d",
+                "text": "neural network",
+                "explanation": "The original abstract uses this expression. A computational model built from connected units whose parameters are adjusted using data."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: neural network. A computational model built from connected units whose parameters are adjusted using data. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nClimate change threatens global biodiversity. The endangered Giant Nuthatch ( Sitta magna ) is vulnerable because of its restricted range and fragmented habitat. To assess future climate impacts on its distribution, we compiled 105 occurrence records and 24 environmental variables spanning climate, topography, vegetation, and human activities, and selected 11 key predictors. Eight algorithms—generalized linear model (GLM), generalized additive model (GAM), random forest (RF), classification tree analysis (CTA), artificial neural network (ANN), surface range envelope (SRE), flexible discriminant analysis (FDA), and maximum entropy (MaxEnt)—were fitted using BIOMOD2. Model performance was evaluated using the true skill statistic (TSS), area under the receiver operating characteristic curve (AUC), and Cohen's Kappa, and well‐performing models were combined to predict suitable habitat. Temperature seasonality (bio4), isothermality (bio3), annual temperature range (bio7), precipitation of the warmest quarter (bio18), enhanced vegetation index, and elevation were the most important predictors. Under current conditions, highly suitable habitats were concentrated in southwestern China, central and eastern Myanmar, and northwestern Thailand. Future projections under SSP126, SSP245, and SSP585 indicated an overall expansion of suitable habitat, most prominently under SSP585, whereas highly suitable habitat remained relatively stable and its centroid shifted northward. PCA‐env comparisons using ecospat showed that Schoener's D between current and future climatic niches ranged from 0.224 to 0.716. Niche equivalency and background similarity tests were significant (p < 0.01), suggesting future niche differentiation. Niche dynamic decomposition showed stability of 33.35%–73.73%, expansion of 26.27%–66.65%, and unfilling of 11.96%–49.27%. With increasing radiative forcing, niche expansion and unfilling generally increased, whereas stability tended to decline. These findings clarify the potential effects of climate change on the distribution and niche dynamics of Sitta magna and support long‐term habitat conservation and management.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-13",
+        "addedAt": "2026-12-21T21:19:11Z"
+      }
     }
   ],
   "vocabulary": [
@@ -16261,9 +16714,67 @@
       "evidence": "A systematic review and meta-analysis following PRISMA 2020 was conducted.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-ac5016310a1a946acb15",
+      "term": "evapotranspiration",
+      "meaning": "The combined transfer of water to the atmosphere by evaporation and plant transpiration.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "The decline occurred despite higher annual precipitation and alongside warming, higher potential evapotranspiration, and increased streamflow; these concurrent changes are described but the contribution of each driver is not quantified.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13880817",
+      "location": "Abstract · paragraph 1",
+      "evidence": "The decline occurred despite higher annual precipitation and alongside warming, higher potential evapotranspiration, and increased streamflow; these concurrent changes are described but the contribution of each driver is not quantified.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-4460d5ad797749c22f94",
+      "term": "neural network",
+      "meaning": "A computational model built from connected units whose parameters are adjusted using data.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "Voltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional neural network (CNN) analysis.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13873404",
+      "location": "Abstract · paragraph 1",
+      "evidence": "Voltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional neural network (CNN) analysis.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-21T21:19:11Z",
+      "added": 3,
+      "total": 107,
+      "vocabularyAdded": 2,
+      "screening": {
+        "candidates": 291,
+        "xmlInspected": 75,
+        "cachedSkipped": 100,
+        "unavailable": 0,
+        "ineligible": 54,
+        "duplicate": 0,
+        "insufficientTerms": 18,
+        "passes": 3
+      }
+    },
     {
       "checkedAt": "2026-12-14T21:27:21Z",
       "added": 3,
@@ -16727,227 +17238,11 @@
         "insufficientTerms": 6,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-14T18:31:39Z",
-      "added": 3,
-      "total": 57,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 275,
-        "xmlInspected": 11,
-        "cachedSkipped": 6,
-        "unavailable": 0,
-        "ineligible": 5,
-        "duplicate": 0,
-        "insufficientTerms": 3,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13835842",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13836931",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13838070",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13838131",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13838734",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13839309",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13843466",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13843702",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13843901",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13844240",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13844298",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13844766",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13844776",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13845051",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13845242",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13846488",
-        "checkedAt": "2026-12-10T03:44:24Z"
-      },
-      {
-        "pmcid": "PMC13833744",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13834688",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13836164",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13838752",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13839123",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13839414",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13839483",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13840409",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13841994",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13842322",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13842621",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13843469",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13844183",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13844440",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13844791",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13848304",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13848989",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13850044",
-        "checkedAt": "2026-12-10T20:02:38Z"
-      },
-      {
-        "pmcid": "PMC13823833",
-        "checkedAt": "2026-12-11T21:17:21Z"
-      },
-      {
-        "pmcid": "PMC13825020",
-        "checkedAt": "2026-12-11T21:17:21Z"
-      },
-      {
-        "pmcid": "PMC13848008",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13850059",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13850061",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13850573",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13851030",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13851049",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13851051",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13853299",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13853304",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13853430",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13855031",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13855342",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13855344",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
-      {
-        "pmcid": "PMC13858014",
-        "checkedAt": "2026-12-12T19:59:16Z"
-      },
       {
         "pmcid": "PMC13849437",
         "checkedAt": "2026-12-14T21:27:21Z"
@@ -16991,6 +17286,294 @@
       {
         "pmcid": "PMC13862629",
         "checkedAt": "2026-12-14T21:27:21Z"
+      },
+      {
+        "pmcid": "PMC13795272",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13833013",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13835842",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13836931",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13838070",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13838734",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13841994",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13848008",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13848304",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13848989",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13850059",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13851030",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13853304",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13853430",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13855031",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13858014",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13859274",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13861673",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13863787",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13864463",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13869158",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13869283",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13870038",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13870291",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13871619",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13871626",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13872289",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13872846",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13872858",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13873067",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13873981",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874020",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874258",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874401",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874579",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874580",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874591",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13874595",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13875462",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13875806",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876045",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876089",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876346",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876363",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876404",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876550",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13876582",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13877072",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13877629",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13877659",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13877727",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13877752",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13877895",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13879257",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13880755",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13880830",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13880841",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13880860",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13881607",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13881898",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13882536",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13883962",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13884315",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13884613",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13884980",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13885376",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13885509",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13885522",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13885858",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13885967",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13887932",
+        "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13888300",
+        "checkedAt": "2026-12-21T21:19:11Z"
       }
     ]
   }
