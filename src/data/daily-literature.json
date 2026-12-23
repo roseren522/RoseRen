@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-23T05:54:26Z",
-  "lastAddedAt": "2026-12-23T05:54:26Z",
+  "lastCheckedAt": "2026-12-23T19:20:22Z",
+  "lastAddedAt": "2026-12-23T19:20:22Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -16220,6 +16220,438 @@
         "publishedAt": "2026-12-10",
         "addedAt": "2026-12-23T05:54:26Z"
       }
+    },
+    {
+      "title": "Spatial representativeness of flux observations at three ICOS cities tall towers",
+      "paragraphs": [
+        "Urban areas and cities contribute substantially to total anthropogenic greenhouse gas (GHG) emissions, a key driver of climate change. Flux towers, used to monitor GHG fluxes, and footprint modelling, used to determine the source area from which a measured flux originates, can be combined to provide a detailed picture of the land cover contributing to the flux. Depending on city size, tower location, and measurement height, the area within the spatial scope of the flux measurements can vary in representativeness of the land cover composition within a particular city. This study presents a footprint-weighted land cover analysis for three ICOS Cities flux towers to evaluate how representative these measurement sites are of their respective cities. The main finding is that the footprint area highlights key land cover categories that can be overlooked or under-represented when examining land cover data for cities. This indicates that a tower needs to be strategically placed in smaller cities while, in larger cities, a network of multiple measurement locations would ensure a more comprehensive and representative view of that city. While individual footprint-weighted land cover attributions can vary widely based on wind direction and other meteorological factors, as well as surface characteristics, seasonal aggregated land cover attributions provide important insight on which areas of each city are expected to contribute significantly to GHG flux measurements."
+      ],
+      "authors": "Betty Molinier, Laura Bignotti, Jia Chen, Christopher C. Holst, Changxing Lan, Junwei Li, Benjamin Loubet, Stavros Stagakis, Jani Strömberg, Natascha Kljun",
+      "journal": "Environmental Science. Processes & Impacts",
+      "doi": "10.1039/d6em00493h",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "license": "CC BY 3.0",
+      "abstractSha256": "e31f727619600d3953ba344245f10249960b0f0326f6989648c4879663f246d1",
+      "pmcid": "PMC13894410",
+      "publishedAt": "2026-12-22",
+      "addedAt": "2026-12-23T19:20:22Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13894410",
+        "kind": "article",
+        "title": "Spatial representativeness of flux observations at three ICOS cities tall towers",
+        "authors": "Betty Molinier, Laura Bignotti, Jia Chen, Christopher C. Holst, Changxing Lan, Junwei Li, Benjamin Loubet, Stavros Stagakis, Jani Strömberg, Natascha Kljun",
+        "organization": "Environmental Science. Processes & Impacts",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13894410/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "e31f727619600d3953ba344245f10249960b0f0326f6989648c4879663f246d1",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "publishedAt": "2026-12-22",
+        "doi": "10.1039/d6em00493h"
+      },
+      "lesson": {
+        "id": "literature-pmc13894410",
+        "version": 1,
+        "title": "Spatial representativeness of flux observations at three ICOS cities tall towers",
+        "subtitle": "Open-access abstract · Environmental Science. Processes & Impacts · 2026-12-22",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13894410",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Urban areas and cities contribute substantially to total anthropogenic greenhouse gas (GHG) emissions, a key driver of climate change. Flux towers, used to monitor GHG fluxes, and footprint modelling, used to determine the source area from which a measured flux originates, can be combined to provide a detailed picture of the land cover contributing to the flux. Depending on city size, tower location, and measurement height, the area within the spatial scope of the flux measurements can vary in representativeness of the land cover composition within a particular city. This study presents a footprint-weighted land cover analysis for three ICOS Cities flux towers to evaluate how representative these measurement sites are of their respective cities. The main finding is that the footprint area highlights key land cover categories that can be overlooked or under-represented when examining land cover data for cities. This indicates that a tower needs to be strategically placed in smaller cities while, in larger cities, a network of multiple measurement locations would ensure a more comprehensive and representative view of that city. While individual footprint-weighted land cover attributions can vary widely based on wind direction and other meteorological factors, as well as surface characteristics, seasonal aggregated land cover attributions provide important insight on which areas of each city are expected to contribute significantly to GHG flux measurements."
+        ],
+        "terms": [
+          {
+            "term": "greenhouse gas",
+            "definition": "A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance."
+          },
+          {
+            "term": "representativeness",
+            "definition": "How well available data correspond to the conditions of interest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nUrban areas and cities contribute substantially to total anthropogenic _____ (GHG) emissions, a key driver of climate change.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "nitrous oxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas N₂O."
+              },
+              {
+                "id": "b",
+                "text": "greenhouse gas",
+                "explanation": "The original abstract uses this expression. A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance."
+              },
+              {
+                "id": "c",
+                "text": "surrogate data",
+                "explanation": "This is not the expression used in this sentence. Alternative data used to approximate an unavailable quantity of interest."
+              },
+              {
+                "id": "d",
+                "text": "tipping point",
+                "explanation": "This is not the expression used in this sentence. A threshold beyond which a system may shift into a substantially different state."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: greenhouse gas. A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nDepending on city size, tower location, and measurement height, the area within the spatial scope of the flux measurements can vary in _____ of the land cover composition within a particular city.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "habitat fragmentation",
+                "explanation": "This is not the expression used in this sentence. The division of a continuous habitat into smaller, more isolated patches."
+              },
+              {
+                "id": "b",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "c",
+                "text": "representativeness",
+                "explanation": "The original abstract uses this expression. How well available data correspond to the conditions of interest."
+              },
+              {
+                "id": "d",
+                "text": "crop residues",
+                "explanation": "This is not the expression used in this sentence. Plant material remaining after crop production or harvest."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: representativeness. How well available data correspond to the conditions of interest. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUrban areas and cities contribute substantially to total anthropogenic greenhouse gas (GHG) emissions, a key driver of climate change. Flux towers, used to monitor GHG fluxes, and footprint modelling, used to determine the source area from which a measured flux originates, can be combined to provide a detailed picture of the land cover contributing to the flux. Depending on city size, tower location, and measurement height, the area within the spatial scope of the flux measurements can vary in representativeness of the land cover composition within a particular city. This study presents a footprint-weighted land cover analysis for three ICOS Cities flux towers to evaluate how representative these measurement sites are of their respective cities. The main finding is that the footprint area highlights key land cover categories that can be overlooked or under-represented when examining land cover data for cities. This indicates that a tower needs to be strategically placed in smaller cities while, in larger cities, a network of multiple measurement locations would ensure a more comprehensive and representative view of that city. While individual footprint-weighted land cover attributions can vary widely based on wind direction and other meteorological factors, as well as surface characteristics, seasonal aggregated land cover attributions provide important insight on which areas of each city are expected to contribute significantly to GHG flux measurements.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-22",
+        "addedAt": "2026-12-23T19:20:22Z"
+      }
+    },
+    {
+      "title": "Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations",
+      "paragraphs": [
+        "Determining the evolution of the phase relationship between Antarctic climate and atmospheric CO₂ variations across the glacial terminations is key to our understanding of the processes responsible for carbon cycle changes during global-scale warming transitions. Here we quantify the evolution of the Antarctic climate-atmospheric CO2 phasing across the past five terminations using several statistical approaches in order to disentangle method-biased results from the climatic signal. To do so, we base our phasing analyses on new and existing high-resolution records from the EPICA Dome C ice core, namely the atmospheric CO₂ concentration and the isotopic composition of nitrogen (δ¹⁵N) which is considered a gas-phase proxy of Antarctic surface climate during terminations. Our analysis reveals that the phasing at the onset of the termination depends on the considered methodology and termination. Conversely, peak atmospheric CO₂ concentrations lag Antarctic climate change by ~500 years at the end of terminations regardless of the methodology used, a value similar to that observed during millennial-scale variability of the last glacial period. These results suggest that the final stages of deglaciations may be marked by related millennial-scale mechanisms.",
+        "Using Antarctic ice core records, this study finds that atmospheric carbon dioxide consistently peaks about 500 years after Antarctic warming at the end of major past climate transitions, known as glacial terminations."
+      ],
+      "authors": "Etienne Legrain, Emilie Capron, Marie Bouchet, Frédéric Parrenin, Nicolas Caillon, Antoine Grisart, Frédéric Prié, Jai Chowdhry Beeman, Amaëlle Landais",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79616-0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "fd5692152d59161a9b77d7afc75dfacba43af6764d989f2c84da06f9f2850ad6",
+      "pmcid": "PMC13893796",
+      "publishedAt": "2026-12-21",
+      "addedAt": "2026-12-23T19:20:22Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13893796",
+        "kind": "article",
+        "title": "Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations",
+        "authors": "Etienne Legrain, Emilie Capron, Marie Bouchet, Frédéric Parrenin, Nicolas Caillon, Antoine Grisart, Frédéric Prié, Jai Chowdhry Beeman, Amaëlle Landais",
+        "organization": "Nature Communications",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893796/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "fd5692152d59161a9b77d7afc75dfacba43af6764d989f2c84da06f9f2850ad6",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-21",
+        "doi": "10.1038/s41467-026-79616-0"
+      },
+      "lesson": {
+        "id": "literature-pmc13893796",
+        "version": 1,
+        "title": "Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations",
+        "subtitle": "Open-access abstract · Nature Communications · 2026-12-21",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13893796",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Determining the evolution of the phase relationship between Antarctic climate and atmospheric CO₂ variations across the glacial terminations is key to our understanding of the processes responsible for carbon cycle changes during global-scale warming transitions. Here we quantify the evolution of the Antarctic climate-atmospheric CO2 phasing across the past five terminations using several statistical approaches in order to disentangle method-biased results from the climatic signal. To do so, we base our phasing analyses on new and existing high-resolution records from the EPICA Dome C ice core, namely the atmospheric CO₂ concentration and the isotopic composition of nitrogen (δ¹⁵N) which is considered a gas-phase proxy of Antarctic surface climate during terminations. Our analysis reveals that the phasing at the onset of the termination depends on the considered methodology and termination. Conversely, peak atmospheric CO₂ concentrations lag Antarctic climate change by ~500 years at the end of terminations regardless of the methodology used, a value similar to that observed during millennial-scale variability of the last glacial period. These results suggest that the final stages of deglaciations may be marked by related millennial-scale mechanisms.",
+          "Using Antarctic ice core records, this study finds that atmospheric carbon dioxide consistently peaks about 500 years after Antarctic warming at the end of major past climate transitions, known as glacial terminations."
+        ],
+        "terms": [
+          {
+            "term": "carbon dioxide",
+            "definition": "The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nUsing Antarctic ice core records, this study finds that atmospheric _____ consistently peaks about 500 years after Antarctic warming at the end of major past climate transitions, known as glacial terminations.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "fine particulate matter",
+                "explanation": "This is not the expression used in this sentence. Airborne particles conventionally measured with an aerodynamic diameter of 2.5 micrometres or smaller."
+              },
+              {
+                "id": "b",
+                "text": "carbon footprint",
+                "explanation": "This is not the expression used in this sentence. An estimate of greenhouse-gas emissions associated with a defined activity, product or organisation."
+              },
+              {
+                "id": "c",
+                "text": "carbon dioxide",
+                "explanation": "The original abstract uses this expression. The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+              },
+              {
+                "id": "d",
+                "text": "model evaluation",
+                "explanation": "This is not the expression used in this sentence. Assessing model outputs against relevant observations or other evidence."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: carbon dioxide. The greenhouse gas CO₂, including emissions from fuel carbon oxidation. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nConversely, peak atmospheric CO₂ concentrations lag Antarctic climate change by ~500 years at the end of terminations regardless of the methodology used, a value similar to that observed during millennial-scale _____ of the last glacial period.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "systematic review",
+                "explanation": "This is not the expression used in this sentence. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "b",
+                "text": "co-benefits",
+                "explanation": "This is not the expression used in this sentence. Additional beneficial outcomes of an action beyond its primary intended purpose."
+              },
+              {
+                "id": "c",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "d",
+                "text": "renewable energy",
+                "explanation": "This is not the expression used in this sentence. Energy obtained from sources that are naturally replenished on human timescales."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUsing Antarctic ice core records, this study finds that atmospheric carbon dioxide consistently peaks about 500 years after Antarctic warming at the end of major past climate transitions, known as glacial terminations.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-21",
+        "addedAt": "2026-12-23T19:20:22Z"
+      }
+    },
+    {
+      "title": "Simulation-based climate risk analysis of rice production systems in western Tamil Nadu: A cadastral-scale assessment using the InfoCrop model under intermediate and high-emission SSP scenarios",
+      "paragraphs": [
+        "Rice based agricultural systems are central to food security in South Asia but are increasingly threatened by climate change, particularly in semi-arid tropical regions operating near physiological thresholds. This study provides a multiscale assessment of climate change impacts on rice production in the Western Zone of Tamil Nadu using the process based InfoCrop model driven by statistically downscaled CMIP6 climate projections for SSP2–4.5 and SSP--8.5. Growing season climate signals, yield projections under SSP2–4.5 and SSP5–8.5, varietal sensitivity, and spatial vulnerability were integrated at district and block scales to quantify the magnitude and drivers of future yield loss. For the simulation period 2021–2050, rice productivity was highly sensitive to projected warming, with district level mean yield losses of approximately 7–12% under SSP2–4.5, increasing to 15–20% under SSP5–8.5 relative to the historical baseline period of 1985–2014. Yield reductions intensify non-linearly as reproductive-stage thermal thresholds are approached, driven by shortened grain filling, increased spikelet sterility, and reduced assimilate partitioning. Block-level analysis reveals strong intra-district heterogeneity, with a limited number of highly vulnerable blocks contributing disproportionately to overall losses, indicating that district averages mask localized climate risk hotspots. Coimbatore is the most climate-sensitive district, followed by Tiruppur, while Erode shows moderate average losses but localized high-risk blocks. Varietal Sensitivity Index analysis identified ADT 37 as comparatively more sensitive to escalating climatic stress, whereas BPT 5204, CO 52, and CO 55 showed relatively lower sensitivity under SSP2–4.5; however, the differences among varieties narrowed under SSP5–8.5, with CO 52 and CO 55 also experiencing yield losses of 15–21% in highly exposed blocks. Temperature stress is the dominant driver of yield decline, amplified by rainfall variability and increased evaporative demand. The contrast between SSP2–4.5 and SSP5–8.5 underscores the importance of emission pathways in preserving adaptation space. Overall, the findings highlight the need for spatially targeted, integrated mitigation and adaptation strategies to sustain rice-based systems and support climate-resilient agricultural planning aligned with Sustainable Development Goals."
+      ],
+      "authors": "Ramachandran Andimuthu, Gayathri JawaharJothi, Kanmani Sellappa, Boomiraj Kovilpillai",
+      "journal": "PLOS One",
+      "doi": "10.1371/journal.pone.0363125",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "fd2e6e11d6d311b9a3016dad9f8ecdc2c763765a29c6be3fb4b0da62335741fd",
+      "pmcid": "PMC13893091",
+      "publishedAt": "2026-12-21",
+      "addedAt": "2026-12-23T19:20:22Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13893091",
+        "kind": "article",
+        "title": "Simulation-based climate risk analysis of rice production systems in western Tamil Nadu: A cadastral-scale assessment using the InfoCrop model under intermediate and high-emission SSP scenarios",
+        "authors": "Ramachandran Andimuthu, Gayathri JawaharJothi, Kanmani Sellappa, Boomiraj Kovilpillai",
+        "organization": "PLOS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893091/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "fd2e6e11d6d311b9a3016dad9f8ecdc2c763765a29c6be3fb4b0da62335741fd",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-21",
+        "doi": "10.1371/journal.pone.0363125"
+      },
+      "lesson": {
+        "id": "literature-pmc13893091",
+        "version": 1,
+        "title": "Simulation-based climate risk analysis of rice production systems in western Tamil Nadu: A cadastral-scale assessment using the InfoCrop model under intermediate and high-emission SSP scenarios",
+        "subtitle": "Open-access abstract · PLOS One · 2026-12-21",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13893091",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Rice based agricultural systems are central to food security in South Asia but are increasingly threatened by climate change, particularly in semi-arid tropical regions operating near physiological thresholds. This study provides a multiscale assessment of climate change impacts on rice production in the Western Zone of Tamil Nadu using the process based InfoCrop model driven by statistically downscaled CMIP6 climate projections for SSP2–4.5 and SSP--8.5. Growing season climate signals, yield projections under SSP2–4.5 and SSP5–8.5, varietal sensitivity, and spatial vulnerability were integrated at district and block scales to quantify the magnitude and drivers of future yield loss. For the simulation period 2021–2050, rice productivity was highly sensitive to projected warming, with district level mean yield losses of approximately 7–12% under SSP2–4.5, increasing to 15–20% under SSP5–8.5 relative to the historical baseline period of 1985–2014. Yield reductions intensify non-linearly as reproductive-stage thermal thresholds are approached, driven by shortened grain filling, increased spikelet sterility, and reduced assimilate partitioning. Block-level analysis reveals strong intra-district heterogeneity, with a limited number of highly vulnerable blocks contributing disproportionately to overall losses, indicating that district averages mask localized climate risk hotspots. Coimbatore is the most climate-sensitive district, followed by Tiruppur, while Erode shows moderate average losses but localized high-risk blocks. Varietal Sensitivity Index analysis identified ADT 37 as comparatively more sensitive to escalating climatic stress, whereas BPT 5204, CO 52, and CO 55 showed relatively lower sensitivity under SSP2–4.5; however, the differences among varieties narrowed under SSP5–8.5, with CO 52 and CO 55 also experiencing yield losses of 15–21% in highly exposed blocks. Temperature stress is the dominant driver of yield decline, amplified by rainfall variability and increased evaporative demand. The contrast between SSP2–4.5 and SSP5–8.5 underscores the importance of emission pathways in preserving adaptation space. Overall, the findings highlight the need for spatially targeted, integrated mitigation and adaptation strategies to sustain rice-based systems and support climate-resilient agricultural planning aligned with Sustainable Development Goals."
+        ],
+        "terms": [
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nTemperature stress is the dominant driver of yield decline, amplified by rainfall _____ and increased evaporative demand.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "b",
+                "text": "temporal matching",
+                "explanation": "This is not the expression used in this sentence. Aligning observations and model outputs to compatible time periods and conventions."
+              },
+              {
+                "id": "c",
+                "text": "nitrogen fixation",
+                "explanation": "This is not the expression used in this sentence. The conversion of molecular nitrogen into chemically reactive nitrogen compounds."
+              },
+              {
+                "id": "d",
+                "text": "surrogate data",
+                "explanation": "This is not the expression used in this sentence. Alternative data used to approximate an unavailable quantity of interest."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nFor the simulation period 2021–2050, rice productivity was highly sensitive to projected warming, with district level mean yield losses of approximately 7–12% under SSP2–4.5, increasing to 15–20% under SSP5–8.5 relative to the historical _____ period of 1985–2014.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "baseline",
+                "explanation": "The original abstract uses this expression. A reference state or period against which a change is assessed."
+              },
+              {
+                "id": "b",
+                "text": "renewable energy",
+                "explanation": "This is not the expression used in this sentence. Energy obtained from sources that are naturally replenished on human timescales."
+              },
+              {
+                "id": "c",
+                "text": "sample size",
+                "explanation": "This is not the expression used in this sentence. The number of observations in a sample."
+              },
+              {
+                "id": "d",
+                "text": "survey data",
+                "explanation": "This is not the expression used in this sentence. Information collected through an organised survey."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: baseline. A reference state or period against which a change is assessed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nRice based agricultural systems are central to food security in South Asia but are increasingly threatened by climate change, particularly in semi-arid tropical regions operating near physiological thresholds. This study provides a multiscale assessment of climate change impacts on rice production in the Western Zone of Tamil Nadu using the process based InfoCrop model driven by statistically downscaled CMIP6 climate projections for SSP2–4.5 and SSP--8.5. Growing season climate signals, yield projections under SSP2–4.5 and SSP5–8.5, varietal sensitivity, and spatial vulnerability were integrated at district and block scales to quantify the magnitude and drivers of future yield loss. For the simulation period 2021–2050, rice productivity was highly sensitive to projected warming, with district level mean yield losses of approximately 7–12% under SSP2–4.5, increasing to 15–20% under SSP5–8.5 relative to the historical baseline period of 1985–2014. Yield reductions intensify non-linearly as reproductive-stage thermal thresholds are approached, driven by shortened grain filling, increased spikelet sterility, and reduced assimilate partitioning. Block-level analysis reveals strong intra-district heterogeneity, with a limited number of highly vulnerable blocks contributing disproportionately to overall losses, indicating that district averages mask localized climate risk hotspots. Coimbatore is the most climate-sensitive district, followed by Tiruppur, while Erode shows moderate average losses but localized high-risk blocks. Varietal Sensitivity Index analysis identified ADT 37 as comparatively more sensitive to escalating climatic stress, whereas BPT 5204, CO 52, and CO 55 showed relatively lower sensitivity under SSP2–4.5; however, the differences among varieties narrowed under SSP5–8.5, with CO 52 and CO 55 also experiencing yield losses of 15–21% in highly exposed blocks. Temperature stress is the dominant driver of yield decline, amplified by rainfall variability and increased evaporative demand. The contrast between SSP2–4.5 and SSP5–8.5 underscores the importance of emission pathways in preserving adaptation space. Overall, the findings highlight the need for spatially targeted, integrated mitigation and adaptation strategies to sustain rice-based systems and support climate-resilient agricultural planning aligned with Sustainable Development Goals.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-21",
+        "addedAt": "2026-12-23T19:20:22Z"
+      }
     }
   ],
   "vocabulary": [
@@ -17234,6 +17666,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-23T19:20:22Z",
+      "added": 3,
+      "total": 113,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 293,
+        "xmlInspected": 5,
+        "cachedSkipped": 14,
+        "unavailable": 0,
+        "ineligible": 0,
+        "duplicate": 0,
+        "insufficientTerms": 2,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-23T05:54:26Z",
       "added": 3,
       "total": 110,
@@ -17683,22 +18131,6 @@
     },
     {
       "checkedAt": "2026-11-16T13:04:17Z",
-      "added": 0,
-      "total": 57,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 275,
-        "xmlInspected": 0,
-        "cachedSkipped": 227,
-        "unavailable": 0,
-        "ineligible": 0,
-        "duplicate": 0,
-        "insufficientTerms": 0,
-        "passes": 1
-      }
-    },
-    {
-      "checkedAt": "2026-11-16T06:20:46Z",
       "added": 0,
       "total": 57,
       "vocabularyAdded": 0,
@@ -18336,6 +18768,14 @@
       {
         "pmcid": "PMC13893329",
         "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13893787",
+        "checkedAt": "2026-12-23T19:20:22Z"
+      },
+      {
+        "pmcid": "PMC13895715",
+        "checkedAt": "2026-12-23T19:20:22Z"
       }
     ]
   }
