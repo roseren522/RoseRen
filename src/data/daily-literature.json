@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-21T21:19:11Z",
-  "lastAddedAt": "2026-12-21T21:19:11Z",
+  "lastCheckedAt": "2026-12-23T05:54:26Z",
+  "lastAddedAt": "2026-12-23T05:54:26Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -15767,6 +15767,459 @@
         "publishedAt": "2026-12-13",
         "addedAt": "2026-12-21T21:19:11Z"
       }
+    },
+    {
+      "title": "Spatiotemporal Patterns of Curculionidae Beetles in Relation to Precipitation and Shrub Cover in the Gobi Desert, Northwest China",
+      "paragraphs": [
+        "Curculionidae beetles constitute a significant group of herbivorous arthropods within desert ecosystems, characterized by high species richness and biomass, and play a pivotal role in sustaining ecosystem health and stability. Leveraging long‐term monitoring data collected from 72 permanent plots in the central Gobi desert of the Hexi Corridor spanning from 2015 to 2020, this study described the spatiotemporal activity patterns of Curculionidae beetle communities. The results showed that: (1) a total of 1654 individuals of curculionid beetles, belonging to 4 genera and 4 species, were captured during the period from 2015 to 2020. (2) The activity period of Curculionidae beetles extended from March to October, exhibiting substantial interannual variability and interspecific differences in peak monthly captures. (3) The spatial distribution of Curculionidae beetle communities exhibited fine‐scale spatial dependence, with significant positive autocorrelation within a 16 m radius and significant negative autocorrelation at scales of 24–80 m. (4) The abundance and species richness of Curculionidae were significantly positively correlated with monthly precipitation and monthly mean temperature. This study improves our understanding of the spatiotemporal activity patterns of herbivorous beetles in the Gobi desert and provides baseline information for the conservation of arid ecosystems under future climate change."
+      ],
+      "authors": "Jialong Ren, Jiliang Liu, Rong Yang",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.74909",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "ecea7fc90665dbb7d7d55f4138887200e25170e20ae9ec14153582e0b7ce577c",
+      "pmcid": "PMC13871331",
+      "publishedAt": "2026-12-15",
+      "addedAt": "2026-12-23T05:54:26Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13871331",
+        "kind": "article",
+        "title": "Spatiotemporal Patterns of Curculionidae Beetles in Relation to Precipitation and Shrub Cover in the Gobi Desert, Northwest China",
+        "authors": "Jialong Ren, Jiliang Liu, Rong Yang",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13871331/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "ecea7fc90665dbb7d7d55f4138887200e25170e20ae9ec14153582e0b7ce577c",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-15",
+        "doi": "10.1002/ece3.74909"
+      },
+      "lesson": {
+        "id": "literature-pmc13871331",
+        "version": 1,
+        "title": "Spatiotemporal Patterns of Curculionidae Beetles in Relation to Precipitation and Shrub Cover in the Gobi Desert, Northwest China",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-15",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13871331",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Curculionidae beetles constitute a significant group of herbivorous arthropods within desert ecosystems, characterized by high species richness and biomass, and play a pivotal role in sustaining ecosystem health and stability. Leveraging long‐term monitoring data collected from 72 permanent plots in the central Gobi desert of the Hexi Corridor spanning from 2015 to 2020, this study described the spatiotemporal activity patterns of Curculionidae beetle communities. The results showed that: (1) a total of 1654 individuals of curculionid beetles, belonging to 4 genera and 4 species, were captured during the period from 2015 to 2020. (2) The activity period of Curculionidae beetles extended from March to October, exhibiting substantial interannual variability and interspecific differences in peak monthly captures. (3) The spatial distribution of Curculionidae beetle communities exhibited fine‐scale spatial dependence, with significant positive autocorrelation within a 16 m radius and significant negative autocorrelation at scales of 24–80 m. (4) The abundance and species richness of Curculionidae were significantly positively correlated with monthly precipitation and monthly mean temperature. This study improves our understanding of the spatiotemporal activity patterns of herbivorous beetles in the Gobi desert and provides baseline information for the conservation of arid ecosystems under future climate change."
+        ],
+        "terms": [
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nCurculionidae beetles constitute a significant group of herbivorous arthropods within desert ecosystems, characterized by high _____ and biomass, and play a pivotal role in sustaining ecosystem health and stability.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "species richness",
+                "explanation": "The original abstract uses this expression. The number of different species present in a defined area or sample."
+              },
+              {
+                "id": "b",
+                "text": "greenhouse gases",
+                "explanation": "This is not the expression used in this sentence. Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance."
+              },
+              {
+                "id": "c",
+                "text": "sample size",
+                "explanation": "This is not the expression used in this sentence. The number of observations in a sample."
+              },
+              {
+                "id": "d",
+                "text": "regression analysis",
+                "explanation": "This is not the expression used in this sentence. Statistical modeling of the relationship between a response and explanatory variables."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: species richness. The number of different species present in a defined area or sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n(2) The activity period of Curculionidae beetles extended from March to October, exhibiting substantial interannual _____ and interspecific differences in peak monthly captures.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "machine learning",
+                "explanation": "This is not the expression used in this sentence. Methods that learn patterns from data to support prediction or other tasks."
+              },
+              {
+                "id": "b",
+                "text": "carbon dioxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+              },
+              {
+                "id": "c",
+                "text": "accuracy",
+                "explanation": "This is not the expression used in this sentence. The extent to which an estimate avoids systematic departure from the true value."
+              },
+              {
+                "id": "d",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nCurculionidae beetles constitute a significant group of herbivorous arthropods within desert ecosystems, characterized by high species richness and biomass, and play a pivotal role in sustaining ecosystem health and stability. Leveraging long‐term monitoring data collected from 72 permanent plots in the central Gobi desert of the Hexi Corridor spanning from 2015 to 2020, this study described the spatiotemporal activity patterns of Curculionidae beetle communities. The results showed that: (1) a total of 1654 individuals of curculionid beetles, belonging to 4 genera and 4 species, were captured during the period from 2015 to 2020. (2) The activity period of Curculionidae beetles extended from March to October, exhibiting substantial interannual variability and interspecific differences in peak monthly captures. (3) The spatial distribution of Curculionidae beetle communities exhibited fine‐scale spatial dependence, with significant positive autocorrelation within a 16 m radius and significant negative autocorrelation at scales of 24–80 m. (4) The abundance and species richness of Curculionidae were significantly positively correlated with monthly precipitation and monthly mean temperature. This study improves our understanding of the spatiotemporal activity patterns of herbivorous beetles in the Gobi desert and provides baseline information for the conservation of arid ecosystems under future climate change.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-15",
+        "addedAt": "2026-12-23T05:54:26Z"
+      }
+    },
+    {
+      "title": "Source Apportionment and Ecological Risk Screening of Priority Polycyclic Aromatic Hydrocarbons in Lake Albert, Uganda’s Oil Frontier",
+      "paragraphs": [
+        "Lake Albert is an important freshwater system bordering petroleum development, shoreline settlements and fishing activity. Information on concentrations of priority polycyclic aromatic hydrocarbons (PAHs) in surface waters is limited.",
+        "In a descriptive, cross-sectional environmental monitoring study, 25 spatially distinct surface-water samples (five from each of Sections A–E) were collected between 10 and 12 February 2026. Twelve PAHs were measured after solid-phase extraction using liquid chromatography–tandem mass spectrometry. Spatial summaries, exploratory ecological screening, principal component analysis (PCA), hierarchical cluster analysis (HCA) and multiple linear regression (MLR) were carried out.",
+        "Section-level total PAHs ranged from 2.74 ± 0.74 ng/L (B) to 3.24 ± 0.72 ng/L (E). Cumulative screening indices ranged from 0.1199 to 0.1876. PCA axes 1 and 2 accounted for 21.88% and 15.16% of the variability, respectively. An exploratory two-predictor regression yielded R2 = 0.38592, adjusted R2 = 0.33010 and F(2,22) = 6.91303 (p = 0.00468).",
+        "Low-ng/L PAH occurrence was observed at all monitored shoreline sections. The study provides a time-specific baseline, but neither definitive ecological safety nor quantitative source attribution can be inferred from these data."
+      ],
+      "authors": "Ampaire Wycliffe, Hannington Twinomuhwezi, Nasifu Kerebba, Wanasolo William, Rubeihayo Randloph Randy, Afam Uzorka",
+      "journal": "Environmental Health Insights",
+      "doi": "10.1177/11786302261513676",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "c5fa45b9ab419333925d6ffaa61fab7c84e67844a0344cc0d1fb9fcd387da0d5",
+      "pmcid": "PMC13840539",
+      "publishedAt": "2026-11-26",
+      "addedAt": "2026-12-23T05:54:26Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13840539",
+        "kind": "article",
+        "title": "Source Apportionment and Ecological Risk Screening of Priority Polycyclic Aromatic Hydrocarbons in Lake Albert, Uganda’s Oil Frontier",
+        "authors": "Ampaire Wycliffe, Hannington Twinomuhwezi, Nasifu Kerebba, Wanasolo William, Rubeihayo Randloph Randy, Afam Uzorka",
+        "organization": "Environmental Health Insights",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13840539/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "c5fa45b9ab419333925d6ffaa61fab7c84e67844a0344cc0d1fb9fcd387da0d5",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-26",
+        "doi": "10.1177/11786302261513676"
+      },
+      "lesson": {
+        "id": "literature-pmc13840539",
+        "version": 1,
+        "title": "Source Apportionment and Ecological Risk Screening of Priority Polycyclic Aromatic Hydrocarbons in Lake Albert, Uganda’s Oil Frontier",
+        "subtitle": "Open-access abstract · Environmental Health Insights · 2026-11-26",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13840539",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Lake Albert is an important freshwater system bordering petroleum development, shoreline settlements and fishing activity. Information on concentrations of priority polycyclic aromatic hydrocarbons (PAHs) in surface waters is limited.",
+          "In a descriptive, cross-sectional environmental monitoring study, 25 spatially distinct surface-water samples (five from each of Sections A–E) were collected between 10 and 12 February 2026. Twelve PAHs were measured after solid-phase extraction using liquid chromatography–tandem mass spectrometry. Spatial summaries, exploratory ecological screening, principal component analysis (PCA), hierarchical cluster analysis (HCA) and multiple linear regression (MLR) were carried out.",
+          "Section-level total PAHs ranged from 2.74 ± 0.74 ng/L (B) to 3.24 ± 0.72 ng/L (E). Cumulative screening indices ranged from 0.1199 to 0.1876. PCA axes 1 and 2 accounted for 21.88% and 15.16% of the variability, respectively. An exploratory two-predictor regression yielded R2 = 0.38592, adjusted R2 = 0.33010 and F(2,22) = 6.91303 (p = 0.00468).",
+          "Low-ng/L PAH occurrence was observed at all monitored shoreline sections. The study provides a time-specific baseline, but neither definitive ecological safety nor quantitative source attribution can be inferred from these data."
+        ],
+        "terms": [
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nPCA axes 1 and 2 accounted for 21.88% and 15.16% of the _____, respectively.",
+            "paragraphs": [
+              3
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "sensitivity analysis",
+                "explanation": "This is not the expression used in this sentence. Examining how a result responds to changes in selected inputs or assumptions."
+              },
+              {
+                "id": "b",
+                "text": "variability",
+                "explanation": "The original abstract uses this expression. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "c",
+                "text": "fuel consumption",
+                "explanation": "This is not the expression used in this sentence. The amount of fuel used over a defined period and boundary."
+              },
+              {
+                "id": "d",
+                "text": "climate adaptation",
+                "explanation": "This is not the expression used in this sentence. Adjustment to actual or expected climate and its effects."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: variability. Real differences across time, space, or members of a population. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe study provides a time-specific _____, but neither definitive ecological safety nor quantitative source attribution can be inferred from these data.",
+            "paragraphs": [
+              4
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "phenology",
+                "explanation": "This is not the expression used in this sentence. The timing of recurring biological events and their relationship to environmental conditions."
+              },
+              {
+                "id": "b",
+                "text": "sample size",
+                "explanation": "This is not the expression used in this sentence. The number of observations in a sample."
+              },
+              {
+                "id": "c",
+                "text": "drought",
+                "explanation": "This is not the expression used in this sentence. A period of water shortage relative to a defined climatic, hydrological or biological reference."
+              },
+              {
+                "id": "d",
+                "text": "baseline",
+                "explanation": "The original abstract uses this expression. A reference state or period against which a change is assessed."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: baseline. A reference state or period against which a change is assessed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nLow-ng/L PAH occurrence was observed at all monitored shoreline sections. The study provides a time-specific baseline, but neither definitive ecological safety nor quantitative source attribution can be inferred from these data.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-26",
+        "addedAt": "2026-12-23T05:54:26Z"
+      }
+    },
+    {
+      "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
+      "paragraphs": [
+        "Global rice cultivation faces multiple challenges: labor shortage, water scarcity, low profitability, and the need to greatly reduce negative environmental impacts. Here we demonstrate that modern rice ratooning technologies have substantial potential to address these pressing challenges. By producing two harvests from a single planting, rice ratooning can increase annual rice production without cropland expansion while also reducing agronomic inputs and greenhouse gas emissions. We further identify the regions where these benefits are most likely to be achieved and where climatic and agronomic constraints may limit adoption. Using machine learning, we estimate that targeted expansion of rice ratooning in suitable regions has the potential to increase global rice production by one-third, thereby contributing to a more sustainable global rice supply.",
+        "Feeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO2e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification."
+      ],
+      "authors": "Xing Yu, Kenneth G. Cassman, Jagdish K. Ladha, Hanqin Tian, Jiada Huang, Yifan Fu, Wensu Hao, Yongfa You, Guangbing Zhang, Ying Xu, Xiaojian Ren, Chengwei Li, Shunjin Zhu, Zuolin Zhang, Xuhua Zhong, Wenxiong Lin, Jianliang Huang, Kehui Cui, Dongliang Xiong, Qiyuan Tang, Zhangyong Liu, Gurdev Singh Khush, Shaobing Peng",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2630328123",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "72ba50e94b2fdf26a0f7020358a8ac1abd45fd0c204b58625c24cda8ee8d6c2d",
+      "pmcid": "PMC13875263",
+      "publishedAt": "2026-12-10",
+      "addedAt": "2026-12-23T05:54:26Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13875263",
+        "kind": "article",
+        "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
+        "authors": "Xing Yu, Kenneth G. Cassman, Jagdish K. Ladha, Hanqin Tian, Jiada Huang, Yifan Fu, Wensu Hao, Yongfa You, Guangbing Zhang, Ying Xu, Xiaojian Ren, Chengwei Li, Shunjin Zhu, Zuolin Zhang, Xuhua Zhong, Wenxiong Lin, Jianliang Huang, Kehui Cui, Dongliang Xiong, Qiyuan Tang, Zhangyong Liu, Gurdev Singh Khush, Shaobing Peng",
+        "organization": "Proceedings of the National Academy of Sciences of the United States of America",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875263/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "72ba50e94b2fdf26a0f7020358a8ac1abd45fd0c204b58625c24cda8ee8d6c2d",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-10",
+        "doi": "10.1073/pnas.2630328123"
+      },
+      "lesson": {
+        "id": "literature-pmc13875263",
+        "version": 1,
+        "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
+        "subtitle": "Open-access abstract · Proceedings of the National Academy of Sciences of the United States of America · 2026-12-10",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13875263",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Global rice cultivation faces multiple challenges: labor shortage, water scarcity, low profitability, and the need to greatly reduce negative environmental impacts. Here we demonstrate that modern rice ratooning technologies have substantial potential to address these pressing challenges. By producing two harvests from a single planting, rice ratooning can increase annual rice production without cropland expansion while also reducing agronomic inputs and greenhouse gas emissions. We further identify the regions where these benefits are most likely to be achieved and where climatic and agronomic constraints may limit adoption. Using machine learning, we estimate that targeted expansion of rice ratooning in suitable regions has the potential to increase global rice production by one-third, thereby contributing to a more sustainable global rice supply.",
+          "Feeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO2e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification."
+        ],
+        "terms": [
+          {
+            "term": "machine learning",
+            "definition": "Methods that learn patterns from data to support prediction or other tasks."
+          },
+          {
+            "term": "greenhouse gas",
+            "definition": "A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance."
+          },
+          {
+            "term": "water scarcity",
+            "definition": "Insufficient available water to meet demand within a defined place and period."
+          },
+          {
+            "term": "drought",
+            "definition": "A period of water shortage relative to a defined climatic, hydrological or biological reference."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nUsing _____, we estimate that targeted expansion of rice ratooning in suitable regions has the potential to increase global rice production by one-third, thereby contributing to a more sustainable global rice supply.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "precision",
+                "explanation": "This is not the expression used in this sentence. Agreement among repeated measurements or estimates."
+              },
+              {
+                "id": "b",
+                "text": "machine learning",
+                "explanation": "The original abstract uses this expression. Methods that learn patterns from data to support prediction or other tasks."
+              },
+              {
+                "id": "c",
+                "text": "variability",
+                "explanation": "This is not the expression used in this sentence. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "d",
+                "text": "soil moisture",
+                "explanation": "This is not the expression used in this sentence. The amount of water held in soil under specified measurement conditions."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: machine learning. Methods that learn patterns from data to support prediction or other tasks. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nBy producing two harvests from a single planting, rice ratooning can increase annual rice production without cropland expansion while also reducing agronomic inputs and _____ emissions.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "surrogate data",
+                "explanation": "This is not the expression used in this sentence. Alternative data used to approximate an unavailable quantity of interest."
+              },
+              {
+                "id": "b",
+                "text": "greenhouse gas",
+                "explanation": "The original abstract uses this expression. A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance."
+              },
+              {
+                "id": "c",
+                "text": "systematic error",
+                "explanation": "This is not the expression used in this sentence. An error that consistently shifts an estimate in a particular direction."
+              },
+              {
+                "id": "d",
+                "text": "extrapolation",
+                "explanation": "This is not the expression used in this sentence. Estimating values beyond the range covered by the available observations."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: greenhouse gas. A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nFeeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO2e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-10",
+        "addedAt": "2026-12-23T05:54:26Z"
+      }
     }
   ],
   "vocabulary": [
@@ -16756,9 +17209,46 @@
       "evidence": "Voltage and total harmonic distortion measurements were encoded as Gramian angular field (GAF) images to enable convolutional neural network (CNN) analysis.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-5e456a70175affca5490",
+      "term": "greenhouse gas",
+      "meaning": "A gas that absorbs and emits infrared radiation at wavelengths relevant to Earth's energy balance.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "By producing two harvests from a single planting, rice ratooning can increase annual rice production without cropland expansion while also reducing agronomic inputs and greenhouse gas emissions.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13875263",
+      "location": "Abstract · paragraph 1",
+      "evidence": "By producing two harvests from a single planting, rice ratooning can increase annual rice production without cropland expansion while also reducing agronomic inputs and greenhouse gas emissions.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-23T05:54:26Z",
+      "added": 3,
+      "total": 110,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 290,
+        "xmlInspected": 86,
+        "cachedSkipped": 301,
+        "unavailable": 0,
+        "ineligible": 69,
+        "duplicate": 0,
+        "insufficientTerms": 14,
+        "passes": 3
+      }
+    },
     {
       "checkedAt": "2026-12-21T21:19:11Z",
       "added": 3,
@@ -17222,71 +17712,11 @@
         "insufficientTerms": 0,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-15T19:08:37Z",
-      "added": 0,
-      "total": 57,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 275,
-        "xmlInspected": 21,
-        "cachedSkipped": 207,
-        "unavailable": 0,
-        "ineligible": 15,
-        "duplicate": 0,
-        "insufficientTerms": 6,
-        "passes": 1
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13849437",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13857514",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13857963",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13858114",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13859739",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13860238",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13860267",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13860331",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13862078",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13862334",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
-      {
-        "pmcid": "PMC13862629",
-        "checkedAt": "2026-12-14T21:27:21Z"
-      },
       {
         "pmcid": "PMC13795272",
         "checkedAt": "2026-12-21T21:19:11Z"
@@ -17574,6 +18004,338 @@
       {
         "pmcid": "PMC13888300",
         "checkedAt": "2026-12-21T21:19:11Z"
+      },
+      {
+        "pmcid": "PMC13789202",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13789967",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13801717",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13804079",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13810152",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13812334",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13813076",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13814532",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13815201",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13817871",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13819018",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13823833",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13825020",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13831019",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13831272",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13832379",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13833744",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13834688",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13835347",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13838131",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13839238",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13839309",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13840047",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13842322",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13842621",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13843466",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13843469",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13843702",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13844183",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13844440",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13845242",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13849140",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13850061",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13850573",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13851002",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13851049",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13851051",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13851559",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13853054",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13853299",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13855342",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13855344",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13857473",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13857505",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13857514",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13857792",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13857963",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13858114",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13858151",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13859739",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13860226",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13860238",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13860267",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13860331",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13860931",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13861360",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13861585",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13862078",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13862334",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13862629",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13866265",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13867992",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13871206",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13871555",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13873099",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13874323",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13875036",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13875039",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13875041",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13875042",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13876516",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13877498",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13879409",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13879777",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13879779",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13881760",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13883184",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13884678",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13885079",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13887130",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13889282",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13889416",
+        "checkedAt": "2026-12-23T05:54:26Z"
+      },
+      {
+        "pmcid": "PMC13893329",
+        "checkedAt": "2026-12-23T05:54:26Z"
       }
     ]
   }
