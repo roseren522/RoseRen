@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-23T19:20:22Z",
-  "lastAddedAt": "2026-12-23T19:20:22Z",
+  "lastCheckedAt": "2026-12-25T11:44:13Z",
+  "lastAddedAt": "2026-12-25T11:44:13Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -16652,6 +16652,458 @@
         "publishedAt": "2026-12-21",
         "addedAt": "2026-12-23T19:20:22Z"
       }
+    },
+    {
+      "title": "The relationship between high school open-campus policies or lunch food source and student dietary behaviors: a systematic review",
+      "paragraphs": [
+        "The school food environment significantly influences students’ dietary habits. Adolescents consume approximately one-third to one-half of their meals at school, rendering this a critical context for interventions to improve the food environment. The off-campus food environment also plays a critical role in shaping dietary behaviors, particularly in schools with open-campus policies; greater access to fast-food restaurants and convenience stores is associated with increased consumption of energy-dense, nutrient-poor foods. This systematic review aims to synthesize literature examining associations between open-campus policies or lunch food source and dietary behaviors among high school students (at least 9th grade; aged 12 + years).",
+        "In this systematic review (without meta-analysis), a comprehensive literature search was conducted using PubMed, Scopus, Agricola, and Education Full Text, following PRISMA guidelines. Inclusion criteria included: peer-reviewed quantitative studies published in English between 1990 and 2024 that assessed associations between open/closed-campus policies or lunch food source (on- or off-campus) and dietary habits, or lunch policies aimed at keeping students in school for meals and dietary habits. Data extraction was conducted, and study certainty was assessed using the Effective Public Health Practice Project tool.",
+        "A total of 4,747 articles were imported into Rayyan software. After removing duplicates, 3,708 article titles and abstracts were screened; 14 full-text article screens resulted in five studies that met the eligibility criteria. Two eligible studies were identified through reference list screening, bringing the total number of included studies to seven. Of the seven included studies, five employed a cross-sectional design, one used a quasi-experimental design, and one was a cohort study. Findings reveal a consistent association between open-campus policies and students acquiring lunch from external food outlets during the school day, and with less healthy dietary behaviors.",
+        "Limitations include protocol constraints like the exclusion of gray literature, as well as limitations in the evidence base itself, which consisted of seven studies of predominantly moderate-to-weak certainty. However, overall findings underscore the potential of school lunch policies, including closed-campus models, as an intervention to mitigate the impact of unhealthy external food environments on adolescent dietary behaviors."
+      ],
+      "authors": "Courtney Coughenour, Salome Chinoso Ogbuleka, Jyles Datoon, Bertille Mavegam Tango Assoumou, Lori Andersen Spruance",
+      "journal": "The International Journal of Behavioral Nutrition and Physical Activity",
+      "doi": "10.1186/s12966-026-01972-3",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "ea09bc86ec5ac9eb51eb1fc9a00e437b953492ffd56cbdf2a68435bfdd23e744",
+      "pmcid": "PMC13884386",
+      "publishedAt": "2026-09-26",
+      "addedAt": "2026-12-25T11:44:13Z",
+      "topic": "Research methods",
+      "source": {
+        "id": "literature-pmc13884386",
+        "kind": "article",
+        "title": "The relationship between high school open-campus policies or lunch food source and student dietary behaviors: a systematic review",
+        "authors": "Courtney Coughenour, Salome Chinoso Ogbuleka, Jyles Datoon, Bertille Mavegam Tango Assoumou, Lori Andersen Spruance",
+        "organization": "The International Journal of Behavioral Nutrition and Physical Activity",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884386/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "ea09bc86ec5ac9eb51eb1fc9a00e437b953492ffd56cbdf2a68435bfdd23e744",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-09-26",
+        "doi": "10.1186/s12966-026-01972-3"
+      },
+      "lesson": {
+        "id": "literature-pmc13884386",
+        "version": 1,
+        "title": "The relationship between high school open-campus policies or lunch food source and student dietary behaviors: a systematic review",
+        "subtitle": "Open-access abstract · The International Journal of Behavioral Nutrition and Physical Activity · 2026-09-26",
+        "topic": "Research methods",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13884386",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The school food environment significantly influences students’ dietary habits. Adolescents consume approximately one-third to one-half of their meals at school, rendering this a critical context for interventions to improve the food environment. The off-campus food environment also plays a critical role in shaping dietary behaviors, particularly in schools with open-campus policies; greater access to fast-food restaurants and convenience stores is associated with increased consumption of energy-dense, nutrient-poor foods. This systematic review aims to synthesize literature examining associations between open-campus policies or lunch food source and dietary behaviors among high school students (at least 9th grade; aged 12 + years).",
+          "In this systematic review (without meta-analysis), a comprehensive literature search was conducted using PubMed, Scopus, Agricola, and Education Full Text, following PRISMA guidelines. Inclusion criteria included: peer-reviewed quantitative studies published in English between 1990 and 2024 that assessed associations between open/closed-campus policies or lunch food source (on- or off-campus) and dietary habits, or lunch policies aimed at keeping students in school for meals and dietary habits. Data extraction was conducted, and study certainty was assessed using the Effective Public Health Practice Project tool.",
+          "A total of 4,747 articles were imported into Rayyan software. After removing duplicates, 3,708 article titles and abstracts were screened; 14 full-text article screens resulted in five studies that met the eligibility criteria. Two eligible studies were identified through reference list screening, bringing the total number of included studies to seven. Of the seven included studies, five employed a cross-sectional design, one used a quasi-experimental design, and one was a cohort study. Findings reveal a consistent association between open-campus policies and students acquiring lunch from external food outlets during the school day, and with less healthy dietary behaviors.",
+          "Limitations include protocol constraints like the exclusion of gray literature, as well as limitations in the evidence base itself, which consisted of seven studies of predominantly moderate-to-weak certainty. However, overall findings underscore the potential of school lunch policies, including closed-campus models, as an intervention to mitigate the impact of unhealthy external food environments on adolescent dietary behaviors."
+        ],
+        "terms": [
+          {
+            "term": "systematic review",
+            "definition": "A review using explicit, reproducible methods to identify and assess relevant research."
+          },
+          {
+            "term": "meta-analysis",
+            "definition": "A statistical synthesis of results from multiple studies addressing a related question."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis _____ aims to synthesize literature examining associations between open-campus policies or lunch food source and dietary behaviors among high school students (at least 9th grade; aged 12 + years).",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "carbon sink",
+                "explanation": "This is not the expression used in this sentence. A system that takes up more carbon than it releases over a specified period."
+              },
+              {
+                "id": "b",
+                "text": "carbon dioxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+              },
+              {
+                "id": "c",
+                "text": "systematic review",
+                "explanation": "The original abstract uses this expression. A review using explicit, reproducible methods to identify and assess relevant research."
+              },
+              {
+                "id": "d",
+                "text": "carbon neutrality",
+                "explanation": "This is not the expression used in this sentence. A balance between specified carbon emissions and removals over a defined boundary and period."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: systematic review. A review using explicit, reproducible methods to identify and assess relevant research. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nIn this systematic review (without _____), a comprehensive literature search was conducted using PubMed, Scopus, Agricola, and Education Full Text, following PRISMA guidelines.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "representativeness",
+                "explanation": "This is not the expression used in this sentence. How well available data correspond to the conditions of interest."
+              },
+              {
+                "id": "b",
+                "text": "correlation",
+                "explanation": "This is not the expression used in this sentence. A statistical relationship in how two quantities vary together."
+              },
+              {
+                "id": "c",
+                "text": "greenhouse gases",
+                "explanation": "This is not the expression used in this sentence. Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance."
+              },
+              {
+                "id": "d",
+                "text": "meta-analysis",
+                "explanation": "The original abstract uses this expression. A statistical synthesis of results from multiple studies addressing a related question."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: meta-analysis. A statistical synthesis of results from multiple studies addressing a related question. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nLimitations include protocol constraints like the exclusion of gray literature, as well as limitations in the evidence base itself, which consisted of seven studies of predominantly moderate-to-weak certainty. However, overall findings underscore the potential of school lunch policies, including closed-campus models, as an intervention to mitigate the impact of unhealthy external food environments on adolescent dietary behaviors.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-09-26",
+        "addedAt": "2026-12-25T11:44:13Z"
+      }
+    },
+    {
+      "title": "Implementing microbial source tracking and quantitative microbial risk assessment to characterize fecal pollution and human health risks for recreators in a rural mixed-use watershed",
+      "paragraphs": [
+        "Fecal contamination of surface water poses significant human health risks to recreators and is often influenced by wastewater, agriculture, and wildlife. In this study, we implemented high-throughput sequencing-based microbial source tracking (MST) and quantitative microbial risk assessment (QMRA) to characterize fecal pollution and human health risks in a rural watershed in south-central Texas, USA. Water samples were collected from four sites at 12 time points, and bacterial community composition was characterized using 16S rRNA gene amplicon sequencing. Source contributions were estimated with SourceTracker2 by comparing water samples with fecal and wastewater samples. The human-specific Bacteroides marker HF183 was quantified by qPCR and used with literature-reported HF183 and pathogen concentrations in raw sewage and treated wastewater to estimate recreational health risks associated with norovirus, Cryptosporidium spp., Giardia spp., Campylobacter jejuni, Salmonella spp., and E. coli O157:H7. Escherichia coli and HF183 concentrations consistently exceeded the U.S. EPA recreational water quality criteria and recommended risk-based thresholds, with HF183 positively correlated with precipitation. SourceTracker2 indicated that treated wastewater effluent was the dominant known contributor to riverine microbial communities, followed by untreated wastewater, chicken, and cattle feces. QMRA risk estimates varied greatly depending on whether particle aggregation was considered in the norovirus dose-response model. Sensitivity analysis identified swimming ingestion volume, norovirus concentration in treated wastewater, and the norovirus morbidity ratio as key determinants of risk. These findings highlight challenges in MST in rural watersheds, variability in risk across microbial dose-response models, and the need for improved wastewater and stormwater management to mitigate microbial pollution and protect public health.",
+        "Understanding the sources of microbial pollution in surface waters is essential for protecting public health and guiding effective watershed management. However, identifying pollution sources in rural areas with mixed agricultural, wastewater, and wildlife inputs remains challenging. This study combines next-generation sequencing (NGS)-based microbial source tracking with quantitative microbial risk assessment (QMRA) to link specific contamination sources to human health risks in a rural watershed. By integrating microbial community profiling, source contributions, and health risk modeling, we provide a comprehensive framework to identify dominant contributors, including treated and untreated wastewater, and quantify the associated human health risks. The approach highlights how combining molecular and health risk assessment tools can reveal pollution patterns that conventional monitoring fails to capture. These findings demonstrate the value of NGS-informed monitoring for improving water quality management and mitigating health risks in rural mixed-use watersheds."
+      ],
+      "authors": "Jialin Hu, Anna Gitter, Valeria Ruvalcaba, Lucas F. Gregory, Terry J. Gentry",
+      "journal": "Applied and Environmental Microbiology",
+      "doi": "10.1128/aem.01371-26",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "6386f399ee137c1a35ce2418390dd3cdf4df419c749d6b7525ff5f6ecda2ef04",
+      "pmcid": "PMC13876271",
+      "publishedAt": "2026-11-25",
+      "addedAt": "2026-12-25T11:44:13Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13876271",
+        "kind": "article",
+        "title": "Implementing microbial source tracking and quantitative microbial risk assessment to characterize fecal pollution and human health risks for recreators in a rural mixed-use watershed",
+        "authors": "Jialin Hu, Anna Gitter, Valeria Ruvalcaba, Lucas F. Gregory, Terry J. Gentry",
+        "organization": "Applied and Environmental Microbiology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876271/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "6386f399ee137c1a35ce2418390dd3cdf4df419c749d6b7525ff5f6ecda2ef04",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-11-25",
+        "doi": "10.1128/aem.01371-26"
+      },
+      "lesson": {
+        "id": "literature-pmc13876271",
+        "version": 1,
+        "title": "Implementing microbial source tracking and quantitative microbial risk assessment to characterize fecal pollution and human health risks for recreators in a rural mixed-use watershed",
+        "subtitle": "Open-access abstract · Applied and Environmental Microbiology · 2026-11-25",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13876271",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Fecal contamination of surface water poses significant human health risks to recreators and is often influenced by wastewater, agriculture, and wildlife. In this study, we implemented high-throughput sequencing-based microbial source tracking (MST) and quantitative microbial risk assessment (QMRA) to characterize fecal pollution and human health risks in a rural watershed in south-central Texas, USA. Water samples were collected from four sites at 12 time points, and bacterial community composition was characterized using 16S rRNA gene amplicon sequencing. Source contributions were estimated with SourceTracker2 by comparing water samples with fecal and wastewater samples. The human-specific Bacteroides marker HF183 was quantified by qPCR and used with literature-reported HF183 and pathogen concentrations in raw sewage and treated wastewater to estimate recreational health risks associated with norovirus, Cryptosporidium spp., Giardia spp., Campylobacter jejuni, Salmonella spp., and E. coli O157:H7. Escherichia coli and HF183 concentrations consistently exceeded the U.S. EPA recreational water quality criteria and recommended risk-based thresholds, with HF183 positively correlated with precipitation. SourceTracker2 indicated that treated wastewater effluent was the dominant known contributor to riverine microbial communities, followed by untreated wastewater, chicken, and cattle feces. QMRA risk estimates varied greatly depending on whether particle aggregation was considered in the norovirus dose-response model. Sensitivity analysis identified swimming ingestion volume, norovirus concentration in treated wastewater, and the norovirus morbidity ratio as key determinants of risk. These findings highlight challenges in MST in rural watersheds, variability in risk across microbial dose-response models, and the need for improved wastewater and stormwater management to mitigate microbial pollution and protect public health.",
+          "Understanding the sources of microbial pollution in surface waters is essential for protecting public health and guiding effective watershed management. However, identifying pollution sources in rural areas with mixed agricultural, wastewater, and wildlife inputs remains challenging. This study combines next-generation sequencing (NGS)-based microbial source tracking with quantitative microbial risk assessment (QMRA) to link specific contamination sources to human health risks in a rural watershed. By integrating microbial community profiling, source contributions, and health risk modeling, we provide a comprehensive framework to identify dominant contributors, including treated and untreated wastewater, and quantify the associated human health risks. The approach highlights how combining molecular and health risk assessment tools can reveal pollution patterns that conventional monitoring fails to capture. These findings demonstrate the value of NGS-informed monitoring for improving water quality management and mitigating health risks in rural mixed-use watersheds."
+        ],
+        "terms": [
+          {
+            "term": "sensitivity analysis",
+            "definition": "Examining how a result responds to changes in selected inputs or assumptions."
+          },
+          {
+            "term": "dose-response",
+            "definition": "The relationship between the amount of an exposure and a measured response."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          },
+          {
+            "term": "watershed",
+            "definition": "An area of land that drains water toward a common outlet."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ identified swimming ingestion volume, norovirus concentration in treated wastewater, and the norovirus morbidity ratio as key determinants of risk.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "publication bias",
+                "explanation": "This is not the expression used in this sentence. A distortion caused when the availability of research results depends on their findings."
+              },
+              {
+                "id": "b",
+                "text": "causal inference",
+                "explanation": "This is not the expression used in this sentence. Reasoning about the effects of interventions or causes under explicit assumptions."
+              },
+              {
+                "id": "c",
+                "text": "sensitivity analysis",
+                "explanation": "The original abstract uses this expression. Examining how a result responds to changes in selected inputs or assumptions."
+              },
+              {
+                "id": "d",
+                "text": "renewable energy",
+                "explanation": "This is not the expression used in this sentence. Energy obtained from sources that are naturally replenished on human timescales."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: sensitivity analysis. Examining how a result responds to changes in selected inputs or assumptions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nQMRA risk estimates varied greatly depending on whether particle aggregation was considered in the norovirus _____ model.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "dose-response",
+                "explanation": "The original abstract uses this expression. The relationship between the amount of an exposure and a measured response."
+              },
+              {
+                "id": "b",
+                "text": "carbon sequestration",
+                "explanation": "This is not the expression used in this sentence. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "c",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "d",
+                "text": "statistical significance",
+                "explanation": "This is not the expression used in this sentence. A result meeting a specified threshold in a statistical hypothesis test under the test's assumptions."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: dose-response. The relationship between the amount of an exposure and a measured response. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUnderstanding the sources of microbial pollution in surface waters is essential for protecting public health and guiding effective watershed management. However, identifying pollution sources in rural areas with mixed agricultural, wastewater, and wildlife inputs remains challenging. This study combines next-generation sequencing (NGS)-based microbial source tracking with quantitative microbial risk assessment (QMRA) to link specific contamination sources to human health risks in a rural watershed. By integrating microbial community profiling, source contributions, and health risk modeling, we provide a comprehensive framework to identify dominant contributors, including treated and untreated wastewater, and quantify the associated human health risks. The approach highlights how combining molecular and health risk assessment tools can reveal pollution patterns that conventional monitoring fails to capture. These findings demonstrate the value of NGS-informed monitoring for improving water quality management and mitigating health risks in rural mixed-use watersheds.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-12-25T11:44:13Z"
+      }
+    },
+    {
+      "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
+      "paragraphs": [
+        "Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies. We found that, on average, increasing plant diversity benefited natural enemies by 51.1%, reduced herbivore performance by 16.0%, and boosted crop production by 25.7% when compared with monocultures. These effects were common to herbaceous, woody, food and cash crops. They were also seen in response to different plant diversification strategies, including intercropping, cover cropping, and sown field margins. Using mediation analysis of bi-trophic interactions, we show that plant diversity indirectly promoted crop performance via reduced herbivore pressure, while analysis of tri-trophic interactions showed a direct positive effect on crop performance and enhancement of natural enemy populations. This synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global biodiversity-based farming systems.",
+        "Diversifying croplands with extra plant species promises sustainable farming, though global multitrophic evidence stays fragmented. Wang et al. demonstrate plant diversity benefits natural enemies, suppresses herbivore sand raises crop output via trophic pathways."
+      ],
+      "authors": "Yusha Wang, Ruwen Li, Yongping Zhou, Lerong Shi, Ben A. Woodcock, Shinichi Nakagawa, Sergio Rasmann, Lishan Zhu, Guojun Qi, Yanyan Bai, Jiali Zhang, Qinglu Zhang, Zhenqiang Qin, Hongsong Chen, Anne-Violette Lavoir, Huihua Tan, Nian-Feng Wan, Zhongshi Zhou",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79740-x",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "be54959c40e50e9adc7aca445a5c42fc5a776df5932136de45e3bfebb1a52f74",
+      "pmcid": "PMC13856973",
+      "publishedAt": "2026-12-05",
+      "addedAt": "2026-12-25T11:44:13Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13856973",
+        "kind": "article",
+        "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
+        "authors": "Yusha Wang, Ruwen Li, Yongping Zhou, Lerong Shi, Ben A. Woodcock, Shinichi Nakagawa, Sergio Rasmann, Lishan Zhu, Guojun Qi, Yanyan Bai, Jiali Zhang, Qinglu Zhang, Zhenqiang Qin, Hongsong Chen, Anne-Violette Lavoir, Huihua Tan, Nian-Feng Wan, Zhongshi Zhou",
+        "organization": "Nature Communications",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856973/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "be54959c40e50e9adc7aca445a5c42fc5a776df5932136de45e3bfebb1a52f74",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-05",
+        "doi": "10.1038/s41467-026-79740-x"
+      },
+      "lesson": {
+        "id": "literature-pmc13856973",
+        "version": 1,
+        "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
+        "subtitle": "Open-access abstract · Nature Communications · 2026-12-05",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13856973",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies. We found that, on average, increasing plant diversity benefited natural enemies by 51.1%, reduced herbivore performance by 16.0%, and boosted crop production by 25.7% when compared with monocultures. These effects were common to herbaceous, woody, food and cash crops. They were also seen in response to different plant diversification strategies, including intercropping, cover cropping, and sown field margins. Using mediation analysis of bi-trophic interactions, we show that plant diversity indirectly promoted crop performance via reduced herbivore pressure, while analysis of tri-trophic interactions showed a direct positive effect on crop performance and enhancement of natural enemy populations. This synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global biodiversity-based farming systems.",
+          "Diversifying croplands with extra plant species promises sustainable farming, though global multitrophic evidence stays fragmented. Wang et al. demonstrate plant diversity benefits natural enemies, suppresses herbivore sand raises crop output via trophic pathways."
+        ],
+        "terms": [
+          {
+            "term": "meta-analysis",
+            "definition": "A statistical synthesis of results from multiple studies addressing a related question."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nHere, we conduct a _____ of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "meta-analysis",
+                "explanation": "The original abstract uses this expression. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "b",
+                "text": "climate adaptation",
+                "explanation": "This is not the expression used in this sentence. Adjustment to actual or expected climate and its effects."
+              },
+              {
+                "id": "c",
+                "text": "trophic level",
+                "explanation": "This is not the expression used in this sentence. A position in a food web defined by the source of an organism's energy."
+              },
+              {
+                "id": "d",
+                "text": "monitoring networks",
+                "explanation": "This is not the expression used in this sentence. Organised systems of observation sites and measurement programmes."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: meta-analysis. A statistical synthesis of results from multiple studies addressing a related question. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThis synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global _____-based farming systems.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "b",
+                "text": "carbon neutrality",
+                "explanation": "This is not the expression used in this sentence. A balance between specified carbon emissions and removals over a defined boundary and period."
+              },
+              {
+                "id": "c",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "d",
+                "text": "radiative forcing",
+                "explanation": "This is not the expression used in this sentence. A change in the net energy flux in the Earth system caused by a specified driver."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nDiversifying croplands with extra plant species promises sustainable farming, though global multitrophic evidence stays fragmented. Wang et al. demonstrate plant diversity benefits natural enemies, suppresses herbivore sand raises crop output via trophic pathways.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-05",
+        "addedAt": "2026-12-25T11:44:13Z"
+      }
     }
   ],
   "vocabulary": [
@@ -17662,9 +18114,46 @@
       "evidence": "By producing two harvests from a single planting, rice ratooning can increase annual rice production without cropland expansion while also reducing agronomic inputs and greenhouse gas emissions.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-f9fbdbefc21afe1c7957",
+      "term": "dose-response",
+      "meaning": "The relationship between the amount of an exposure and a measured response.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "QMRA risk estimates varied greatly depending on whether particle aggregation was considered in the norovirus dose-response model.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13876271",
+      "location": "Abstract · paragraph 1",
+      "evidence": "QMRA risk estimates varied greatly depending on whether particle aggregation was considered in the norovirus dose-response model.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-25T11:44:13Z",
+      "added": 3,
+      "total": 116,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 290,
+        "xmlInspected": 45,
+        "cachedSkipped": 331,
+        "unavailable": 0,
+        "ineligible": 34,
+        "duplicate": 0,
+        "insufficientTerms": 8,
+        "passes": 2
+      }
+    },
     {
       "checkedAt": "2026-12-23T19:20:22Z",
       "added": 3,
@@ -18126,22 +18615,6 @@
         "ineligible": 4,
         "duplicate": 0,
         "insufficientTerms": 1,
-        "passes": 1
-      }
-    },
-    {
-      "checkedAt": "2026-11-16T13:04:17Z",
-      "added": 0,
-      "total": 57,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 275,
-        "xmlInspected": 0,
-        "cachedSkipped": 227,
-        "unavailable": 0,
-        "ineligible": 0,
-        "duplicate": 0,
-        "insufficientTerms": 0,
         "passes": 1
       }
     }
@@ -18776,6 +19249,174 @@
       {
         "pmcid": "PMC13895715",
         "checkedAt": "2026-12-23T19:20:22Z"
+      },
+      {
+        "pmcid": "PMC13798131",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13801130",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13802032",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13808627",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13821011",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13823023",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13823048",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13825009",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13835014",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13835152",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13844298",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13844766",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13845051",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13846191",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13846330",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13854395",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13854493",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13856576",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13857335",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13857969",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13857988",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13859481",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13861516",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13876121",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13879065",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13882061",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13893333",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13893554",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13893588",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13893611",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13893681",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13893984",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13894657",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13895328",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13895871",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13896174",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13896314",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13896606",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13896700",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13896730",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13896743",
+        "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13898254",
+        "checkedAt": "2026-12-25T11:44:13Z"
       }
     ]
   }
