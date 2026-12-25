@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-25T11:44:13Z",
-  "lastAddedAt": "2026-12-25T11:44:13Z",
+  "lastCheckedAt": "2026-12-25T19:03:28Z",
+  "lastAddedAt": "2026-12-25T19:03:28Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -17104,6 +17104,295 @@
         "publishedAt": "2026-12-05",
         "addedAt": "2026-12-25T11:44:13Z"
       }
+    },
+    {
+      "title": "Climate-driven shifts in the global distribution of Alternaria alternata: a MaxEnt modeling approach under RCP2.6 and RCP8.5 scenarios",
+      "paragraphs": [
+        "Climate change is progressively altering the geographic distribution of plant-pathogenic fungi, with consequences for global agriculture and public health. Alternaria alternata (Fr.) Keissl. (Pleosporaceae) is a cosmopolitan ascomycetous fungus capable of acting as a saprophyte, endophyte, and aggressive pathogen on over 100 plant species, and is simultaneously recognized as a leading fungal aeroallergen strongly associated with asthma severity. In this study, we integrated Maximum Entropy (MaxEnt) species distribution modeling with Geographic Information System (GIS) analysis to map current global habitat suitability and project future distributional shifts for A. alternata under two Representative Concentration Pathways (RCP2.6 and RCP8.5) for the years 2050 and 2070, using a single general circulation model (MPI-ESM-MR). Occurrence records (n = 900) were retrieved and cleaned from the Global Biodiversity Information Facility (GBIF), and five bioclimatic variables (BIO1, BIO4, BIO7, BIO12, BIO15) were selected from the WorldClim v2.1 dataset following Pearson correlation screening (|r| > 0.8); BIO4 and BIO7 remained strongly correlated (r = 0.93) and are interpreted jointly. The model achieved good discriminatory performance on withheld test records (mean AUC = 0.887; TSS = 0.74). Annual mean temperature (BIO1; 51.1% contribution) and annual precipitation (BIO12; 18.5%) were the dominant predictors of habitat suitability. Highly suitable habitat under current conditions is concentrated in temperate regions of North America, Europe, and Asia. Under this climate model, projections indicate northward expansion of climatically suitable habitat in all four scenarios, with the largest gains across boreal and sub-Arctic North America, northern and eastern Europe, and central Asia, and net gains ranging from +3.9% (RCP2.6–2050) to +6.3% (RCP8.5–2070) of global terrestrial area. Because the projections rest on one climate model and a static-niche framework, they are best read as scenario-conditional estimates of climatic suitability rather than forecasts of realized occurrence. These findings identify regions that may face increasing risk of A. alternata establishment and offer a basis for targeted surveillance, disease management, and public health preparedness planning."
+      ],
+      "authors": "Dalal Hussien M. Alkhalifah, Hazem Hussein Elsayed, Wael N. Hozzein, Aya I. Tagyan",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1918937",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "ba6521713f3d3c2429a57301833b14a0ddb0b232bc16e796441c6dda897b4dd3",
+      "pmcid": "PMC13881832",
+      "publishedAt": "2026-12-04",
+      "addedAt": "2026-12-25T19:03:28Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13881832",
+        "kind": "article",
+        "title": "Climate-driven shifts in the global distribution of Alternaria alternata: a MaxEnt modeling approach under RCP2.6 and RCP8.5 scenarios",
+        "authors": "Dalal Hussien M. Alkhalifah, Hazem Hussein Elsayed, Wael N. Hozzein, Aya I. Tagyan",
+        "organization": "Frontiers in Microbiology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13881832/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "ba6521713f3d3c2429a57301833b14a0ddb0b232bc16e796441c6dda897b4dd3",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-04",
+        "doi": "10.3389/fmicb.2026.1918937"
+      },
+      "lesson": {
+        "id": "literature-pmc13881832",
+        "version": 1,
+        "title": "Climate-driven shifts in the global distribution of Alternaria alternata: a MaxEnt modeling approach under RCP2.6 and RCP8.5 scenarios",
+        "subtitle": "Open-access abstract · Frontiers in Microbiology · 2026-12-04",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13881832",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Climate change is progressively altering the geographic distribution of plant-pathogenic fungi, with consequences for global agriculture and public health. Alternaria alternata (Fr.) Keissl. (Pleosporaceae) is a cosmopolitan ascomycetous fungus capable of acting as a saprophyte, endophyte, and aggressive pathogen on over 100 plant species, and is simultaneously recognized as a leading fungal aeroallergen strongly associated with asthma severity. In this study, we integrated Maximum Entropy (MaxEnt) species distribution modeling with Geographic Information System (GIS) analysis to map current global habitat suitability and project future distributional shifts for A. alternata under two Representative Concentration Pathways (RCP2.6 and RCP8.5) for the years 2050 and 2070, using a single general circulation model (MPI-ESM-MR). Occurrence records (n = 900) were retrieved and cleaned from the Global Biodiversity Information Facility (GBIF), and five bioclimatic variables (BIO1, BIO4, BIO7, BIO12, BIO15) were selected from the WorldClim v2.1 dataset following Pearson correlation screening (|r| > 0.8); BIO4 and BIO7 remained strongly correlated (r = 0.93) and are interpreted jointly. The model achieved good discriminatory performance on withheld test records (mean AUC = 0.887; TSS = 0.74). Annual mean temperature (BIO1; 51.1% contribution) and annual precipitation (BIO12; 18.5%) were the dominant predictors of habitat suitability. Highly suitable habitat under current conditions is concentrated in temperate regions of North America, Europe, and Asia. Under this climate model, projections indicate northward expansion of climatically suitable habitat in all four scenarios, with the largest gains across boreal and sub-Arctic North America, northern and eastern Europe, and central Asia, and net gains ranging from +3.9% (RCP2.6–2050) to +6.3% (RCP8.5–2070) of global terrestrial area. Because the projections rest on one climate model and a static-niche framework, they are best read as scenario-conditional estimates of climatic suitability rather than forecasts of realized occurrence. These findings identify regions that may face increasing risk of A. alternata establishment and offer a basis for targeted surveillance, disease management, and public health preparedness planning."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "correlation",
+            "definition": "A statistical relationship in how two quantities vary together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nOccurrence records (n = 900) were retrieved and cleaned from the Global _____ Information Facility (GBIF), and five bioclimatic variables (BIO1, BIO4, BIO7, BIO12, BIO15) were selected from the WorldClim v2.1 dataset following Pearson correlation screening (|r| > 0.8); BIO4 and BIO7 remained strongly correlated (r = 0.93) and are interpreted jointly.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "oxidative potential",
+                "explanation": "This is not the expression used in this sentence. A measure of a material's capacity to drive oxidation in a specified assay or biological context."
+              },
+              {
+                "id": "b",
+                "text": "soil organic carbon",
+                "explanation": "This is not the expression used in this sentence. Carbon contained in organic material in soil."
+              },
+              {
+                "id": "c",
+                "text": "monitoring networks",
+                "explanation": "This is not the expression used in this sentence. Organised systems of observation sites and measurement programmes."
+              },
+              {
+                "id": "d",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nOccurrence records (n = 900) were retrieved and cleaned from the Global Biodiversity Information Facility (GBIF), and five bioclimatic variables (BIO1, BIO4, BIO7, BIO12, BIO15) were selected from the WorldClim v2.1 dataset following Pearson _____ screening (|r| > 0.8); BIO4 and BIO7 remained strongly correlated (r = 0.93) and are interpreted jointly.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "transparency",
+                "explanation": "This is not the expression used in this sentence. Clear documentation that enables others to understand how an estimate was produced."
+              },
+              {
+                "id": "b",
+                "text": "correlation",
+                "explanation": "The original abstract uses this expression. A statistical relationship in how two quantities vary together."
+              },
+              {
+                "id": "c",
+                "text": "mineralisation",
+                "explanation": "This is not the expression used in this sentence. Conversion of organic nitrogen into inorganic forms."
+              },
+              {
+                "id": "d",
+                "text": "renewable energy",
+                "explanation": "This is not the expression used in this sentence. Energy obtained from sources that are naturally replenished on human timescales."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: correlation. A statistical relationship in how two quantities vary together. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nClimate change is progressively altering the geographic distribution of plant-pathogenic fungi, with consequences for global agriculture and public health. Alternaria alternata (Fr.) Keissl. (Pleosporaceae) is a cosmopolitan ascomycetous fungus capable of acting as a saprophyte, endophyte, and aggressive pathogen on over 100 plant species, and is simultaneously recognized as a leading fungal aeroallergen strongly associated with asthma severity. In this study, we integrated Maximum Entropy (MaxEnt) species distribution modeling with Geographic Information System (GIS) analysis to map current global habitat suitability and project future distributional shifts for A. alternata under two Representative Concentration Pathways (RCP2.6 and RCP8.5) for the years 2050 and 2070, using a single general circulation model (MPI-ESM-MR). Occurrence records (n = 900) were retrieved and cleaned from the Global Biodiversity Information Facility (GBIF), and five bioclimatic variables (BIO1, BIO4, BIO7, BIO12, BIO15) were selected from the WorldClim v2.1 dataset following Pearson correlation screening (|r| > 0.8); BIO4 and BIO7 remained strongly correlated (r = 0.93) and are interpreted jointly. The model achieved good discriminatory performance on withheld test records (mean AUC = 0.887; TSS = 0.74). Annual mean temperature (BIO1; 51.1% contribution) and annual precipitation (BIO12; 18.5%) were the dominant predictors of habitat suitability. Highly suitable habitat under current conditions is concentrated in temperate regions of North America, Europe, and Asia. Under this climate model, projections indicate northward expansion of climatically suitable habitat in all four scenarios, with the largest gains across boreal and sub-Arctic North America, northern and eastern Europe, and central Asia, and net gains ranging from +3.9% (RCP2.6–2050) to +6.3% (RCP8.5–2070) of global terrestrial area. Because the projections rest on one climate model and a static-niche framework, they are best read as scenario-conditional estimates of climatic suitability rather than forecasts of realized occurrence. These findings identify regions that may face increasing risk of A. alternata establishment and offer a basis for targeted surveillance, disease management, and public health preparedness planning.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-04",
+        "addedAt": "2026-12-25T19:03:28Z"
+      }
+    },
+    {
+      "title": "Effects of Different Slope Aspects on Population Structure and Dynamics of Quercus wutaishanica in the Liupan Mountain",
+      "paragraphs": [
+        "Quercus wutaishanica populations play an important role in maintaining the health and stability of northern forest ecosystems. However, studies on its population structure, survival patterns and dynamic trends in the Liupan Mountain remain scarce. We surveyed Q. wutaishanica populations at Dadaogou in the Liupan Mountain, Ningxia, and used diameter classes instead of age classes to analyze survival status and growth trends. Results showed populations on shady and sunny slopes exhibited the size-class distribution exhibited a unimodal pattern and were generally growing populations. The shady slope favored sapling survival and establishment, with abundant saplings and strong regeneration potential, accompanied by intense individual competition. The sunny slope had fewer saplings and weaker regeneration capacity but suited mature tree growth better. This study clarifies the population regeneration status of Q. wutaishanica, emphasizes saplings’ vital role, and provides references for oak conservation, vegetation restoration and local forest management.",
+        "Quercus wutaishanica plays an important role in soil conservation and water conservation, biodiversity maintenance and other aspects. It is a dominant and constructive species in the Liupan Mountain and is critical to ecosystem health. However, studies on the structural characteristics, survival rules and dynamic trends of Q. wutaishanica populations in the Liupan Mountain remain scarce. Taking the Q. wutaishanica population in Dadaogou of the Liupan Mountain, Ningxia, as the research object, this study used diameter classes as surrogates for age classes, constructed static life tables, fitted survival curves, and carried out survival function and quantitative population dynamic analyses to systematically reveal the patterns of population structure and dynamics. Field surveys were conducted across 8 independent plots, with a total of 733 individuals recorded (396 on shady slopes and 337 on sunny slopes). The results showed that the diameter-class structures of Q. wutaishanica populations on different aspects (sunny and shady slopes) exhibited a unimodal pattern, and individuals in smaller diameter classes predominated in the population, and both populations were generally expanding populations; the survival curves approximated the Deevey Type II. The less illuminated and moister environment on the shady slope facilitates the survival and establishment of sapling Q. wutaishanica individuals, while the high-light environment on the sunny slope is more favorable for the development of medium- and large-diameter individuals. The shady slope population has abundant young individuals (284 individuals from Classes I–III, accounting for 71.72% of the total shady-slope individuals; saplings in Class I amounted to 60 individuals, 15.15%) with good regeneration potential, yet high intraspecific density may intensify intraspecific competition. The sunny slope population has fewer young individuals (205 individuals from Classes I–III, accounting for 60.83% of the total sunny slope individuals; saplings in Class I amounted to 29 individuals, 8.61%) and may suffer insufficient regeneration potential. This study clarifies the regeneration potential and survival dilemma of the Q. wutaishanica population in the Dadaogou area of Liupan Mountain, and can provide a scientific basis for natural forest protection, vegetation restoration and forest management of Q. wutaishanica in this region."
+      ],
+      "authors": "Lei Zhu, Chao Zhang, Yingqun Feng, Yahan Ren, Qian Zhang, Yonghong Luo, Jiming Cheng",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232260",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "4ce429b2b80152feb93ebdf7f2ab963493b97e4a0ddbfe1c489b6763e6c08844",
+      "pmcid": "PMC13858145",
+      "publishedAt": "2026-12-03",
+      "addedAt": "2026-12-25T19:03:28Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13858145",
+        "kind": "article",
+        "title": "Effects of Different Slope Aspects on Population Structure and Dynamics of Quercus wutaishanica in the Liupan Mountain",
+        "authors": "Lei Zhu, Chao Zhang, Yingqun Feng, Yahan Ren, Qian Zhang, Yonghong Luo, Jiming Cheng",
+        "organization": "Biology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858145/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "4ce429b2b80152feb93ebdf7f2ab963493b97e4a0ddbfe1c489b6763e6c08844",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-03",
+        "doi": "10.3390/biology15232260"
+      },
+      "lesson": {
+        "id": "literature-pmc13858145",
+        "version": 1,
+        "title": "Effects of Different Slope Aspects on Population Structure and Dynamics of Quercus wutaishanica in the Liupan Mountain",
+        "subtitle": "Open-access abstract · Biology · 2026-12-03",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13858145",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Quercus wutaishanica populations play an important role in maintaining the health and stability of northern forest ecosystems. However, studies on its population structure, survival patterns and dynamic trends in the Liupan Mountain remain scarce. We surveyed Q. wutaishanica populations at Dadaogou in the Liupan Mountain, Ningxia, and used diameter classes instead of age classes to analyze survival status and growth trends. Results showed populations on shady and sunny slopes exhibited the size-class distribution exhibited a unimodal pattern and were generally growing populations. The shady slope favored sapling survival and establishment, with abundant saplings and strong regeneration potential, accompanied by intense individual competition. The sunny slope had fewer saplings and weaker regeneration capacity but suited mature tree growth better. This study clarifies the population regeneration status of Q. wutaishanica, emphasizes saplings’ vital role, and provides references for oak conservation, vegetation restoration and local forest management.",
+          "Quercus wutaishanica plays an important role in soil conservation and water conservation, biodiversity maintenance and other aspects. It is a dominant and constructive species in the Liupan Mountain and is critical to ecosystem health. However, studies on the structural characteristics, survival rules and dynamic trends of Q. wutaishanica populations in the Liupan Mountain remain scarce. Taking the Q. wutaishanica population in Dadaogou of the Liupan Mountain, Ningxia, as the research object, this study used diameter classes as surrogates for age classes, constructed static life tables, fitted survival curves, and carried out survival function and quantitative population dynamic analyses to systematically reveal the patterns of population structure and dynamics. Field surveys were conducted across 8 independent plots, with a total of 733 individuals recorded (396 on shady slopes and 337 on sunny slopes). The results showed that the diameter-class structures of Q. wutaishanica populations on different aspects (sunny and shady slopes) exhibited a unimodal pattern, and individuals in smaller diameter classes predominated in the population, and both populations were generally expanding populations; the survival curves approximated the Deevey Type II. The less illuminated and moister environment on the shady slope facilitates the survival and establishment of sapling Q. wutaishanica individuals, while the high-light environment on the sunny slope is more favorable for the development of medium- and large-diameter individuals. The shady slope population has abundant young individuals (284 individuals from Classes I–III, accounting for 71.72% of the total shady-slope individuals; saplings in Class I amounted to 60 individuals, 15.15%) with good regeneration potential, yet high intraspecific density may intensify intraspecific competition. The sunny slope population has fewer young individuals (205 individuals from Classes I–III, accounting for 60.83% of the total sunny slope individuals; saplings in Class I amounted to 29 individuals, 8.61%) and may suffer insufficient regeneration potential. This study clarifies the regeneration potential and survival dilemma of the Q. wutaishanica population in the Dadaogou area of Liupan Mountain, and can provide a scientific basis for natural forest protection, vegetation restoration and forest management of Q. wutaishanica in this region."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "restoration",
+            "definition": "Actions intended to assist the recovery of a degraded ecosystem or system."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nQuercus wutaishanica plays an important role in soil conservation and water conservation, _____ maintenance and other aspects.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "co-benefits",
+                "explanation": "This is not the expression used in this sentence. Additional beneficial outcomes of an action beyond its primary intended purpose."
+              },
+              {
+                "id": "b",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "c",
+                "text": "dissolved organic carbon",
+                "explanation": "This is not the expression used in this sentence. Organic carbon present in the fraction of a water sample operationally classified as dissolved."
+              },
+              {
+                "id": "d",
+                "text": "denitrification",
+                "explanation": "This is not the expression used in this sentence. Microbial reduction of oxidised nitrogen compounds to gaseous nitrogen products."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nwutaishanica, emphasizes saplings’ vital role, and provides references for oak conservation, vegetation _____ and local forest management.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "restoration",
+                "explanation": "The original abstract uses this expression. Actions intended to assist the recovery of a degraded ecosystem or system."
+              },
+              {
+                "id": "b",
+                "text": "cross-validation",
+                "explanation": "This is not the expression used in this sentence. A procedure that evaluates a model by repeatedly separating data used for fitting from data used for assessment."
+              },
+              {
+                "id": "c",
+                "text": "carbon sequestration",
+                "explanation": "This is not the expression used in this sentence. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "d",
+                "text": "overfitting",
+                "explanation": "This is not the expression used in this sentence. Fitting patterns specific to the training data that do not generalise well to new data."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: restoration. Actions intended to assist the recovery of a degraded ecosystem or system. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nQuercus wutaishanica plays an important role in soil conservation and water conservation, biodiversity maintenance and other aspects. It is a dominant and constructive species in the Liupan Mountain and is critical to ecosystem health. However, studies on the structural characteristics, survival rules and dynamic trends of Q. wutaishanica populations in the Liupan Mountain remain scarce. Taking the Q. wutaishanica population in Dadaogou of the Liupan Mountain, Ningxia, as the research object, this study used diameter classes as surrogates for age classes, constructed static life tables, fitted survival curves, and carried out survival function and quantitative population dynamic analyses to systematically reveal the patterns of population structure and dynamics. Field surveys were conducted across 8 independent plots, with a total of 733 individuals recorded (396 on shady slopes and 337 on sunny slopes). The results showed that the diameter-class structures of Q. wutaishanica populations on different aspects (sunny and shady slopes) exhibited a unimodal pattern, and individuals in smaller diameter classes predominated in the population, and both populations were generally expanding populations; the survival curves approximated the Deevey Type II. The less illuminated and moister environment on the shady slope facilitates the survival and establishment of sapling Q. wutaishanica individuals, while the high-light environment on the sunny slope is more favorable for the development of medium- and large-diameter individuals. The shady slope population has abundant young individuals (284 individuals from Classes I–III, accounting for 71.72% of the total shady-slope individuals; saplings in Class I amounted to 60 individuals, 15.15%) with good regeneration potential, yet high intraspecific density may intensify intraspecific competition. The sunny slope population has fewer young individuals (205 individuals from Classes I–III, accounting for 60.83% of the total sunny slope individuals; saplings in Class I amounted to 29 individuals, 8.61%) and may suffer insufficient regeneration potential. This study clarifies the regeneration potential and survival dilemma of the Q. wutaishanica population in the Dadaogou area of Liupan Mountain, and can provide a scientific basis for natural forest protection, vegetation restoration and forest management of Q. wutaishanica in this region.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-03",
+        "addedAt": "2026-12-25T19:03:28Z"
+      }
     }
   ],
   "vocabulary": [
@@ -18139,6 +18428,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-25T19:03:28Z",
+      "added": 2,
+      "total": 118,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 291,
+        "xmlInspected": 56,
+        "cachedSkipped": 420,
+        "unavailable": 0,
+        "ineligible": 37,
+        "duplicate": 0,
+        "insufficientTerms": 17,
+        "passes": 2
+      }
+    },
+    {
       "checkedAt": "2026-12-25T11:44:13Z",
       "added": 3,
       "total": 116,
@@ -18599,22 +18904,6 @@
         "ineligible": 13,
         "duplicate": 0,
         "insufficientTerms": 10,
-        "passes": 1
-      }
-    },
-    {
-      "checkedAt": "2026-11-16T22:33:53Z",
-      "added": 0,
-      "total": 57,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 275,
-        "xmlInspected": 5,
-        "cachedSkipped": 222,
-        "unavailable": 0,
-        "ineligible": 4,
-        "duplicate": 0,
-        "insufficientTerms": 1,
         "passes": 1
       }
     }
@@ -19417,6 +19706,222 @@
       {
         "pmcid": "PMC13898254",
         "checkedAt": "2026-12-25T11:44:13Z"
+      },
+      {
+        "pmcid": "PMC13794228",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13794417",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13798692",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13800147",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13801049",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13801290",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13801638",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13806472",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13806704",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13807802",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13807983",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13808625",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13812141",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13813022",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13820148",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13821576",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13823554",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13825822",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13831729",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13836670",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13839123",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13839414",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13839483",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13840409",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13849090",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13849311",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13849437",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13850044",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13850513",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13851050",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13853164",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13858081",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13858497",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13861655",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13863524",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13864891",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13865553",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13871346",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13871945",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13877213",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13882642",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13882799",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13894677",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13895276",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13895988",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13896469",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13896472",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13896666",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13896811",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13896879",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13897959",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13898187",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13898373",
+        "checkedAt": "2026-12-25T19:03:28Z"
+      },
+      {
+        "pmcid": "PMC13899016",
+        "checkedAt": "2026-12-25T19:03:28Z"
       }
     ]
   }
