@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-26T17:51:38Z",
+  "lastCheckedAt": "2026-12-27T05:37:30Z",
   "lastAddedAt": "2026-12-25T19:03:28Z",
   "articles": [
     {
@@ -18428,6 +18428,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-27T05:37:30Z",
+      "added": 0,
+      "total": 118,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 288,
+        "xmlInspected": 8,
+        "cachedSkipped": 240,
+        "unavailable": 0,
+        "ineligible": 5,
+        "duplicate": 0,
+        "insufficientTerms": 3,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-26T17:51:38Z",
       "added": 0,
       "total": 118,
@@ -18877,22 +18893,6 @@
     },
     {
       "checkedAt": "2026-11-18T13:23:03Z",
-      "added": 0,
-      "total": 57,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 275,
-        "xmlInspected": 0,
-        "cachedSkipped": 227,
-        "unavailable": 0,
-        "ineligible": 0,
-        "duplicate": 0,
-        "insufficientTerms": 0,
-        "passes": 1
-      }
-    },
-    {
-      "checkedAt": "2026-11-18T07:20:53Z",
       "added": 0,
       "total": 57,
       "vocabularyAdded": 0,
@@ -19934,6 +19934,38 @@
       {
         "pmcid": "PMC13893993",
         "checkedAt": "2026-12-26T17:51:38Z"
+      },
+      {
+        "pmcid": "PMC13796461",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13799021",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13799172",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13804673",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13810606",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13815200",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13841905",
+        "checkedAt": "2026-12-27T05:37:30Z"
+      },
+      {
+        "pmcid": "PMC13842921",
+        "checkedAt": "2026-12-27T05:37:30Z"
       }
     ]
   }
