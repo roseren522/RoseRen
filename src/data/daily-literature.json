@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-27T18:15:15Z",
-  "lastAddedAt": "2026-12-25T19:03:28Z",
+  "lastCheckedAt": "2026-12-28T06:14:58Z",
+  "lastAddedAt": "2026-12-28T06:14:58Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -17393,6 +17393,157 @@
         "publishedAt": "2026-12-03",
         "addedAt": "2026-12-25T19:03:28Z"
       }
+    },
+    {
+      "title": "Night and day in the Salt Marshes: Sediment Microbial Communities Remain Stable Over a Summer Diel Cycle",
+      "paragraphs": [
+        "Salt marshes are crucial habitats for carbon sequestration and provide many valuable ecosystem services to humankind, such as water quality regulation and coastal protection. Despite this, they are globally threatened by anthropogenic pressures, and restoration efforts are increasingly needed. Within salt marshes, microbial communities play a central role in key biogeochemical processes underlying many ecosystem services provided by these habitats, but their short-term temporal dynamics under strong physicochemical fluctuations – typical of intertidal productive ecosystems – remain poorly understood. In this study, the microbial communities in the sediments of two salt marshes in the Venice Lagoon, a productive microtidal coastal ecosystem, were characterised at four moments of a single summer diel cycle: sunset, night, dawn and solar noon. Prokaryotes and eukaryotes were characterised using 16 S and 18 S rRNA genes metabarcoding, respectively, and the functional potential of prokaryotes was explored using metagenomics. The measurements of physicochemical parameters revealed pronounced diel oscillations in temperature and dissolved oxygen. Under these conditions, prokaryotic and eukaryotic communities showed minor shifts in taxonomic composition during the sampled diel cycle. Metagenomes revealed functionally redundant and metabolically versatile communities, dominated by taxa involved in organic-matter degradation, sulphur cycling, denitrification and sulphur-oxidising chemolithoautotrophic carbon fixation. Overall, these results suggest that, over the diel timescale investigated, salt marsh sediments host functionally robust communities adapted to strong short-term fluctuations in physicochemical conditions. Modulating their activities, rather than compositional restructuring, may allow these communities to sustain key ecological processes relevant to carbon and nutrient cycling."
+      ],
+      "authors": "Irene Gregori, Florencia Mohamed, Alberto Barausse, Riccardo Frizzo, Lorenzo Archetti, Francesco Martino, Lorenzo Zane, Alessandro Vezzi",
+      "journal": "Microbial Ecology",
+      "doi": "10.1007/s00248-026-02890-4",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "5b39a9bbad96bcbc9070f4f3b816e9dadcd0beff3211e4d3f1ecc5adf0f80ebb",
+      "pmcid": "PMC13874036",
+      "publishedAt": "2026-09-26",
+      "addedAt": "2026-12-28T06:14:58Z",
+      "topic": "Environmental chemistry",
+      "source": {
+        "id": "literature-pmc13874036",
+        "kind": "article",
+        "title": "Night and day in the Salt Marshes: Sediment Microbial Communities Remain Stable Over a Summer Diel Cycle",
+        "authors": "Irene Gregori, Florencia Mohamed, Alberto Barausse, Riccardo Frizzo, Lorenzo Archetti, Francesco Martino, Lorenzo Zane, Alessandro Vezzi",
+        "organization": "Microbial Ecology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13874036/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "5b39a9bbad96bcbc9070f4f3b816e9dadcd0beff3211e4d3f1ecc5adf0f80ebb",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-09-26",
+        "doi": "10.1007/s00248-026-02890-4"
+      },
+      "lesson": {
+        "id": "literature-pmc13874036",
+        "version": 1,
+        "title": "Night and day in the Salt Marshes: Sediment Microbial Communities Remain Stable Over a Summer Diel Cycle",
+        "subtitle": "Open-access abstract · Microbial Ecology · 2026-09-26",
+        "topic": "Environmental chemistry",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13874036",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Salt marshes are crucial habitats for carbon sequestration and provide many valuable ecosystem services to humankind, such as water quality regulation and coastal protection. Despite this, they are globally threatened by anthropogenic pressures, and restoration efforts are increasingly needed. Within salt marshes, microbial communities play a central role in key biogeochemical processes underlying many ecosystem services provided by these habitats, but their short-term temporal dynamics under strong physicochemical fluctuations – typical of intertidal productive ecosystems – remain poorly understood. In this study, the microbial communities in the sediments of two salt marshes in the Venice Lagoon, a productive microtidal coastal ecosystem, were characterised at four moments of a single summer diel cycle: sunset, night, dawn and solar noon. Prokaryotes and eukaryotes were characterised using 16 S and 18 S rRNA genes metabarcoding, respectively, and the functional potential of prokaryotes was explored using metagenomics. The measurements of physicochemical parameters revealed pronounced diel oscillations in temperature and dissolved oxygen. Under these conditions, prokaryotic and eukaryotic communities showed minor shifts in taxonomic composition during the sampled diel cycle. Metagenomes revealed functionally redundant and metabolically versatile communities, dominated by taxa involved in organic-matter degradation, sulphur cycling, denitrification and sulphur-oxidising chemolithoautotrophic carbon fixation. Overall, these results suggest that, over the diel timescale investigated, salt marsh sediments host functionally robust communities adapted to strong short-term fluctuations in physicochemical conditions. Modulating their activities, rather than compositional restructuring, may allow these communities to sustain key ecological processes relevant to carbon and nutrient cycling."
+        ],
+        "terms": [
+          {
+            "term": "carbon sequestration",
+            "definition": "The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+          },
+          {
+            "term": "ecosystem services",
+            "definition": "Benefits people obtain from ecosystems, such as water regulation and food provision."
+          },
+          {
+            "term": "denitrification",
+            "definition": "Microbial reduction of oxidised nitrogen compounds to gaseous nitrogen products."
+          },
+          {
+            "term": "restoration",
+            "definition": "Actions intended to assist the recovery of a degraded ecosystem or system."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSalt marshes are crucial habitats for _____ and provide many valuable ecosystem services to humankind, such as water quality regulation and coastal protection.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "carbon sequestration",
+                "explanation": "The original abstract uses this expression. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "b",
+                "text": "denitrification",
+                "explanation": "This is not the expression used in this sentence. Microbial reduction of oxidised nitrogen compounds to gaseous nitrogen products."
+              },
+              {
+                "id": "c",
+                "text": "sample size",
+                "explanation": "This is not the expression used in this sentence. The number of observations in a sample."
+              },
+              {
+                "id": "d",
+                "text": "quality assurance",
+                "explanation": "This is not the expression used in this sentence. Planned review activities used to assess whether quality objectives are being met."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: carbon sequestration. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSalt marshes are crucial habitats for carbon sequestration and provide many valuable _____ to humankind, such as water quality regulation and coastal protection.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "soil organic carbon",
+                "explanation": "This is not the expression used in this sentence. Carbon contained in organic material in soil."
+              },
+              {
+                "id": "b",
+                "text": "comparability",
+                "explanation": "This is not the expression used in this sentence. The extent to which estimates can be meaningfully compared."
+              },
+              {
+                "id": "c",
+                "text": "carbon footprint",
+                "explanation": "This is not the expression used in this sentence. An estimate of greenhouse-gas emissions associated with a defined activity, product or organisation."
+              },
+              {
+                "id": "d",
+                "text": "ecosystem services",
+                "explanation": "The original abstract uses this expression. Benefits people obtain from ecosystems, such as water regulation and food provision."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: ecosystem services. Benefits people obtain from ecosystems, such as water regulation and food provision. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nSalt marshes are crucial habitats for carbon sequestration and provide many valuable ecosystem services to humankind, such as water quality regulation and coastal protection. Despite this, they are globally threatened by anthropogenic pressures, and restoration efforts are increasingly needed. Within salt marshes, microbial communities play a central role in key biogeochemical processes underlying many ecosystem services provided by these habitats, but their short-term temporal dynamics under strong physicochemical fluctuations – typical of intertidal productive ecosystems – remain poorly understood. In this study, the microbial communities in the sediments of two salt marshes in the Venice Lagoon, a productive microtidal coastal ecosystem, were characterised at four moments of a single summer diel cycle: sunset, night, dawn and solar noon. Prokaryotes and eukaryotes were characterised using 16 S and 18 S rRNA genes metabarcoding, respectively, and the functional potential of prokaryotes was explored using metagenomics. The measurements of physicochemical parameters revealed pronounced diel oscillations in temperature and dissolved oxygen. Under these conditions, prokaryotic and eukaryotic communities showed minor shifts in taxonomic composition during the sampled diel cycle. Metagenomes revealed functionally redundant and metabolically versatile communities, dominated by taxa involved in organic-matter degradation, sulphur cycling, denitrification and sulphur-oxidising chemolithoautotrophic carbon fixation. Overall, these results suggest that, over the diel timescale investigated, salt marsh sediments host functionally robust communities adapted to strong short-term fluctuations in physicochemical conditions. Modulating their activities, rather than compositional restructuring, may allow these communities to sustain key ecological processes relevant to carbon and nutrient cycling.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-09-26",
+        "addedAt": "2026-12-28T06:14:58Z"
+      }
     }
   ],
   "vocabulary": [
@@ -18428,6 +18579,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-28T06:14:58Z",
+      "added": 1,
+      "total": 119,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 284,
+        "xmlInspected": 9,
+        "cachedSkipped": 236,
+        "unavailable": 0,
+        "ineligible": 8,
+        "duplicate": 0,
+        "insufficientTerms": 0,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-27T18:15:15Z",
       "added": 0,
       "total": 118,
@@ -18888,22 +19055,6 @@
         "ineligible": 1,
         "duplicate": 0,
         "insufficientTerms": 0,
-        "passes": 1
-      }
-    },
-    {
-      "checkedAt": "2026-11-19T07:25:32Z",
-      "added": 0,
-      "total": 59,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 277,
-        "xmlInspected": 11,
-        "cachedSkipped": 221,
-        "unavailable": 0,
-        "ineligible": 10,
-        "duplicate": 0,
-        "insufficientTerms": 1,
         "passes": 1
       }
     }
@@ -19970,6 +20121,38 @@
       {
         "pmcid": "PMC13869664",
         "checkedAt": "2026-12-27T18:15:15Z"
+      },
+      {
+        "pmcid": "PMC13810603",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13818712",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13841088",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13883745",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13894522",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13894923",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13894986",
+        "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13895002",
+        "checkedAt": "2026-12-28T06:14:58Z"
       }
     ]
   }
