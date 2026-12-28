@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-28T13:36:29Z",
-  "lastAddedAt": "2026-12-28T06:14:58Z",
+  "lastCheckedAt": "2026-12-28T23:01:25Z",
+  "lastAddedAt": "2026-12-28T23:01:25Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -17544,6 +17544,152 @@
         "publishedAt": "2026-09-26",
         "addedAt": "2026-12-28T06:14:58Z"
       }
+    },
+    {
+      "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+      "paragraphs": [
+        "Moist heat is a critical driver of human heat stress, making the characterisation of its long-term trends essential for managing future health risks. Greenhouse gases (GHGs) and aerosols exert competing influences on climate, yet their relative roles in shaping moist heat remain poorly understood. Here, we assess simulations from multiple Model Intercomparison Projects to investigate long-term trends in moist heat and the relative roles of GHGs and aerosols for India, where the humid summer monsoon and high population density amplify moist heat risk. We find that aerosols suppressed moist heat around the mid-20th century. Since then, GHG-induced moistening has became dominant, and moist heat has increased faster than dry heat. By the end of the 21st century, high-emission scenarios yield more than a threefold increase in moist heat days across most regions relative to a low-emission scenario. Simulations with global reductions in anthropogenic aerosols suggest greater increases in the intensity and duration of moist heat in the future than those with aerosol reductions confined to South and East Asia. However, aerosol impacts on future trends in moist heat remain secondary to GHGs, highlighting GHG mitigation as the dominant lever for limiting future moist heat risk.",
+        "Greenhouse gases have overwhelmed the masking effect of aerosols, driving an increasing trend in moist heat waves since mid-20th century by humidifying the atmosphere, based on an intercomparison of model simulations with separated forcing agents."
+      ],
+      "authors": "Akshay Deoras, Laura J. Wilcox, Bjørn H. Samset, Camilla W. Stjern, Andrew G. Turner, Catherine C. Ivanovich, Cathryn E. Birch, Sharar Ahmadi, Robert J. Allen, Molly MacRae, Joonas Merikanto, Pierre Nabat, Toshihiko Takemura, Kostas Tsigaridis, Daniel M. Westervelt",
+      "journal": "Communications Earth & Environment",
+      "doi": "10.1038/s43247-026-04182-8",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "154a62cd489dda29fc0cdfc690bd8b1f8ace8f8f35c46219ef3320f52b9739e0",
+      "pmcid": "PMC13848008",
+      "publishedAt": "2026-12-08",
+      "addedAt": "2026-12-28T23:01:25Z",
+      "topic": "Atmospheric processes",
+      "source": {
+        "id": "literature-pmc13848008",
+        "kind": "article",
+        "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+        "authors": "Akshay Deoras, Laura J. Wilcox, Bjørn H. Samset, Camilla W. Stjern, Andrew G. Turner, Catherine C. Ivanovich, Cathryn E. Birch, Sharar Ahmadi, Robert J. Allen, Molly MacRae, Joonas Merikanto, Pierre Nabat, Toshihiko Takemura, Kostas Tsigaridis, Daniel M. Westervelt",
+        "organization": "Communications Earth & Environment",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848008/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "154a62cd489dda29fc0cdfc690bd8b1f8ace8f8f35c46219ef3320f52b9739e0",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-08",
+        "doi": "10.1038/s43247-026-04182-8"
+      },
+      "lesson": {
+        "id": "literature-pmc13848008",
+        "version": 1,
+        "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+        "subtitle": "Open-access abstract · Communications Earth & Environment · 2026-12-08",
+        "topic": "Atmospheric processes",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13848008",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Moist heat is a critical driver of human heat stress, making the characterisation of its long-term trends essential for managing future health risks. Greenhouse gases (GHGs) and aerosols exert competing influences on climate, yet their relative roles in shaping moist heat remain poorly understood. Here, we assess simulations from multiple Model Intercomparison Projects to investigate long-term trends in moist heat and the relative roles of GHGs and aerosols for India, where the humid summer monsoon and high population density amplify moist heat risk. We find that aerosols suppressed moist heat around the mid-20th century. Since then, GHG-induced moistening has became dominant, and moist heat has increased faster than dry heat. By the end of the 21st century, high-emission scenarios yield more than a threefold increase in moist heat days across most regions relative to a low-emission scenario. Simulations with global reductions in anthropogenic aerosols suggest greater increases in the intensity and duration of moist heat in the future than those with aerosol reductions confined to South and East Asia. However, aerosol impacts on future trends in moist heat remain secondary to GHGs, highlighting GHG mitigation as the dominant lever for limiting future moist heat risk.",
+          "Greenhouse gases have overwhelmed the masking effect of aerosols, driving an increasing trend in moist heat waves since mid-20th century by humidifying the atmosphere, based on an intercomparison of model simulations with separated forcing agents."
+        ],
+        "terms": [
+          {
+            "term": "greenhouse gases",
+            "definition": "Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance."
+          },
+          {
+            "term": "heat stress",
+            "definition": "Strain on organisms or systems caused by exposure to high temperatures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\n_____ (GHGs) and aerosols exert competing influences on climate, yet their relative roles in shaping moist heat remain poorly understood.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "double counting",
+                "explanation": "This is not the expression used in this sentence. Including the same activity or emissions more than once in a total."
+              },
+              {
+                "id": "b",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "c",
+                "text": "watershed",
+                "explanation": "This is not the expression used in this sentence. An area of land that drains water toward a common outlet."
+              },
+              {
+                "id": "d",
+                "text": "greenhouse gases",
+                "explanation": "The original abstract uses this expression. Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: greenhouse gases. Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nMoist heat is a critical driver of human _____, making the characterisation of its long-term trends essential for managing future health risks.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "circular economy",
+                "explanation": "This is not the expression used in this sentence. An approach that aims to keep materials in use and reduce resource consumption and waste."
+              },
+              {
+                "id": "b",
+                "text": "restoration",
+                "explanation": "This is not the expression used in this sentence. Actions intended to assist the recovery of a degraded ecosystem or system."
+              },
+              {
+                "id": "c",
+                "text": "net calorific value",
+                "explanation": "This is not the expression used in this sentence. The usable heat released per unit of fuel on a net heating-value basis."
+              },
+              {
+                "id": "d",
+                "text": "heat stress",
+                "explanation": "The original abstract uses this expression. Strain on organisms or systems caused by exposure to high temperatures."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: heat stress. Strain on organisms or systems caused by exposure to high temperatures. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nGreenhouse gases have overwhelmed the masking effect of aerosols, driving an increasing trend in moist heat waves since mid-20th century by humidifying the atmosphere, based on an intercomparison of model simulations with separated forcing agents.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-08",
+        "addedAt": "2026-12-28T23:01:25Z"
+      }
     }
   ],
   "vocabulary": [
@@ -18575,9 +18721,46 @@
       "evidence": "QMRA risk estimates varied greatly depending on whether particle aggregation was considered in the norovirus dose-response model.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-16fdadc245fe18fb7387",
+      "term": "greenhouse gases",
+      "meaning": "Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "Greenhouse gases (GHGs) and aerosols exert competing influences on climate, yet their relative roles in shaping moist heat remain poorly understood.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13848008",
+      "location": "Abstract · paragraph 1",
+      "evidence": "Greenhouse gases (GHGs) and aerosols exert competing influences on climate, yet their relative roles in shaping moist heat remain poorly understood.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-28T23:01:25Z",
+      "added": 1,
+      "total": 120,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 284,
+        "xmlInspected": 70,
+        "cachedSkipped": 304,
+        "unavailable": 0,
+        "ineligible": 52,
+        "duplicate": 0,
+        "insufficientTerms": 17,
+        "passes": 3
+      }
+    },
     {
       "checkedAt": "2026-12-28T13:36:29Z",
       "added": 0,
@@ -19041,315 +19224,11 @@
         "insufficientTerms": 0,
         "passes": 1
       }
-    },
-    {
-      "checkedAt": "2026-11-19T21:00:17Z",
-      "added": 0,
-      "total": 59,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 277,
-        "xmlInspected": 68,
-        "cachedSkipped": 431,
-        "unavailable": 0,
-        "ineligible": 51,
-        "duplicate": 0,
-        "insufficientTerms": 17,
-        "passes": 3
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13795272",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13833013",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13835842",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13836931",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13838070",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13838734",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13841994",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13848008",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13848304",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13848989",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13850059",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13851030",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13853304",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13853430",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13855031",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13858014",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13859274",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13861673",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13863787",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13864463",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13869158",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13869283",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13870038",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13870291",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13871619",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13871626",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13872289",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13872846",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13872858",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13873067",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13873981",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874020",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874258",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874401",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874579",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874580",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874591",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13874595",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13875462",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13875806",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876045",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876089",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876346",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876363",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876404",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876550",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13876582",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13877072",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13877629",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13877659",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13877727",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13877752",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13877895",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13879257",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13880755",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13880830",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13880841",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13880860",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13881607",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13881898",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13882536",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13883962",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13884315",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13884613",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13884980",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13885376",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13885509",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13885522",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13885858",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13885967",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13887932",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
-      {
-        "pmcid": "PMC13888300",
-        "checkedAt": "2026-12-21T21:19:11Z"
-      },
       {
         "pmcid": "PMC13789202",
         "checkedAt": "2026-12-23T05:54:26Z"
@@ -20153,6 +20032,282 @@
       {
         "pmcid": "PMC13895002",
         "checkedAt": "2026-12-28T06:14:58Z"
+      },
+      {
+        "pmcid": "PMC13833013",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13835842",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13836931",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13838070",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13838734",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13841994",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13848304",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13848989",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13850059",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13851030",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13853304",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13853430",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13855031",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13858014",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13859274",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13861673",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13863787",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13864463",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13869158",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13869283",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13870038",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13870291",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13871619",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13871626",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13872289",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13872846",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13872858",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13873067",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13873981",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874020",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874258",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874401",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874579",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874580",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874591",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13874595",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13875462",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13875806",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876045",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876089",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876346",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876363",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876404",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876550",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13876582",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13877072",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13877629",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13877659",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13877727",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13877752",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13877895",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13879257",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13880755",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13880830",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13880841",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13880860",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13881607",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13881898",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13882536",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13883962",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13884315",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13884613",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13884980",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13885376",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13885509",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13885522",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13885858",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13885967",
+        "checkedAt": "2026-12-28T23:01:25Z"
+      },
+      {
+        "pmcid": "PMC13888300",
+        "checkedAt": "2026-12-28T23:01:25Z"
       }
     ]
   }
