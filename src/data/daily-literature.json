@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-28T06:14:58Z",
+  "lastCheckedAt": "2026-12-28T13:36:29Z",
   "lastAddedAt": "2026-12-28T06:14:58Z",
   "articles": [
     {
@@ -18579,6 +18579,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-28T13:36:29Z",
+      "added": 0,
+      "total": 119,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 284,
+        "xmlInspected": 0,
+        "cachedSkipped": 244,
+        "unavailable": 0,
+        "ineligible": 0,
+        "duplicate": 0,
+        "insufficientTerms": 0,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-28T06:14:58Z",
       "added": 1,
       "total": 119,
@@ -19040,22 +19056,6 @@
         "duplicate": 0,
         "insufficientTerms": 17,
         "passes": 3
-      }
-    },
-    {
-      "checkedAt": "2026-11-19T13:45:53Z",
-      "added": 0,
-      "total": 59,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 277,
-        "xmlInspected": 1,
-        "cachedSkipped": 231,
-        "unavailable": 0,
-        "ineligible": 1,
-        "duplicate": 0,
-        "insufficientTerms": 0,
-        "passes": 1
       }
     }
   ],
