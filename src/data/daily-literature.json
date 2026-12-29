@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-29T12:57:51Z",
-  "lastAddedAt": "2026-12-28T23:01:25Z",
+  "lastCheckedAt": "2026-12-29T20:30:10Z",
+  "lastAddedAt": "2026-12-29T20:30:10Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -17690,6 +17690,444 @@
         "publishedAt": "2026-12-08",
         "addedAt": "2026-12-28T23:01:25Z"
       }
+    },
+    {
+      "title": "Invasive nectar robbing reduces fruit set amid limited host and mistletoe regeneration in Mediterranean Chile",
+      "paragraphs": [
+        "Introduced floral visitors can alter native pollination systems, while the persistence of mistletoes also depends on the availability and demographic condition of their hosts. In Mediterranean Chile, the introduced social wasp Polybia ruficeps visits and pierces flowers of the native mistletoe Ligaria cuneifolia (Loranthaceae), which is pollinated mainly by hummingbirds. We combined Global Biodiversity Information Facility (GBIF) and iNaturalist occurrence records to provide geographic context and used curated iNaturalist observations to summarize the seasonal occurrence of P. ruficeps and the flowering and fruiting phenology of L. cuneifolia. We integrated these data with field observations, paired nectar measurements, a flower-level experiment, and a demographic survey to examine the interaction between P. ruficeps and L. cuneifolia and the population structure of the mistletoe and its principal host at the study site, Vachellia caven (Fabaceae). The 109 curated iNaturalist records documented P. ruficeps in central Chile in every month of the year, with more records during spring; however, these opportunistic data do not provide standardized estimates of abundance or range expansion. In the field, 22.0% of 640 flowers were pierced. Pierced flowers contained substantially less nectar than paired undamaged flowers (0.04 ± 0.04 versus 5.97 ± 0.97 µL). Fruit formation differed among treatments: no bagged flowers formed fruits, whereas fruit set was 43.8% when pollinators had access and the corolla base was protected and 12.5% in naturally pierced flowers exposed to visitors. The latter two treatments differed significantly in an exact paired comparison. Of 241 V. caven trees, 59 (24.5%) hosted 105 L. cuneifolia individuals. Living individuals of both species were predominantly adults, and early life stages were scarce. These findings support a negative association between nectar robbing and fruit formation, while the demographic survey identifies limited representation of early life stages. Because the demographic data were collected once and the occurrence records were opportunistic, longer-term monitoring is required to determine population trends and whether these constraints interact."
+      ],
+      "authors": "Carlos E. Valdivia",
+      "journal": "PeerJ",
+      "doi": "10.7717/peerj.21885",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "ec9c03a23aaaffcb83b77f3fdfd1340bca9bc07a085956a807ddf26175a88383",
+      "pmcid": "PMC13914369",
+      "publishedAt": "2026-12-23",
+      "addedAt": "2026-12-29T20:30:10Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13914369",
+        "kind": "article",
+        "title": "Invasive nectar robbing reduces fruit set amid limited host and mistletoe regeneration in Mediterranean Chile",
+        "authors": "Carlos E. Valdivia",
+        "organization": "PeerJ",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914369/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "ec9c03a23aaaffcb83b77f3fdfd1340bca9bc07a085956a807ddf26175a88383",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-23",
+        "doi": "10.7717/peerj.21885"
+      },
+      "lesson": {
+        "id": "literature-pmc13914369",
+        "version": 1,
+        "title": "Invasive nectar robbing reduces fruit set amid limited host and mistletoe regeneration in Mediterranean Chile",
+        "subtitle": "Open-access abstract · PeerJ · 2026-12-23",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13914369",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Introduced floral visitors can alter native pollination systems, while the persistence of mistletoes also depends on the availability and demographic condition of their hosts. In Mediterranean Chile, the introduced social wasp Polybia ruficeps visits and pierces flowers of the native mistletoe Ligaria cuneifolia (Loranthaceae), which is pollinated mainly by hummingbirds. We combined Global Biodiversity Information Facility (GBIF) and iNaturalist occurrence records to provide geographic context and used curated iNaturalist observations to summarize the seasonal occurrence of P. ruficeps and the flowering and fruiting phenology of L. cuneifolia. We integrated these data with field observations, paired nectar measurements, a flower-level experiment, and a demographic survey to examine the interaction between P. ruficeps and L. cuneifolia and the population structure of the mistletoe and its principal host at the study site, Vachellia caven (Fabaceae). The 109 curated iNaturalist records documented P. ruficeps in central Chile in every month of the year, with more records during spring; however, these opportunistic data do not provide standardized estimates of abundance or range expansion. In the field, 22.0% of 640 flowers were pierced. Pierced flowers contained substantially less nectar than paired undamaged flowers (0.04 ± 0.04 versus 5.97 ± 0.97 µL). Fruit formation differed among treatments: no bagged flowers formed fruits, whereas fruit set was 43.8% when pollinators had access and the corolla base was protected and 12.5% in naturally pierced flowers exposed to visitors. The latter two treatments differed significantly in an exact paired comparison. Of 241 V. caven trees, 59 (24.5%) hosted 105 L. cuneifolia individuals. Living individuals of both species were predominantly adults, and early life stages were scarce. These findings support a negative association between nectar robbing and fruit formation, while the demographic survey identifies limited representation of early life stages. Because the demographic data were collected once and the occurrence records were opportunistic, longer-term monitoring is required to determine population trends and whether these constraints interact."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "phenology",
+            "definition": "The timing of recurring biological events and their relationship to environmental conditions."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nWe combined Global _____ Information Facility (GBIF) and iNaturalist occurrence records to provide geographic context and used curated iNaturalist observations to summarize the seasonal occurrence of P.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "climate sensitivity",
+                "explanation": "This is not the expression used in this sentence. The change in a measure of climate, often temperature, in response to a specified forcing."
+              },
+              {
+                "id": "b",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "c",
+                "text": "comparability",
+                "explanation": "This is not the expression used in this sentence. The extent to which estimates can be meaningfully compared."
+              },
+              {
+                "id": "d",
+                "text": "sampling error",
+                "explanation": "This is not the expression used in this sentence. Error arising because a sample represents only part of a population."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nruficeps and the flowering and fruiting _____ of L.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "organic soils",
+                "explanation": "This is not the expression used in this sentence. Soils with organic characteristics classified under the inventory guidance."
+              },
+              {
+                "id": "b",
+                "text": "climate sensitivity",
+                "explanation": "This is not the expression used in this sentence. The change in a measure of climate, often temperature, in response to a specified forcing."
+              },
+              {
+                "id": "c",
+                "text": "monitoring networks",
+                "explanation": "This is not the expression used in this sentence. Organised systems of observation sites and measurement programmes."
+              },
+              {
+                "id": "d",
+                "text": "phenology",
+                "explanation": "The original abstract uses this expression. The timing of recurring biological events and their relationship to environmental conditions."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: phenology. The timing of recurring biological events and their relationship to environmental conditions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nIntroduced floral visitors can alter native pollination systems, while the persistence of mistletoes also depends on the availability and demographic condition of their hosts. In Mediterranean Chile, the introduced social wasp Polybia ruficeps visits and pierces flowers of the native mistletoe Ligaria cuneifolia (Loranthaceae), which is pollinated mainly by hummingbirds. We combined Global Biodiversity Information Facility (GBIF) and iNaturalist occurrence records to provide geographic context and used curated iNaturalist observations to summarize the seasonal occurrence of P. ruficeps and the flowering and fruiting phenology of L. cuneifolia. We integrated these data with field observations, paired nectar measurements, a flower-level experiment, and a demographic survey to examine the interaction between P. ruficeps and L. cuneifolia and the population structure of the mistletoe and its principal host at the study site, Vachellia caven (Fabaceae). The 109 curated iNaturalist records documented P. ruficeps in central Chile in every month of the year, with more records during spring; however, these opportunistic data do not provide standardized estimates of abundance or range expansion. In the field, 22.0% of 640 flowers were pierced. Pierced flowers contained substantially less nectar than paired undamaged flowers (0.04 ± 0.04 versus 5.97 ± 0.97 µL). Fruit formation differed among treatments: no bagged flowers formed fruits, whereas fruit set was 43.8% when pollinators had access and the corolla base was protected and 12.5% in naturally pierced flowers exposed to visitors. The latter two treatments differed significantly in an exact paired comparison. Of 241 V. caven trees, 59 (24.5%) hosted 105 L. cuneifolia individuals. Living individuals of both species were predominantly adults, and early life stages were scarce. These findings support a negative association between nectar robbing and fruit formation, while the demographic survey identifies limited representation of early life stages. Because the demographic data were collected once and the occurrence records were opportunistic, longer-term monitoring is required to determine population trends and whether these constraints interact.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-23",
+        "addedAt": "2026-12-29T20:30:10Z"
+      }
+    },
+    {
+      "title": "Leveraging Large Scale, Open‐Access Population Data to Calculate Genetic Indicators: A Continental Assessment of European Birds",
+      "paragraphs": [
+        "The Kunming‐Montreal Global Biodiversity Framework (KMGBF), adopted under the Convention on Biological Diversity (CBD), committed countries to conserving and restoring genetic diversity. Yet, translating complex genetic data into actionable metrics remains challenging when DNA‐based data are unavailable. Proxy metrics such as the KMGBF headline indicator (A.4) using effective population size (N e ) and the complementary indicator on maintained populations (PM) can be assessed without direct genetic data. By bypassing the need for direct genetic sampling, these indicators offer an accessible, broad‐scale framework for monitoring population genetic health and guiding policy decisions. This study provides a proof‐of‐concept for calculating genetic indicators for 187 bird species listed under Annex I of the EU Birds Directive. Using census and abundance data from Eionet (European Environment Information and Observation Network) and the European Breeding Bird Atlas, we developed a standardized pipeline for population delineation and indicator estimation, inferring N e from census size (N c ) via different N e /N c ratios (0.1, 0.2, 0.3 and 0.4). Results show that genetic indicator values for European birds are generally higher than those reported in multi‐taxa studies, likely reflecting high avian dispersal. The proportion of N e ≥ 500 correlated strongly with EU IUCN Red List status, though some “Least Concern” species exhibited low values, highlighting cryptic genetic erosion. Additionally, long‐distance migrants had higher effective population sizes than species with restricted occurrences. These overall results were consistent for all N e /N c ratios. Demonstrating that continental‐scale genetic indicator assessments are feasible using open‐access data, this study provides a scalable blueprint for countries to meet CBD reporting obligations, while offering policymakers a clear path to identify and prioritize species requiring genetic rescue. Specifically, species with low genetic viability should be prioritized for active management. Our findings underscore the importance of integrating ecological traits and dispersal dynamics into assessments of species' long‐term evolutionary potential."
+      ],
+      "authors": "C. C. Mouton, B. Leenders, S. Hoban, J. Mergeay, G. Segelbacher, J. C. Geue",
+      "journal": "Evolutionary Applications",
+      "doi": "10.1111/eva.70380",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "bfd0847f576934404b22e703309590848b7aec39d0c9a1ebfbf52d5e8219f753",
+      "pmcid": "PMC13899729",
+      "publishedAt": "2026-12-23",
+      "addedAt": "2026-12-29T20:30:10Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13899729",
+        "kind": "article",
+        "title": "Leveraging Large Scale, Open‐Access Population Data to Calculate Genetic Indicators: A Continental Assessment of European Birds",
+        "authors": "C. C. Mouton, B. Leenders, S. Hoban, J. Mergeay, G. Segelbacher, J. C. Geue",
+        "organization": "Evolutionary Applications",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13899729/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "bfd0847f576934404b22e703309590848b7aec39d0c9a1ebfbf52d5e8219f753",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-23",
+        "doi": "10.1111/eva.70380"
+      },
+      "lesson": {
+        "id": "literature-pmc13899729",
+        "version": 1,
+        "title": "Leveraging Large Scale, Open‐Access Population Data to Calculate Genetic Indicators: A Continental Assessment of European Birds",
+        "subtitle": "Open-access abstract · Evolutionary Applications · 2026-12-23",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13899729",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The Kunming‐Montreal Global Biodiversity Framework (KMGBF), adopted under the Convention on Biological Diversity (CBD), committed countries to conserving and restoring genetic diversity. Yet, translating complex genetic data into actionable metrics remains challenging when DNA‐based data are unavailable. Proxy metrics such as the KMGBF headline indicator (A.4) using effective population size (N e ) and the complementary indicator on maintained populations (PM) can be assessed without direct genetic data. By bypassing the need for direct genetic sampling, these indicators offer an accessible, broad‐scale framework for monitoring population genetic health and guiding policy decisions. This study provides a proof‐of‐concept for calculating genetic indicators for 187 bird species listed under Annex I of the EU Birds Directive. Using census and abundance data from Eionet (European Environment Information and Observation Network) and the European Breeding Bird Atlas, we developed a standardized pipeline for population delineation and indicator estimation, inferring N e from census size (N c ) via different N e /N c ratios (0.1, 0.2, 0.3 and 0.4). Results show that genetic indicator values for European birds are generally higher than those reported in multi‐taxa studies, likely reflecting high avian dispersal. The proportion of N e ≥ 500 correlated strongly with EU IUCN Red List status, though some “Least Concern” species exhibited low values, highlighting cryptic genetic erosion. Additionally, long‐distance migrants had higher effective population sizes than species with restricted occurrences. These overall results were consistent for all N e /N c ratios. Demonstrating that continental‐scale genetic indicator assessments are feasible using open‐access data, this study provides a scalable blueprint for countries to meet CBD reporting obligations, while offering policymakers a clear path to identify and prioritize species requiring genetic rescue. Specifically, species with low genetic viability should be prioritized for active management. Our findings underscore the importance of integrating ecological traits and dispersal dynamics into assessments of species' long‐term evolutionary potential."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "census",
+            "definition": "A data collection exercise intended to cover the whole population of interest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nThe Kunming‐Montreal Global _____ Framework (KMGBF), adopted under the Convention on Biological Diversity (CBD), committed countries to conserving and restoring genetic diversity.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "temporal resolution",
+                "explanation": "This is not the expression used in this sentence. The time interval or level of temporal detail represented by data."
+              },
+              {
+                "id": "b",
+                "text": "greenhouse gases",
+                "explanation": "This is not the expression used in this sentence. Gases that absorb and emit infrared radiation at wavelengths relevant to Earth's energy balance."
+              },
+              {
+                "id": "c",
+                "text": "meta-analysis",
+                "explanation": "This is not the expression used in this sentence. A statistical synthesis of results from multiple studies addressing a related question."
+              },
+              {
+                "id": "d",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nUsing _____ and abundance data from Eionet (European Environment Information and Observation Network) and the European Breeding Bird Atlas, we developed a standardized pipeline for population delineation and indicator estimation, inferring N e from _____ size (N c ) via different N e /N c ratios (0.1, 0.2, 0.3 and 0.4).",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "tipping point",
+                "explanation": "This is not the expression used in this sentence. A threshold beyond which a system may shift into a substantially different state."
+              },
+              {
+                "id": "b",
+                "text": "census",
+                "explanation": "The original abstract uses this expression. A data collection exercise intended to cover the whole population of interest."
+              },
+              {
+                "id": "c",
+                "text": "evapotranspiration",
+                "explanation": "This is not the expression used in this sentence. The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+              },
+              {
+                "id": "d",
+                "text": "systematic error",
+                "explanation": "This is not the expression used in this sentence. An error that consistently shifts an estimate in a particular direction."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: census. A data collection exercise intended to cover the whole population of interest. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nThe Kunming‐Montreal Global Biodiversity Framework (KMGBF), adopted under the Convention on Biological Diversity (CBD), committed countries to conserving and restoring genetic diversity. Yet, translating complex genetic data into actionable metrics remains challenging when DNA‐based data are unavailable. Proxy metrics such as the KMGBF headline indicator (A.4) using effective population size (N e ) and the complementary indicator on maintained populations (PM) can be assessed without direct genetic data. By bypassing the need for direct genetic sampling, these indicators offer an accessible, broad‐scale framework for monitoring population genetic health and guiding policy decisions. This study provides a proof‐of‐concept for calculating genetic indicators for 187 bird species listed under Annex I of the EU Birds Directive. Using census and abundance data from Eionet (European Environment Information and Observation Network) and the European Breeding Bird Atlas, we developed a standardized pipeline for population delineation and indicator estimation, inferring N e from census size (N c ) via different N e /N c ratios (0.1, 0.2, 0.3 and 0.4). Results show that genetic indicator values for European birds are generally higher than those reported in multi‐taxa studies, likely reflecting high avian dispersal. The proportion of N e ≥ 500 correlated strongly with EU IUCN Red List status, though some “Least Concern” species exhibited low values, highlighting cryptic genetic erosion. Additionally, long‐distance migrants had higher effective population sizes than species with restricted occurrences. These overall results were consistent for all N e /N c ratios. Demonstrating that continental‐scale genetic indicator assessments are feasible using open‐access data, this study provides a scalable blueprint for countries to meet CBD reporting obligations, while offering policymakers a clear path to identify and prioritize species requiring genetic rescue. Specifically, species with low genetic viability should be prioritized for active management. Our findings underscore the importance of integrating ecological traits and dispersal dynamics into assessments of species' long‐term evolutionary potential.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-23",
+        "addedAt": "2026-12-29T20:30:10Z"
+      }
+    },
+    {
+      "title": "Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps",
+      "paragraphs": [
+        "The growing need for senile cataract surgery increasingly outpaces ophthalmic medical resources. Although cataract surgery is generally scheduled electively, short-term adverse environmental conditions may create logistical and accessibility barriers for older patients and contribute to fluctuations in the number of procedures performed. This study uses a data-driven network modeling approach to characterize how environmental factors are associated with executed daily cataract surgical volume, providing a macroscopic reference for capacity management.",
+        "We analyzed 14,086 elective cataract surgeries performed at a tertiary hospital in Wuhan, China, together with concurrent meteorological and air quality metrics. A Differential Evolution-optimized Fuzzy Cognitive Map (DE-FCM) model, integrated with graph-theoretical analysis, was constructed as an exploratory network to capture nonlinear, multidirectional environmental-operational interactions. Model performance was benchmarked against a standard Generalized Additive Model (GAM/DLNM) baseline.",
+        "The selected DE-FCM network achieved a lower fitness value than the GAM/DLNM baseline (0.1212 vs. 0.1466). Network structure analysis revealed that precipitation (mean cumulative weight: -0.0237), NO₂ (−0.0117), and dew point (−0.0104) exhibited the strongest negative structural associations with daily surgical volume. Conversely, minimum temperature (0.0109) and atmospheric pressure (0.0103) demonstrated positive associations. Internal environmental feedback cycles were predominantly driven by temperature and pollutants (PM10, NO2, SO2). Furthermore, the selected optimal network analysis demonstrated maximum temperature as a primary topological driver and CO as an integrative topological node.",
+        "Environmental disruptions, particularly precipitation, high dew points, and hazardous air quality, are temporally associated with transient reductions in the daily execution of scheduled cataract surgeries. These associations may reflect logistical or accessibility barriers for older patients. This data-driven network approach provides hospital administrators with a macroscopic structural reference to understand historical operational fluctuations and support short-term capacity planning."
+      ],
+      "authors": "Yaxin Miao, Yi Xiang, Haixiang Jiang, Xinyuan Huang, Deying Yu, Weiyu Ma, Qihui Wang, Meijia Wang, Xu Wang, Wenjin Zhang, Yong Wang, Kai Zhang, Li Zhang",
+      "journal": "Frontiers in Public Health",
+      "doi": "10.3389/fpubh.2026.1931978",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "9d15b6c4b79fc60e6c15c57bfa404122efcce64fe2b2c4342c6d728a306900d3",
+      "pmcid": "PMC13912876",
+      "publishedAt": "2026-12-11",
+      "addedAt": "2026-12-29T20:30:10Z",
+      "topic": "Atmospheric processes",
+      "source": {
+        "id": "literature-pmc13912876",
+        "kind": "article",
+        "title": "Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps",
+        "authors": "Yaxin Miao, Yi Xiang, Haixiang Jiang, Xinyuan Huang, Deying Yu, Weiyu Ma, Qihui Wang, Meijia Wang, Xu Wang, Wenjin Zhang, Yong Wang, Kai Zhang, Li Zhang",
+        "organization": "Frontiers in Public Health",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13912876/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "9d15b6c4b79fc60e6c15c57bfa404122efcce64fe2b2c4342c6d728a306900d3",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-11",
+        "doi": "10.3389/fpubh.2026.1931978"
+      },
+      "lesson": {
+        "id": "literature-pmc13912876",
+        "version": 1,
+        "title": "Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps",
+        "subtitle": "Open-access abstract · Frontiers in Public Health · 2026-12-11",
+        "topic": "Atmospheric processes",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13912876",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "The growing need for senile cataract surgery increasingly outpaces ophthalmic medical resources. Although cataract surgery is generally scheduled electively, short-term adverse environmental conditions may create logistical and accessibility barriers for older patients and contribute to fluctuations in the number of procedures performed. This study uses a data-driven network modeling approach to characterize how environmental factors are associated with executed daily cataract surgical volume, providing a macroscopic reference for capacity management.",
+          "We analyzed 14,086 elective cataract surgeries performed at a tertiary hospital in Wuhan, China, together with concurrent meteorological and air quality metrics. A Differential Evolution-optimized Fuzzy Cognitive Map (DE-FCM) model, integrated with graph-theoretical analysis, was constructed as an exploratory network to capture nonlinear, multidirectional environmental-operational interactions. Model performance was benchmarked against a standard Generalized Additive Model (GAM/DLNM) baseline.",
+          "The selected DE-FCM network achieved a lower fitness value than the GAM/DLNM baseline (0.1212 vs. 0.1466). Network structure analysis revealed that precipitation (mean cumulative weight: -0.0237), NO₂ (−0.0117), and dew point (−0.0104) exhibited the strongest negative structural associations with daily surgical volume. Conversely, minimum temperature (0.0109) and atmospheric pressure (0.0103) demonstrated positive associations. Internal environmental feedback cycles were predominantly driven by temperature and pollutants (PM10, NO2, SO2). Furthermore, the selected optimal network analysis demonstrated maximum temperature as a primary topological driver and CO as an integrative topological node.",
+          "Environmental disruptions, particularly precipitation, high dew points, and hazardous air quality, are temporally associated with transient reductions in the daily execution of scheduled cataract surgeries. These associations may reflect logistical or accessibility barriers for older patients. This data-driven network approach provides hospital administrators with a macroscopic structural reference to understand historical operational fluctuations and support short-term capacity planning."
+        ],
+        "terms": [
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          },
+          {
+            "term": "feedback",
+            "definition": "A process in which a system's response influences the conditions driving that response."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nModel performance was benchmarked against a standard Generalized Additive Model (GAM/DLNM) _____.",
+            "paragraphs": [
+              2
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "baseline",
+                "explanation": "The original abstract uses this expression. A reference state or period against which a change is assessed."
+              },
+              {
+                "id": "b",
+                "text": "co-benefits",
+                "explanation": "This is not the expression used in this sentence. Additional beneficial outcomes of an action beyond its primary intended purpose."
+              },
+              {
+                "id": "c",
+                "text": "climate sensitivity",
+                "explanation": "This is not the expression used in this sentence. The change in a measure of climate, often temperature, in response to a specified forcing."
+              },
+              {
+                "id": "d",
+                "text": "quality assurance",
+                "explanation": "This is not the expression used in this sentence. Planned review activities used to assess whether quality objectives are being met."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: baseline. A reference state or period against which a change is assessed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nInternal environmental _____ cycles were predominantly driven by temperature and pollutants (PM10, NO2, SO2).",
+            "paragraphs": [
+              3
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "feedback",
+                "explanation": "The original abstract uses this expression. A process in which a system's response influences the conditions driving that response."
+              },
+              {
+                "id": "b",
+                "text": "microplastics",
+                "explanation": "This is not the expression used in this sentence. Small plastic particles, commonly defined as being less than five millimetres in size."
+              },
+              {
+                "id": "c",
+                "text": "confidentiality",
+                "explanation": "This is not the expression used in this sentence. Protection of information whose access or disclosure is restricted."
+              },
+              {
+                "id": "d",
+                "text": "machine learning",
+                "explanation": "This is not the expression used in this sentence. Methods that learn patterns from data to support prediction or other tasks."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: feedback. A process in which a system's response influences the conditions driving that response. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nEnvironmental disruptions, particularly precipitation, high dew points, and hazardous air quality, are temporally associated with transient reductions in the daily execution of scheduled cataract surgeries. These associations may reflect logistical or accessibility barriers for older patients. This data-driven network approach provides hospital administrators with a macroscopic structural reference to understand historical operational fluctuations and support short-term capacity planning.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-11",
+        "addedAt": "2026-12-29T20:30:10Z"
+      }
     }
   ],
   "vocabulary": [
@@ -18746,6 +19184,22 @@
   ],
   "history": [
     {
+      "checkedAt": "2026-12-29T20:30:10Z",
+      "added": 3,
+      "total": 123,
+      "vocabularyAdded": 0,
+      "screening": {
+        "candidates": 282,
+        "xmlInspected": 21,
+        "cachedSkipped": 40,
+        "unavailable": 0,
+        "ineligible": 12,
+        "duplicate": 0,
+        "insufficientTerms": 6,
+        "passes": 1
+      }
+    },
+    {
       "checkedAt": "2026-12-29T12:57:51Z",
       "added": 0,
       "total": 120,
@@ -19207,22 +19661,6 @@
         "duplicate": 0,
         "insufficientTerms": 15,
         "passes": 2
-      }
-    },
-    {
-      "checkedAt": "2026-11-21T12:55:45Z",
-      "added": 3,
-      "total": 65,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 285,
-        "xmlInspected": 15,
-        "cachedSkipped": 1,
-        "unavailable": 0,
-        "ineligible": 9,
-        "duplicate": 0,
-        "insufficientTerms": 3,
-        "passes": 1
       }
     }
   ],
@@ -20316,6 +20754,78 @@
       {
         "pmcid": "PMC13879205",
         "checkedAt": "2026-12-29T06:59:27Z"
+      },
+      {
+        "pmcid": "PMC13898329",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13899721",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13899870",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13899944",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13900185",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13907411",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13912744",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13912957",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13912980",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13914084",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13914764",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13914809",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13915059",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13915194",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13915785",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13915895",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13916914",
+        "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13917028",
+        "checkedAt": "2026-12-29T20:30:10Z"
       }
     ]
   }
