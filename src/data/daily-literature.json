@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-29T20:30:10Z",
-  "lastAddedAt": "2026-12-29T20:30:10Z",
+  "lastCheckedAt": "2026-12-31T20:20:37Z",
+  "lastAddedAt": "2026-12-31T20:20:37Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -18128,6 +18128,451 @@
         "publishedAt": "2026-12-11",
         "addedAt": "2026-12-29T20:30:10Z"
       }
+    },
+    {
+      "title": "Genetic diversity of endangered Acropora spp. corals in Bonaire: implications for restoration and gene banking",
+      "paragraphs": [
+        "Species restoration is a valuable tool to combat biodiversity loss. However, maintaining genetic diversity in species restoration is challenging, particularly for species that can reproduce asexually, such as plants and corals, because a seemingly diverse collection of individuals could be composed of many clones of a few genotypes. Caribbean elkhorn and staghorn corals (Acropora palmata, A. cervicornis) are critically endangered reef-building corals that are a major target for restoration. To better understand the genetic diversity of an Acropora spp. restoration program and interpret local population genetic structure, we conducted microsatellite genotyping on the gene banks of 35 A. palmata lineages and 25 A. cervicornis lineages maintained by Reef Renewal Foundation Bonaire (RRFB) in the Caribbean Netherlands. We found that RRFB had high genotypic richness for A. palmata (0.971) and A. cervicornis (1.0) and estimated that they captured 88.9% and 74.7% of Bonaire’s microsatellite asymptotic allelic diversity, respectively. Compared to populations of Acropora spp. studied in other locations across the Caribbean, A. palmata in Bonaire had relatively low expected heterozygosity, while A. cervicornis was greater than approximately half of other populations. Across Bonaire and for both coral species, we did not find evidence for genetic structuring among spatially separated subpopulations, indicating that both species are likely well-connected around the island. Together, these results demonstrate the effectiveness of RRFB’s strategies to capture high genetic diversity and can be used to inform future initiatives on coral sexual breeding and assisted gene flow beyond Bonaire."
+      ],
+      "authors": "Allison Blanchette, Francesca Virdis, Sanne H. Tuijten, Pearl R. Rivers Key, Don R. Levitan, Sarah E. Lester, Andrew Rassweiler",
+      "journal": "PeerJ",
+      "doi": "10.7717/peerj.22132",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "ab029c242922b964b84386345953143cbc552a97c69e54cabab951b87fe09608",
+      "pmcid": "PMC13916515",
+      "publishedAt": "2026-12-25",
+      "addedAt": "2026-12-31T20:20:37Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13916515",
+        "kind": "article",
+        "title": "Genetic diversity of endangered Acropora spp. corals in Bonaire: implications for restoration and gene banking",
+        "authors": "Allison Blanchette, Francesca Virdis, Sanne H. Tuijten, Pearl R. Rivers Key, Don R. Levitan, Sarah E. Lester, Andrew Rassweiler",
+        "organization": "PeerJ",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916515/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "ab029c242922b964b84386345953143cbc552a97c69e54cabab951b87fe09608",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-25",
+        "doi": "10.7717/peerj.22132"
+      },
+      "lesson": {
+        "id": "literature-pmc13916515",
+        "version": 1,
+        "title": "Genetic diversity of endangered Acropora spp. corals in Bonaire: implications for restoration and gene banking",
+        "subtitle": "Open-access abstract · PeerJ · 2026-12-25",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13916515",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Species restoration is a valuable tool to combat biodiversity loss. However, maintaining genetic diversity in species restoration is challenging, particularly for species that can reproduce asexually, such as plants and corals, because a seemingly diverse collection of individuals could be composed of many clones of a few genotypes. Caribbean elkhorn and staghorn corals (Acropora palmata, A. cervicornis) are critically endangered reef-building corals that are a major target for restoration. To better understand the genetic diversity of an Acropora spp. restoration program and interpret local population genetic structure, we conducted microsatellite genotyping on the gene banks of 35 A. palmata lineages and 25 A. cervicornis lineages maintained by Reef Renewal Foundation Bonaire (RRFB) in the Caribbean Netherlands. We found that RRFB had high genotypic richness for A. palmata (0.971) and A. cervicornis (1.0) and estimated that they captured 88.9% and 74.7% of Bonaire’s microsatellite asymptotic allelic diversity, respectively. Compared to populations of Acropora spp. studied in other locations across the Caribbean, A. palmata in Bonaire had relatively low expected heterozygosity, while A. cervicornis was greater than approximately half of other populations. Across Bonaire and for both coral species, we did not find evidence for genetic structuring among spatially separated subpopulations, indicating that both species are likely well-connected around the island. Together, these results demonstrate the effectiveness of RRFB’s strategies to capture high genetic diversity and can be used to inform future initiatives on coral sexual breeding and assisted gene flow beyond Bonaire."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "restoration",
+            "definition": "Actions intended to assist the recovery of a degraded ecosystem or system."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSpecies restoration is a valuable tool to combat _____ loss.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "fuel consumption",
+                "explanation": "This is not the expression used in this sentence. The amount of fuel used over a defined period and boundary."
+              },
+              {
+                "id": "b",
+                "text": "eutrophication",
+                "explanation": "This is not the expression used in this sentence. Nutrient enrichment of a water body that can stimulate excessive biological growth."
+              },
+              {
+                "id": "c",
+                "text": "expert judgement",
+                "explanation": "This is not the expression used in this sentence. An informed assessment based on relevant specialist knowledge."
+              },
+              {
+                "id": "d",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSpecies _____ is a valuable tool to combat biodiversity loss.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "nitrogen fixation",
+                "explanation": "This is not the expression used in this sentence. The conversion of molecular nitrogen into chemically reactive nitrogen compounds."
+              },
+              {
+                "id": "b",
+                "text": "spatial resolution",
+                "explanation": "This is not the expression used in this sentence. The spatial detail represented by an observation, image or model grid."
+              },
+              {
+                "id": "c",
+                "text": "soil organic carbon",
+                "explanation": "This is not the expression used in this sentence. Carbon contained in organic material in soil."
+              },
+              {
+                "id": "d",
+                "text": "restoration",
+                "explanation": "The original abstract uses this expression. Actions intended to assist the recovery of a degraded ecosystem or system."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: restoration. Actions intended to assist the recovery of a degraded ecosystem or system. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nSpecies restoration is a valuable tool to combat biodiversity loss. However, maintaining genetic diversity in species restoration is challenging, particularly for species that can reproduce asexually, such as plants and corals, because a seemingly diverse collection of individuals could be composed of many clones of a few genotypes. Caribbean elkhorn and staghorn corals (Acropora palmata, A. cervicornis) are critically endangered reef-building corals that are a major target for restoration. To better understand the genetic diversity of an Acropora spp. restoration program and interpret local population genetic structure, we conducted microsatellite genotyping on the gene banks of 35 A. palmata lineages and 25 A. cervicornis lineages maintained by Reef Renewal Foundation Bonaire (RRFB) in the Caribbean Netherlands. We found that RRFB had high genotypic richness for A. palmata (0.971) and A. cervicornis (1.0) and estimated that they captured 88.9% and 74.7% of Bonaire’s microsatellite asymptotic allelic diversity, respectively. Compared to populations of Acropora spp. studied in other locations across the Caribbean, A. palmata in Bonaire had relatively low expected heterozygosity, while A. cervicornis was greater than approximately half of other populations. Across Bonaire and for both coral species, we did not find evidence for genetic structuring among spatially separated subpopulations, indicating that both species are likely well-connected around the island. Together, these results demonstrate the effectiveness of RRFB’s strategies to capture high genetic diversity and can be used to inform future initiatives on coral sexual breeding and assisted gene flow beyond Bonaire.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-25",
+        "addedAt": "2026-12-31T20:20:37Z"
+      }
+    },
+    {
+      "title": "The microbiome–inflammaging–sarcopenia–cognition loop in older adults: a bidirectional mechanistic framework for neurodegenerative risk and multimodal intervention",
+      "paragraphs": [
+        "Inflammaging, the chronic low-grade inflammatory state associated with aging, is associated with—and may help connect—age-related changes in gut ecology, sarcopenia, frailty, cognitive decline, and neurodegenerative disease. Yet these conditions are often examined as parallel outcomes, leaving the feedback processes that may account for their clustering and progression poorly resolved. Here, we formulate a microbiome–inflammaging–sarcopenia–cognition loop as a falsifiable framework linking age-related ecological, immune, metabolic, neuromuscular, vascular, and behavioral changes. Altered microbial function, reduced ecological resilience, impaired intestinal barrier integrity, and exposure to microbial products may amplify systemic inflammatory signaling in susceptible hosts. Chronic inflammatory and oxidative stress can, in turn, promote anabolic resistance, mitochondrial dysfunction, neuromuscular impairment, and loss of muscle strength. Sarcopenia and inactivity may then worsen insulin sensitivity, dietary quality, intestinal transit, medication exposure, and microbial ecology while diminishing potentially protective myokine and metabolic signals. In the brain, these processes may converge on blood–brain barrier dysfunction, microglial priming, neurovascular injury, white-matter damage, and synaptic vulnerability. Human studies support many pairwise associations and several prospective relationships, but causality across the complete loop remains unproven and is susceptible to confounding by multimorbidity, diet, medications, socioeconomic conditions, and reverse causation. We therefore distinguish association and temporal prediction from experimental mediation and clinical target validation. Combining progressive resistance and aerobic exercise, adequate protein and fermentable fiber, correction of nutrient deficiencies, medication optimization, and carefully selected microbiome-directed strategies is biologically coherent, but additive benefit cannot be assumed. Future studies should incorporate repeated multimodal phenotyping, prespecified mediation analyses, and adaptive perturbations to identify tractable bottlenecks. Model-based virtual knockouts may help prioritize candidate nodes, but they cannot replace experimental causal validation. This framework recasts late-life muscle and cognitive vulnerability as an interacting systems problem and provides a roadmap for testing whether disruption of specific feedback edges can preserve mobility and cognitive resilience."
+      ],
+      "authors": "Cheng Chen, Zuxing Zhao",
+      "journal": "Frontiers in Medicine",
+      "doi": "10.3389/fmed.2026.2028172",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "e0efd93c181bad83d8f51dba64728cafbaa6fd062ed4b6fa1271a38ee7a1d838",
+      "pmcid": "PMC13915960",
+      "publishedAt": "2026-12-14",
+      "addedAt": "2026-12-31T20:20:37Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13915960",
+        "kind": "article",
+        "title": "The microbiome–inflammaging–sarcopenia–cognition loop in older adults: a bidirectional mechanistic framework for neurodegenerative risk and multimodal intervention",
+        "authors": "Cheng Chen, Zuxing Zhao",
+        "organization": "Frontiers in Medicine",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915960/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "e0efd93c181bad83d8f51dba64728cafbaa6fd062ed4b6fa1271a38ee7a1d838",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-14",
+        "doi": "10.3389/fmed.2026.2028172"
+      },
+      "lesson": {
+        "id": "literature-pmc13915960",
+        "version": 1,
+        "title": "The microbiome–inflammaging–sarcopenia–cognition loop in older adults: a bidirectional mechanistic framework for neurodegenerative risk and multimodal intervention",
+        "subtitle": "Open-access abstract · Frontiers in Medicine · 2026-12-14",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13915960",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Inflammaging, the chronic low-grade inflammatory state associated with aging, is associated with—and may help connect—age-related changes in gut ecology, sarcopenia, frailty, cognitive decline, and neurodegenerative disease. Yet these conditions are often examined as parallel outcomes, leaving the feedback processes that may account for their clustering and progression poorly resolved. Here, we formulate a microbiome–inflammaging–sarcopenia–cognition loop as a falsifiable framework linking age-related ecological, immune, metabolic, neuromuscular, vascular, and behavioral changes. Altered microbial function, reduced ecological resilience, impaired intestinal barrier integrity, and exposure to microbial products may amplify systemic inflammatory signaling in susceptible hosts. Chronic inflammatory and oxidative stress can, in turn, promote anabolic resistance, mitochondrial dysfunction, neuromuscular impairment, and loss of muscle strength. Sarcopenia and inactivity may then worsen insulin sensitivity, dietary quality, intestinal transit, medication exposure, and microbial ecology while diminishing potentially protective myokine and metabolic signals. In the brain, these processes may converge on blood–brain barrier dysfunction, microglial priming, neurovascular injury, white-matter damage, and synaptic vulnerability. Human studies support many pairwise associations and several prospective relationships, but causality across the complete loop remains unproven and is susceptible to confounding by multimorbidity, diet, medications, socioeconomic conditions, and reverse causation. We therefore distinguish association and temporal prediction from experimental mediation and clinical target validation. Combining progressive resistance and aerobic exercise, adequate protein and fermentable fiber, correction of nutrient deficiencies, medication optimization, and carefully selected microbiome-directed strategies is biologically coherent, but additive benefit cannot be assumed. Future studies should incorporate repeated multimodal phenotyping, prespecified mediation analyses, and adaptive perturbations to identify tractable bottlenecks. Model-based virtual knockouts may help prioritize candidate nodes, but they cannot replace experimental causal validation. This framework recasts late-life muscle and cognitive vulnerability as an interacting systems problem and provides a roadmap for testing whether disruption of specific feedback edges can preserve mobility and cognitive resilience."
+        ],
+        "terms": [
+          {
+            "term": "ecological resilience",
+            "definition": "The capacity of an ecosystem to absorb disturbance while maintaining its essential functions."
+          },
+          {
+            "term": "confounding",
+            "definition": "A distortion in an estimated association caused by a factor related to both the exposure and the outcome."
+          },
+          {
+            "term": "feedback",
+            "definition": "A process in which a system's response influences the conditions driving that response."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nAltered microbial function, reduced _____, impaired intestinal barrier integrity, and exposure to microbial products may amplify systemic inflammatory signaling in susceptible hosts.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "quality objectives",
+                "explanation": "This is not the expression used in this sentence. Explicit requirements for the quality and usefulness of collected data."
+              },
+              {
+                "id": "b",
+                "text": "nitrogen fixation",
+                "explanation": "This is not the expression used in this sentence. The conversion of molecular nitrogen into chemically reactive nitrogen compounds."
+              },
+              {
+                "id": "c",
+                "text": "probability density function",
+                "explanation": "This is not the expression used in this sentence. A description of the range and relative likelihood of possible values."
+              },
+              {
+                "id": "d",
+                "text": "ecological resilience",
+                "explanation": "The original abstract uses this expression. The capacity of an ecosystem to absorb disturbance while maintaining its essential functions."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: ecological resilience. The capacity of an ecosystem to absorb disturbance while maintaining its essential functions. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nHuman studies support many pairwise associations and several prospective relationships, but causality across the complete loop remains unproven and is susceptible to _____ by multimorbidity, diet, medications, socioeconomic conditions, and reverse causation.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "confounding",
+                "explanation": "The original abstract uses this expression. A distortion in an estimated association caused by a factor related to both the exposure and the outcome."
+              },
+              {
+                "id": "b",
+                "text": "census",
+                "explanation": "This is not the expression used in this sentence. A data collection exercise intended to cover the whole population of interest."
+              },
+              {
+                "id": "c",
+                "text": "extrapolation",
+                "explanation": "This is not the expression used in this sentence. Estimating values beyond the range covered by the available observations."
+              },
+              {
+                "id": "d",
+                "text": "generalizability",
+                "explanation": "This is not the expression used in this sentence. The extent to which findings apply beyond the conditions or population studied."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: confounding. A distortion in an estimated association caused by a factor related to both the exposure and the outcome. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nInflammaging, the chronic low-grade inflammatory state associated with aging, is associated with—and may help connect—age-related changes in gut ecology, sarcopenia, frailty, cognitive decline, and neurodegenerative disease. Yet these conditions are often examined as parallel outcomes, leaving the feedback processes that may account for their clustering and progression poorly resolved. Here, we formulate a microbiome–inflammaging–sarcopenia–cognition loop as a falsifiable framework linking age-related ecological, immune, metabolic, neuromuscular, vascular, and behavioral changes. Altered microbial function, reduced ecological resilience, impaired intestinal barrier integrity, and exposure to microbial products may amplify systemic inflammatory signaling in susceptible hosts. Chronic inflammatory and oxidative stress can, in turn, promote anabolic resistance, mitochondrial dysfunction, neuromuscular impairment, and loss of muscle strength. Sarcopenia and inactivity may then worsen insulin sensitivity, dietary quality, intestinal transit, medication exposure, and microbial ecology while diminishing potentially protective myokine and metabolic signals. In the brain, these processes may converge on blood–brain barrier dysfunction, microglial priming, neurovascular injury, white-matter damage, and synaptic vulnerability. Human studies support many pairwise associations and several prospective relationships, but causality across the complete loop remains unproven and is susceptible to confounding by multimorbidity, diet, medications, socioeconomic conditions, and reverse causation. We therefore distinguish association and temporal prediction from experimental mediation and clinical target validation. Combining progressive resistance and aerobic exercise, adequate protein and fermentable fiber, correction of nutrient deficiencies, medication optimization, and carefully selected microbiome-directed strategies is biologically coherent, but additive benefit cannot be assumed. Future studies should incorporate repeated multimodal phenotyping, prespecified mediation analyses, and adaptive perturbations to identify tractable bottlenecks. Model-based virtual knockouts may help prioritize candidate nodes, but they cannot replace experimental causal validation. This framework recasts late-life muscle and cognitive vulnerability as an interacting systems problem and provides a roadmap for testing whether disruption of specific feedback edges can preserve mobility and cognitive resilience.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-14",
+        "addedAt": "2026-12-31T20:20:37Z"
+      }
+    },
+    {
+      "title": "Soil quality and shotgun metagenomics unveil the ecological integrity of alpine wetlands in Lesotho",
+      "paragraphs": [
+        "Alpine wetlands in Lesotho’s Maloti-Drakensberg mountain system are critical biodiversity reservoirs and hydrological regulators for southern Africa, yet their microbial ecology and soil functional status remain poorly characterized. This study presents an integrative framework combining a principal component analysis (PCA)-based Soil Quality Index (SQI) with whole-genome shotgun metagenomics to assess the ecological integrity of six alpine wetlands spanning an altitudinal gradient of 2,500–3,155 m above sea level, equivalent to alpine wetlands from three sub-catchments (blocks) of the Upper Senqu River: Khorong and Tenesolo (Senqunyane), Khamoqana and Khalong-La-Lichelete (Sani), and Lets’eng-La-Likhama and Koting-Sa-ha Ramosetsana (Khubelu). Soil physico-chemical, hydraulic, and biological parameters (n = 23) were measured across three sub-catchments, and Illumina HiSeq X shotgun sequencing was conducted on composite soil DNA-extracts (11.3–20.9 million read pairs per sample; NCBI SRA: PRJNA1484154). Taxonomic classification (Kraken2 v2.1.2), de novo assembly (MEGAHIT v1.2.9), gene prediction (Prodigal v2.6.3), and functional annotation (COG 2020; KEGG GENES) were performed. SQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and soil organic carbon increasing along the altitudinal gradient. Bacteria dominated all sites (98.56–99.81%), primarily represented by Proteobacteria, Actinobacteria, and Firmicutes. The high-altitude wetland A5D5 emerged as a microbial hotspot, exhibiting lowest Shannon diversity but greater functional enrichment in metabolic COG categories. Spearman correlation revealed significant negative associations between SQI and taxonomic richness (ρ = −0.60, p < 0.05), which imply that as soil quality increases, the number of detected microbial taxa decrease, and vice versa. Also, the positive correlation between SQI and metabolic COG functional gene abundance (ρ = 0.79, p < 0.05) was notable, suggesting that improved soil quality was associated with greater metabolic functional representation. However, the limited sample size (n = 6) warrants cautious interpretation of these associations. Bradyrhizobium was among the notable bacterial genera detected across wetlands, indicating its potential contribution to microbial community composition. The results are based on six samples and should be interpreted cautiously given limited sample size and observational design. These findings provide the first whole-metagenome baseline for Lesotho alpine-wetlands and demonstrate the utility of integrated SQI-metagenomics frameworks for wetland-ecological integrity assessment and conservation prioritization."
+      ],
+      "authors": "Knight Nthebere, Dominic Mazvimavi, Makoala Marake, Mamohau Thamae, Mosiuoa Mochala, Tebesi Raliengoane, Francis Mugabe, Krasposy Kujinga, Jean Marie Kileshye Onema, Banoth Madhu, Ghevond Batikyan, Awio Bruno, Manikyala Bhargava Narasimha Yadav",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1992671",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "b66ce043de296bcbee29757330babc16665becec1035edcfbfec9c2d1b9b6da1",
+      "pmcid": "PMC13912676",
+      "publishedAt": "2026-12-11",
+      "addedAt": "2026-12-31T20:20:37Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13912676",
+        "kind": "article",
+        "title": "Soil quality and shotgun metagenomics unveil the ecological integrity of alpine wetlands in Lesotho",
+        "authors": "Knight Nthebere, Dominic Mazvimavi, Makoala Marake, Mamohau Thamae, Mosiuoa Mochala, Tebesi Raliengoane, Francis Mugabe, Krasposy Kujinga, Jean Marie Kileshye Onema, Banoth Madhu, Ghevond Batikyan, Awio Bruno, Manikyala Bhargava Narasimha Yadav",
+        "organization": "Frontiers in Microbiology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13912676/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "b66ce043de296bcbee29757330babc16665becec1035edcfbfec9c2d1b9b6da1",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-11",
+        "doi": "10.3389/fmicb.2026.1992671"
+      },
+      "lesson": {
+        "id": "literature-pmc13912676",
+        "version": 1,
+        "title": "Soil quality and shotgun metagenomics unveil the ecological integrity of alpine wetlands in Lesotho",
+        "subtitle": "Open-access abstract · Frontiers in Microbiology · 2026-12-11",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13912676",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Alpine wetlands in Lesotho’s Maloti-Drakensberg mountain system are critical biodiversity reservoirs and hydrological regulators for southern Africa, yet their microbial ecology and soil functional status remain poorly characterized. This study presents an integrative framework combining a principal component analysis (PCA)-based Soil Quality Index (SQI) with whole-genome shotgun metagenomics to assess the ecological integrity of six alpine wetlands spanning an altitudinal gradient of 2,500–3,155 m above sea level, equivalent to alpine wetlands from three sub-catchments (blocks) of the Upper Senqu River: Khorong and Tenesolo (Senqunyane), Khamoqana and Khalong-La-Lichelete (Sani), and Lets’eng-La-Likhama and Koting-Sa-ha Ramosetsana (Khubelu). Soil physico-chemical, hydraulic, and biological parameters (n = 23) were measured across three sub-catchments, and Illumina HiSeq X shotgun sequencing was conducted on composite soil DNA-extracts (11.3–20.9 million read pairs per sample; NCBI SRA: PRJNA1484154). Taxonomic classification (Kraken2 v2.1.2), de novo assembly (MEGAHIT v1.2.9), gene prediction (Prodigal v2.6.3), and functional annotation (COG 2020; KEGG GENES) were performed. SQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and soil organic carbon increasing along the altitudinal gradient. Bacteria dominated all sites (98.56–99.81%), primarily represented by Proteobacteria, Actinobacteria, and Firmicutes. The high-altitude wetland A5D5 emerged as a microbial hotspot, exhibiting lowest Shannon diversity but greater functional enrichment in metabolic COG categories. Spearman correlation revealed significant negative associations between SQI and taxonomic richness (ρ = −0.60, p < 0.05), which imply that as soil quality increases, the number of detected microbial taxa decrease, and vice versa. Also, the positive correlation between SQI and metabolic COG functional gene abundance (ρ = 0.79, p < 0.05) was notable, suggesting that improved soil quality was associated with greater metabolic functional representation. However, the limited sample size (n = 6) warrants cautious interpretation of these associations. Bradyrhizobium was among the notable bacterial genera detected across wetlands, indicating its potential contribution to microbial community composition. The results are based on six samples and should be interpreted cautiously given limited sample size and observational design. These findings provide the first whole-metagenome baseline for Lesotho alpine-wetlands and demonstrate the utility of integrated SQI-metagenomics frameworks for wetland-ecological integrity assessment and conservation prioritization."
+        ],
+        "terms": [
+          {
+            "term": "soil organic carbon",
+            "definition": "Carbon contained in organic material in soil."
+          },
+          {
+            "term": "sample size",
+            "definition": "The number of observations in a sample."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "correlation",
+            "definition": "A statistical relationship in how two quantities vary together."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and _____ increasing along the altitudinal gradient.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "soil organic carbon",
+                "explanation": "The original abstract uses this expression. Carbon contained in organic material in soil."
+              },
+              {
+                "id": "b",
+                "text": "variability",
+                "explanation": "This is not the expression used in this sentence. Real differences across time, space, or members of a population."
+              },
+              {
+                "id": "c",
+                "text": "neural network",
+                "explanation": "This is not the expression used in this sentence. A computational model built from connected units whose parameters are adjusted using data."
+              },
+              {
+                "id": "d",
+                "text": "nitrous oxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas N₂O."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: soil organic carbon. Carbon contained in organic material in soil. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nHowever, the limited _____ (n = 6) warrants cautious interpretation of these associations.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "feedback",
+                "explanation": "This is not the expression used in this sentence. A process in which a system's response influences the conditions driving that response."
+              },
+              {
+                "id": "b",
+                "text": "organic soils",
+                "explanation": "This is not the expression used in this sentence. Soils with organic characteristics classified under the inventory guidance."
+              },
+              {
+                "id": "c",
+                "text": "hourly averages",
+                "explanation": "This is not the expression used in this sentence. Values averaged over an hour rather than measured at a single instant."
+              },
+              {
+                "id": "d",
+                "text": "sample size",
+                "explanation": "The original abstract uses this expression. The number of observations in a sample."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: sample size. The number of observations in a sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nAlpine wetlands in Lesotho’s Maloti-Drakensberg mountain system are critical biodiversity reservoirs and hydrological regulators for southern Africa, yet their microbial ecology and soil functional status remain poorly characterized. This study presents an integrative framework combining a principal component analysis (PCA)-based Soil Quality Index (SQI) with whole-genome shotgun metagenomics to assess the ecological integrity of six alpine wetlands spanning an altitudinal gradient of 2,500–3,155 m above sea level, equivalent to alpine wetlands from three sub-catchments (blocks) of the Upper Senqu River: Khorong and Tenesolo (Senqunyane), Khamoqana and Khalong-La-Lichelete (Sani), and Lets’eng-La-Likhama and Koting-Sa-ha Ramosetsana (Khubelu). Soil physico-chemical, hydraulic, and biological parameters (n = 23) were measured across three sub-catchments, and Illumina HiSeq X shotgun sequencing was conducted on composite soil DNA-extracts (11.3–20.9 million read pairs per sample; NCBI SRA: PRJNA1484154). Taxonomic classification (Kraken2 v2.1.2), de novo assembly (MEGAHIT v1.2.9), gene prediction (Prodigal v2.6.3), and functional annotation (COG 2020; KEGG GENES) were performed. SQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and soil organic carbon increasing along the altitudinal gradient. Bacteria dominated all sites (98.56–99.81%), primarily represented by Proteobacteria, Actinobacteria, and Firmicutes. The high-altitude wetland A5D5 emerged as a microbial hotspot, exhibiting lowest Shannon diversity but greater functional enrichment in metabolic COG categories. Spearman correlation revealed significant negative associations between SQI and taxonomic richness (ρ = −0.60, p < 0.05), which imply that as soil quality increases, the number of detected microbial taxa decrease, and vice versa. Also, the positive correlation between SQI and metabolic COG functional gene abundance (ρ = 0.79, p < 0.05) was notable, suggesting that improved soil quality was associated with greater metabolic functional representation. However, the limited sample size (n = 6) warrants cautious interpretation of these associations. Bradyrhizobium was among the notable bacterial genera detected across wetlands, indicating its potential contribution to microbial community composition. The results are based on six samples and should be interpreted cautiously given limited sample size and observational design. These findings provide the first whole-metagenome baseline for Lesotho alpine-wetlands and demonstrate the utility of integrated SQI-metagenomics frameworks for wetland-ecological integrity assessment and conservation prioritization.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-11",
+        "addedAt": "2026-12-31T20:20:37Z"
+      }
     }
   ],
   "vocabulary": [
@@ -19180,9 +19625,46 @@
       "evidence": "Greenhouse gases (GHGs) and aerosols exert competing influences on climate, yet their relative roles in shaping moist heat remain poorly understood.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-bd13e112a42476d30bf1",
+      "term": "soil organic carbon",
+      "meaning": "Carbon contained in organic material in soil.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "SQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and soil organic carbon increasing along the altitudinal gradient.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13912676",
+      "location": "Abstract · paragraph 1",
+      "evidence": "SQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and soil organic carbon increasing along the altitudinal gradient.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2026-12-31T20:20:37Z",
+      "added": 3,
+      "total": 126,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 281,
+        "xmlInspected": 51,
+        "cachedSkipped": 219,
+        "unavailable": 0,
+        "ineligible": 39,
+        "duplicate": 0,
+        "insufficientTerms": 9,
+        "passes": 2
+      }
+    },
     {
       "checkedAt": "2026-12-29T20:30:10Z",
       "added": 3,
@@ -19646,367 +20128,11 @@
         "insufficientTerms": 10,
         "passes": 2
       }
-    },
-    {
-      "checkedAt": "2026-11-25T21:59:55Z",
-      "added": 3,
-      "total": 68,
-      "vocabularyAdded": 0,
-      "screening": {
-        "candidates": 280,
-        "xmlInspected": 59,
-        "cachedSkipped": 65,
-        "unavailable": 0,
-        "ineligible": 41,
-        "duplicate": 0,
-        "insufficientTerms": 15,
-        "passes": 2
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13789202",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13789967",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13801717",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13804079",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13810152",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13812334",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13813076",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13814532",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13815201",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13817871",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13819018",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13823833",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13825020",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13831019",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13831272",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13832379",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13833744",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13834688",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13835347",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13838131",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13839238",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13839309",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13840047",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13842322",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13842621",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13843466",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13843469",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13843702",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13844183",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13844440",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13845242",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13849140",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13850061",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13850573",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13851002",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13851049",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13851051",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13851559",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13853054",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13853299",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13855342",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13855344",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13857473",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13857505",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13857514",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13857792",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13857963",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13858114",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13858151",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13859739",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13860226",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13860238",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13860267",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13860331",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13860931",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13861360",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13861585",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13862078",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13862334",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13862629",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13866265",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13867992",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13871206",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13871555",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13873099",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13874323",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13875036",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13875039",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13875041",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13875042",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13876516",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13877498",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13879409",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13879777",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13879779",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13881760",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13883184",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13884678",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13885079",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13887130",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13889282",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13889416",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13893329",
-        "checkedAt": "2026-12-23T05:54:26Z"
-      },
-      {
-        "pmcid": "PMC13893787",
-        "checkedAt": "2026-12-23T19:20:22Z"
-      },
-      {
-        "pmcid": "PMC13895715",
-        "checkedAt": "2026-12-23T19:20:22Z"
-      },
       {
         "pmcid": "PMC13798131",
         "checkedAt": "2026-12-25T11:44:13Z"
@@ -20826,6 +20952,198 @@
       {
         "pmcid": "PMC13917028",
         "checkedAt": "2026-12-29T20:30:10Z"
+      },
+      {
+        "pmcid": "PMC13823833",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13831019",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13831272",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13832379",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13834688",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13835347",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13839309",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13842322",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13842621",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13843702",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13844440",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13845242",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13851559",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13857505",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13857514",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13857792",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13857963",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13858114",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13859739",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13860238",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13862078",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13876516",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13879779",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13881760",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13884678",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13889282",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13893329",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13893787",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13895715",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13900216",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13911224",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13912311",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13912729",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13912838",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13915265",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13915739",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13917740",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13918124",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13918918",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919407",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919421",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919431",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919503",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919534",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919611",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13919670",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13923809",
+        "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13926121",
+        "checkedAt": "2026-12-31T20:20:37Z"
       }
     ]
   }
