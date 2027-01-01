@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-31T20:20:37Z",
-  "lastAddedAt": "2026-12-31T20:20:37Z",
+  "lastCheckedAt": "2027-01-01T20:32:43Z",
+  "lastAddedAt": "2027-01-01T20:32:43Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -18573,6 +18573,451 @@
         "publishedAt": "2026-12-11",
         "addedAt": "2026-12-31T20:20:37Z"
       }
+    },
+    {
+      "title": "Evenness and Taylor's Law Scaling Shape Biodiversity–Stability Relationships in Subtropical Estuarine Communities",
+      "paragraphs": [
+        "Understanding the mechanisms that link biodiversity to ecological stability is crucial for predicting ecosystem responses to global change. Using three decades of standardized fish and invertebrate monitoring data from eight subtropical estuaries in Texas, we analyze diversity components (richness, evenness, dissimilarity, and variance–mean scaling) and interpret stability patterns through synchrony or portfolio mechanisms. Regional diversity (γ‐diversity) increased steadily over time, reflecting sustained gains in estuarine assemblages. Community stability, defined here as community invariability, was strongly and consistently predicted by Shannon diversity index but not by species richness, consistent with the stabilizing role of evenness. Portfolio effects were consistently strong, with community stability averaging approximately threefold higher than mean population stability, and the strength of this effect more than doubled with each unit increase in Shannon diversity. Structural equation models paired with a null model showed that Shannon diversity reduced species synchrony less than expected from statistical averaging alone, consistent with shared environmental forcing, yet its direct effect on community stability exceeded the null expectation. Taylor's law scaling showed that abundant, persistent taxa such as blue crab ( Callinectes sapidus ), brown shrimp ( Farfantepenaeus aztecus ), and pinfish (Lagodon rhomboides ) exhibited higher baseline invariability, contributing to community buffering, while rarer, more variable taxa introduced volatility. In contrast, compositional turnover strongly eroded stability, with high Bray–Curtis dissimilarity predicting reductions in community stability. Together, these results show that long‐term estuarine community stability emerges from the combined effects of portfolio averaging, demographic variance scaling of dominant species, and the persistence of community composition, suggesting the central role of evenness‐weighted diversity in biodiversity–stability relationships."
+      ],
+      "authors": "Hannah L. Bleth, Masami Fujiwara, Mark Fisher, Hui Liu, Fernando Martinez‐Andrade, Joshuah S. Perkin",
+      "journal": "Ecology",
+      "doi": "10.1002/ecy.70677",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "68b656c4e02ee97bbd2c2a0fa97c21d70a73f487d70cf943e04cc893be7cd357",
+      "pmcid": "PMC13925339",
+      "publishedAt": "2027-01-01",
+      "addedAt": "2027-01-01T20:32:43Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13925339",
+        "kind": "article",
+        "title": "Evenness and Taylor's Law Scaling Shape Biodiversity–Stability Relationships in Subtropical Estuarine Communities",
+        "authors": "Hannah L. Bleth, Masami Fujiwara, Mark Fisher, Hui Liu, Fernando Martinez‐Andrade, Joshuah S. Perkin",
+        "organization": "Ecology",
+        "year": "2027",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925339/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "68b656c4e02ee97bbd2c2a0fa97c21d70a73f487d70cf943e04cc893be7cd357",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2027-01-01",
+        "doi": "10.1002/ecy.70677"
+      },
+      "lesson": {
+        "id": "literature-pmc13925339",
+        "version": 1,
+        "title": "Evenness and Taylor's Law Scaling Shape Biodiversity–Stability Relationships in Subtropical Estuarine Communities",
+        "subtitle": "Open-access abstract · Ecology · 2027-01-01",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13925339",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Understanding the mechanisms that link biodiversity to ecological stability is crucial for predicting ecosystem responses to global change. Using three decades of standardized fish and invertebrate monitoring data from eight subtropical estuaries in Texas, we analyze diversity components (richness, evenness, dissimilarity, and variance–mean scaling) and interpret stability patterns through synchrony or portfolio mechanisms. Regional diversity (γ‐diversity) increased steadily over time, reflecting sustained gains in estuarine assemblages. Community stability, defined here as community invariability, was strongly and consistently predicted by Shannon diversity index but not by species richness, consistent with the stabilizing role of evenness. Portfolio effects were consistently strong, with community stability averaging approximately threefold higher than mean population stability, and the strength of this effect more than doubled with each unit increase in Shannon diversity. Structural equation models paired with a null model showed that Shannon diversity reduced species synchrony less than expected from statistical averaging alone, consistent with shared environmental forcing, yet its direct effect on community stability exceeded the null expectation. Taylor's law scaling showed that abundant, persistent taxa such as blue crab ( Callinectes sapidus ), brown shrimp ( Farfantepenaeus aztecus ), and pinfish (Lagodon rhomboides ) exhibited higher baseline invariability, contributing to community buffering, while rarer, more variable taxa introduced volatility. In contrast, compositional turnover strongly eroded stability, with high Bray–Curtis dissimilarity predicting reductions in community stability. Together, these results show that long‐term estuarine community stability emerges from the combined effects of portfolio averaging, demographic variance scaling of dominant species, and the persistence of community composition, suggesting the central role of evenness‐weighted diversity in biodiversity–stability relationships."
+        ],
+        "terms": [
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nCommunity stability, defined here as community invariability, was strongly and consistently predicted by Shannon diversity index but not by _____, consistent with the stabilizing role of evenness.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "monitoring networks",
+                "explanation": "This is not the expression used in this sentence. Organised systems of observation sites and measurement programmes."
+              },
+              {
+                "id": "b",
+                "text": "species richness",
+                "explanation": "The original abstract uses this expression. The number of different species present in a defined area or sample."
+              },
+              {
+                "id": "c",
+                "text": "systematic error",
+                "explanation": "This is not the expression used in this sentence. An error that consistently shifts an estimate in a particular direction."
+              },
+              {
+                "id": "d",
+                "text": "decarbonization",
+                "explanation": "This is not the expression used in this sentence. The reduction of carbon dioxide emissions associated with an activity or system."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: species richness. The number of different species present in a defined area or sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nUnderstanding the mechanisms that link _____ to ecological stability is crucial for predicting ecosystem responses to global change.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "remote sensing",
+                "explanation": "This is not the expression used in this sentence. Obtaining information about a target without direct contact, commonly using satellite or airborne sensors."
+              },
+              {
+                "id": "b",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "c",
+                "text": "quality control",
+                "explanation": "This is not the expression used in this sentence. Routine checks used to identify errors and maintain consistency in an inventory."
+              },
+              {
+                "id": "d",
+                "text": "soil organic carbon",
+                "explanation": "This is not the expression used in this sentence. Carbon contained in organic material in soil."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nUnderstanding the mechanisms that link biodiversity to ecological stability is crucial for predicting ecosystem responses to global change. Using three decades of standardized fish and invertebrate monitoring data from eight subtropical estuaries in Texas, we analyze diversity components (richness, evenness, dissimilarity, and variance–mean scaling) and interpret stability patterns through synchrony or portfolio mechanisms. Regional diversity (γ‐diversity) increased steadily over time, reflecting sustained gains in estuarine assemblages. Community stability, defined here as community invariability, was strongly and consistently predicted by Shannon diversity index but not by species richness, consistent with the stabilizing role of evenness. Portfolio effects were consistently strong, with community stability averaging approximately threefold higher than mean population stability, and the strength of this effect more than doubled with each unit increase in Shannon diversity. Structural equation models paired with a null model showed that Shannon diversity reduced species synchrony less than expected from statistical averaging alone, consistent with shared environmental forcing, yet its direct effect on community stability exceeded the null expectation. Taylor's law scaling showed that abundant, persistent taxa such as blue crab ( Callinectes sapidus ), brown shrimp ( Farfantepenaeus aztecus ), and pinfish (Lagodon rhomboides ) exhibited higher baseline invariability, contributing to community buffering, while rarer, more variable taxa introduced volatility. In contrast, compositional turnover strongly eroded stability, with high Bray–Curtis dissimilarity predicting reductions in community stability. Together, these results show that long‐term estuarine community stability emerges from the combined effects of portfolio averaging, demographic variance scaling of dominant species, and the persistence of community composition, suggesting the central role of evenness‐weighted diversity in biodiversity–stability relationships.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2027-01-01",
+        "addedAt": "2027-01-01T20:32:43Z"
+      }
+    },
+    {
+      "title": "Topography Structures Tree‐Growth Sensitivity to Climate, but Not Its Temporal Stability in Subalpine Conifer Forests",
+      "paragraphs": [
+        "Climate change is altering the environmental controls on forest growth worldwide, and accumulating evidence indicates that growth‐climate relationships are temporally unstable. Identifying the drivers of this nonstationarity is essential for projecting how forests will respond to continued warming and drying. However, the extent to which landscape physiography in mountain systems structures nonstationarity remains unresolved. Here, we used tree‐ring records to quantify how topography conditioned radial‐growth responses of two regionally dominant subalpine conifer species to synoptic climate variability, and the temporal stability of these relationships, 1911–2018. We developed a novel dendrochronological dataset from 598 subalpine fir and Engelmann spruce trees stratified along gradients of elevation, radiation, and topographic convergence in a climatically coherent but topographically complex domain in the Rocky Mountains, Colorado, USA. We evaluated growth responses to monthly climate metrics, including precipitation, temperature, and the standardized precipitation evapotranspiration index (SPEI). Growth in both species correlated negatively with accumulated moisture deficit, but the strength of the relationships varied with topographic position. Spruce trees at higher elevations and in more convergent sites exhibited weaker coupling to regional moisture deficits, while fir moisture sensitivity declined marginally with heat load. Drought resistance increased with higher elevation and topographic convergence in both species, and heat resistance increased along the same gradients in fir. Many chronologies also showed strengthening moisture sensitivity over time; however, these trajectories were not well associated with topographic factors. While local physiography shaped the magnitude of growth‐climate sensitivity in subalpine forests, it did not robustly explain the temporal stability of that sensitivity. These effects suggest that the landscape characteristics that have historically buffered trees against regional moisture deficits may not govern their responses to future warming and drying. Such a divergence could entail substantial limitation to subalpine conifer tree growth in the future, with consequences for biodiversity, carbon sequestration, and water cycling."
+      ],
+      "authors": "H. Marshall Worsham, Becky Brice, Hilary Henry, Lara M. Kueppers",
+      "journal": "Global Change Biology",
+      "doi": "10.1111/gcb.71254",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "eab0be9f6a9d16099dad4e489eac4ac4e848e8b439bd7b22364552c1bc1df11b",
+      "pmcid": "PMC13918000",
+      "publishedAt": "2027-01-01",
+      "addedAt": "2027-01-01T20:32:43Z",
+      "topic": "Climate & energy",
+      "source": {
+        "id": "literature-pmc13918000",
+        "kind": "article",
+        "title": "Topography Structures Tree‐Growth Sensitivity to Climate, but Not Its Temporal Stability in Subalpine Conifer Forests",
+        "authors": "H. Marshall Worsham, Becky Brice, Hilary Henry, Lara M. Kueppers",
+        "organization": "Global Change Biology",
+        "year": "2027",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13918000/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "eab0be9f6a9d16099dad4e489eac4ac4e848e8b439bd7b22364552c1bc1df11b",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2027-01-01",
+        "doi": "10.1111/gcb.71254"
+      },
+      "lesson": {
+        "id": "literature-pmc13918000",
+        "version": 1,
+        "title": "Topography Structures Tree‐Growth Sensitivity to Climate, but Not Its Temporal Stability in Subalpine Conifer Forests",
+        "subtitle": "Open-access abstract · Global Change Biology · 2027-01-01",
+        "topic": "Climate & energy",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13918000",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Climate change is altering the environmental controls on forest growth worldwide, and accumulating evidence indicates that growth‐climate relationships are temporally unstable. Identifying the drivers of this nonstationarity is essential for projecting how forests will respond to continued warming and drying. However, the extent to which landscape physiography in mountain systems structures nonstationarity remains unresolved. Here, we used tree‐ring records to quantify how topography conditioned radial‐growth responses of two regionally dominant subalpine conifer species to synoptic climate variability, and the temporal stability of these relationships, 1911–2018. We developed a novel dendrochronological dataset from 598 subalpine fir and Engelmann spruce trees stratified along gradients of elevation, radiation, and topographic convergence in a climatically coherent but topographically complex domain in the Rocky Mountains, Colorado, USA. We evaluated growth responses to monthly climate metrics, including precipitation, temperature, and the standardized precipitation evapotranspiration index (SPEI). Growth in both species correlated negatively with accumulated moisture deficit, but the strength of the relationships varied with topographic position. Spruce trees at higher elevations and in more convergent sites exhibited weaker coupling to regional moisture deficits, while fir moisture sensitivity declined marginally with heat load. Drought resistance increased with higher elevation and topographic convergence in both species, and heat resistance increased along the same gradients in fir. Many chronologies also showed strengthening moisture sensitivity over time; however, these trajectories were not well associated with topographic factors. While local physiography shaped the magnitude of growth‐climate sensitivity in subalpine forests, it did not robustly explain the temporal stability of that sensitivity. These effects suggest that the landscape characteristics that have historically buffered trees against regional moisture deficits may not govern their responses to future warming and drying. Such a divergence could entail substantial limitation to subalpine conifer tree growth in the future, with consequences for biodiversity, carbon sequestration, and water cycling."
+        ],
+        "terms": [
+          {
+            "term": "carbon sequestration",
+            "definition": "The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+          },
+          {
+            "term": "climate sensitivity",
+            "definition": "The change in a measure of climate, often temperature, in response to a specified forcing."
+          },
+          {
+            "term": "evapotranspiration",
+            "definition": "The combined transfer of water to the atmosphere by evaporation and plant transpiration."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSuch a divergence could entail substantial limitation to subalpine conifer tree growth in the future, with consequences for biodiversity, _____, and water cycling.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "land-use change",
+                "explanation": "This is not the expression used in this sentence. A change in how an area of land is used or managed."
+              },
+              {
+                "id": "b",
+                "text": "causal inference",
+                "explanation": "This is not the expression used in this sentence. Reasoning about the effects of interventions or causes under explicit assumptions."
+              },
+              {
+                "id": "c",
+                "text": "carbon sequestration",
+                "explanation": "The original abstract uses this expression. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations."
+              },
+              {
+                "id": "d",
+                "text": "habitat fragmentation",
+                "explanation": "This is not the expression used in this sentence. The division of a continuous habitat into smaller, more isolated patches."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: carbon sequestration. The capture and storage of carbon in a reservoir such as vegetation, soil or geological formations. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nWhile local physiography shaped the magnitude of growth‐_____ in subalpine forests, it did not robustly explain the temporal stability of that sensitivity.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "particulate matter",
+                "explanation": "This is not the expression used in this sentence. A mixture of solid particles and liquid droplets suspended in air."
+              },
+              {
+                "id": "b",
+                "text": "climate sensitivity",
+                "explanation": "The original abstract uses this expression. The change in a measure of climate, often temperature, in response to a specified forcing."
+              },
+              {
+                "id": "c",
+                "text": "drought",
+                "explanation": "This is not the expression used in this sentence. A period of water shortage relative to a defined climatic, hydrological or biological reference."
+              },
+              {
+                "id": "d",
+                "text": "land-use change",
+                "explanation": "This is not the expression used in this sentence. A change in how an area of land is used or managed."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: climate sensitivity. The change in a measure of climate, often temperature, in response to a specified forcing. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nClimate change is altering the environmental controls on forest growth worldwide, and accumulating evidence indicates that growth‐climate relationships are temporally unstable. Identifying the drivers of this nonstationarity is essential for projecting how forests will respond to continued warming and drying. However, the extent to which landscape physiography in mountain systems structures nonstationarity remains unresolved. Here, we used tree‐ring records to quantify how topography conditioned radial‐growth responses of two regionally dominant subalpine conifer species to synoptic climate variability, and the temporal stability of these relationships, 1911–2018. We developed a novel dendrochronological dataset from 598 subalpine fir and Engelmann spruce trees stratified along gradients of elevation, radiation, and topographic convergence in a climatically coherent but topographically complex domain in the Rocky Mountains, Colorado, USA. We evaluated growth responses to monthly climate metrics, including precipitation, temperature, and the standardized precipitation evapotranspiration index (SPEI). Growth in both species correlated negatively with accumulated moisture deficit, but the strength of the relationships varied with topographic position. Spruce trees at higher elevations and in more convergent sites exhibited weaker coupling to regional moisture deficits, while fir moisture sensitivity declined marginally with heat load. Drought resistance increased with higher elevation and topographic convergence in both species, and heat resistance increased along the same gradients in fir. Many chronologies also showed strengthening moisture sensitivity over time; however, these trajectories were not well associated with topographic factors. While local physiography shaped the magnitude of growth‐climate sensitivity in subalpine forests, it did not robustly explain the temporal stability of that sensitivity. These effects suggest that the landscape characteristics that have historically buffered trees against regional moisture deficits may not govern their responses to future warming and drying. Such a divergence could entail substantial limitation to subalpine conifer tree growth in the future, with consequences for biodiversity, carbon sequestration, and water cycling.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2027-01-01",
+        "addedAt": "2027-01-01T20:32:43Z"
+      }
+    },
+    {
+      "title": "A DNA Barcode Reference Library for Microgastroid‐Complex Parasitoid Wasps (Hymenoptera: Braconidae) From the Megadiverse Tropical Fauna of Malaysia",
+      "paragraphs": [
+        "Microgastroid‐complex braconid wasps are hyperdiverse parasitoids of Lepidoptera, yet their DNA barcode diversity in tropical Asia remains poorly documented. We assembled a curated cytochrome c oxidase subunit I (COI) reference library for Malaysian representatives of four currently recorded subfamilies: Cardiochilinae, Cheloninae, Microgastrinae and Miracinae. Following taxonomic standardization, sequence‐quality filtering and metadata validation, the dataset contained 486 records, including 474 COI records used for Barcode Index Number (BIN) analysis. These sequences represented 163 BINs, 394 haplotypes, 23 genera and four subfamilies. Microgastrinae dominated the dataset, whereas Cheloninae, Miracinae and Cardiochilinae provided smaller fractions of diversity. BIN richness was concentrated in genera such as Glyptapanteles, Apanteles, Chelonus, Neoclarkinella, Diolcogaster and Cotesia. BIN‐accumulation curves and non‐parametric richness estimators indicated pronounced undersampling with Chao1 projections approaching 306 BINs and a high proportion of singleton BINs (n = 88). Spatial analyses across four core localities revealed strong faunal turnover, characterized by extensive site‐restricted diversity (121 BINs) and limited haplotype sharing among localities. Haplotype richness increased positively with BIN richness at the genus level and with record abundance as the BIN level, indicating substantial mitochondrial structuring across the assemblage. Barcode‐gap analyses of 459 quality‐filtered COI sequences recovered clear inter‐ versus intra‐BIN divergence for 154 of 155 assessed BINs, indicating separation among the evaluated COI‐defined BINs, without establishing independently validated species boundaries. Collectively, this reference library provides a robust baseline for integrative taxonomy, biodiversity monitoring, and future ecological, biogeographic and host‐associated studies of Malaysian microgastroid parasitoids."
+      ],
+      "authors": "Mostafa Ghafouri Moghaddam, Diana Carolina Arias‐Penna, Paul D. N. Hebert, Minoo Heidari Latibari, Buntika A. Butcher, Salmah Yaakop",
+      "journal": "Molecular Ecology Resources",
+      "doi": "10.1111/1755-0998.70249",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "408dc0addaabb83605670102b5d96be6b6faabff0dd042416a0dd2faf0f26bce",
+      "pmcid": "PMC13878644",
+      "publishedAt": "2027-01-01",
+      "addedAt": "2027-01-01T20:32:43Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13878644",
+        "kind": "article",
+        "title": "A DNA Barcode Reference Library for Microgastroid‐Complex Parasitoid Wasps (Hymenoptera: Braconidae) From the Megadiverse Tropical Fauna of Malaysia",
+        "authors": "Mostafa Ghafouri Moghaddam, Diana Carolina Arias‐Penna, Paul D. N. Hebert, Minoo Heidari Latibari, Buntika A. Butcher, Salmah Yaakop",
+        "organization": "Molecular Ecology Resources",
+        "year": "2027",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878644/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "408dc0addaabb83605670102b5d96be6b6faabff0dd042416a0dd2faf0f26bce",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2027-01-01",
+        "doi": "10.1111/1755-0998.70249"
+      },
+      "lesson": {
+        "id": "literature-pmc13878644",
+        "version": 1,
+        "title": "A DNA Barcode Reference Library for Microgastroid‐Complex Parasitoid Wasps (Hymenoptera: Braconidae) From the Megadiverse Tropical Fauna of Malaysia",
+        "subtitle": "Open-access abstract · Molecular Ecology Resources · 2027-01-01",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13878644",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Microgastroid‐complex braconid wasps are hyperdiverse parasitoids of Lepidoptera, yet their DNA barcode diversity in tropical Asia remains poorly documented. We assembled a curated cytochrome c oxidase subunit I (COI) reference library for Malaysian representatives of four currently recorded subfamilies: Cardiochilinae, Cheloninae, Microgastrinae and Miracinae. Following taxonomic standardization, sequence‐quality filtering and metadata validation, the dataset contained 486 records, including 474 COI records used for Barcode Index Number (BIN) analysis. These sequences represented 163 BINs, 394 haplotypes, 23 genera and four subfamilies. Microgastrinae dominated the dataset, whereas Cheloninae, Miracinae and Cardiochilinae provided smaller fractions of diversity. BIN richness was concentrated in genera such as Glyptapanteles, Apanteles, Chelonus, Neoclarkinella, Diolcogaster and Cotesia. BIN‐accumulation curves and non‐parametric richness estimators indicated pronounced undersampling with Chao1 projections approaching 306 BINs and a high proportion of singleton BINs (n = 88). Spatial analyses across four core localities revealed strong faunal turnover, characterized by extensive site‐restricted diversity (121 BINs) and limited haplotype sharing among localities. Haplotype richness increased positively with BIN richness at the genus level and with record abundance as the BIN level, indicating substantial mitochondrial structuring across the assemblage. Barcode‐gap analyses of 459 quality‐filtered COI sequences recovered clear inter‐ versus intra‐BIN divergence for 154 of 155 assessed BINs, indicating separation among the evaluated COI‐defined BINs, without establishing independently validated species boundaries. Collectively, this reference library provides a robust baseline for integrative taxonomy, biodiversity monitoring, and future ecological, biogeographic and host‐associated studies of Malaysian microgastroid parasitoids."
+        ],
+        "terms": [
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "baseline",
+            "definition": "A reference state or period against which a change is assessed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nCollectively, this reference library provides a robust baseline for integrative taxonomy, _____ monitoring, and future ecological, biogeographic and host‐associated studies of Malaysian microgastroid parasitoids.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "b",
+                "text": "regression analysis",
+                "explanation": "This is not the expression used in this sentence. Statistical modeling of the relationship between a response and explanatory variables."
+              },
+              {
+                "id": "c",
+                "text": "random forest",
+                "explanation": "This is not the expression used in this sentence. An ensemble method that combines predictions from multiple decision trees."
+              },
+              {
+                "id": "d",
+                "text": "leaching",
+                "explanation": "This is not the expression used in this sentence. Movement of dissolved material through soil with draining water."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nCollectively, this reference library provides a robust _____ for integrative taxonomy, biodiversity monitoring, and future ecological, biogeographic and host‐associated studies of Malaysian microgastroid parasitoids.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "tipping point",
+                "explanation": "This is not the expression used in this sentence. A threshold beyond which a system may shift into a substantially different state."
+              },
+              {
+                "id": "b",
+                "text": "crop residues",
+                "explanation": "This is not the expression used in this sentence. Plant material remaining after crop production or harvest."
+              },
+              {
+                "id": "c",
+                "text": "census",
+                "explanation": "This is not the expression used in this sentence. A data collection exercise intended to cover the whole population of interest."
+              },
+              {
+                "id": "d",
+                "text": "baseline",
+                "explanation": "The original abstract uses this expression. A reference state or period against which a change is assessed."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: baseline. A reference state or period against which a change is assessed. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nMicrogastroid‐complex braconid wasps are hyperdiverse parasitoids of Lepidoptera, yet their DNA barcode diversity in tropical Asia remains poorly documented. We assembled a curated cytochrome c oxidase subunit I (COI) reference library for Malaysian representatives of four currently recorded subfamilies: Cardiochilinae, Cheloninae, Microgastrinae and Miracinae. Following taxonomic standardization, sequence‐quality filtering and metadata validation, the dataset contained 486 records, including 474 COI records used for Barcode Index Number (BIN) analysis. These sequences represented 163 BINs, 394 haplotypes, 23 genera and four subfamilies. Microgastrinae dominated the dataset, whereas Cheloninae, Miracinae and Cardiochilinae provided smaller fractions of diversity. BIN richness was concentrated in genera such as Glyptapanteles, Apanteles, Chelonus, Neoclarkinella, Diolcogaster and Cotesia. BIN‐accumulation curves and non‐parametric richness estimators indicated pronounced undersampling with Chao1 projections approaching 306 BINs and a high proportion of singleton BINs (n = 88). Spatial analyses across four core localities revealed strong faunal turnover, characterized by extensive site‐restricted diversity (121 BINs) and limited haplotype sharing among localities. Haplotype richness increased positively with BIN richness at the genus level and with record abundance as the BIN level, indicating substantial mitochondrial structuring across the assemblage. Barcode‐gap analyses of 459 quality‐filtered COI sequences recovered clear inter‐ versus intra‐BIN divergence for 154 of 155 assessed BINs, indicating separation among the evaluated COI‐defined BINs, without establishing independently validated species boundaries. Collectively, this reference library provides a robust baseline for integrative taxonomy, biodiversity monitoring, and future ecological, biogeographic and host‐associated studies of Malaysian microgastroid parasitoids.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2027-01-01",
+        "addedAt": "2027-01-01T20:32:43Z"
+      }
     }
   ],
   "vocabulary": [
@@ -19646,9 +20091,46 @@
       "evidence": "SQI values ranged from 34.37% (Tenesolo, A2D2) to 42.54% (Koting-Sa-ha Ramosetsana, A5D5), with enzyme activities declining and soil organic carbon increasing along the altitudinal gradient.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-c0f9c7646ec362d526a9",
+      "term": "climate sensitivity",
+      "meaning": "The change in a measure of climate, often temperature, in response to a specified forcing.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "While local physiography shaped the magnitude of growth‐climate sensitivity in subalpine forests, it did not robustly explain the temporal stability of that sensitivity.",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13918000",
+      "location": "Abstract · paragraph 1",
+      "evidence": "While local physiography shaped the magnitude of growth‐climate sensitivity in subalpine forests, it did not robustly explain the temporal stability of that sensitivity.",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2027-01-01T20:32:43Z",
+      "added": 3,
+      "total": 129,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 283,
+        "xmlInspected": 13,
+        "cachedSkipped": 2,
+        "unavailable": 0,
+        "ineligible": 5,
+        "duplicate": 0,
+        "insufficientTerms": 5,
+        "passes": 1
+      }
+    },
     {
       "checkedAt": "2026-12-31T20:20:37Z",
       "added": 3,
@@ -20112,411 +20594,11 @@
         "insufficientTerms": 12,
         "passes": 2
       }
-    },
-    {
-      "checkedAt": "2026-11-26T21:57:40Z",
-      "added": 3,
-      "total": 71,
-      "vocabularyAdded": 1,
-      "screening": {
-        "candidates": 280,
-        "xmlInspected": 44,
-        "cachedSkipped": 166,
-        "unavailable": 0,
-        "ineligible": 31,
-        "duplicate": 0,
-        "insufficientTerms": 10,
-        "passes": 2
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13798131",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13801130",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13802032",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13808627",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13821011",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13823023",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13823048",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13825009",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13835014",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13835152",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13844298",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13844766",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13845051",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13846191",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13846330",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13854395",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13854493",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13856576",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13857335",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13857969",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13857988",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13859481",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13861516",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13876121",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13879065",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13882061",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13893333",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13893554",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13893588",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13893611",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13893681",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13893984",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13894657",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13895328",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13895871",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13896174",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13896314",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13896606",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13896700",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13896730",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13896743",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13898254",
-        "checkedAt": "2026-12-25T11:44:13Z"
-      },
-      {
-        "pmcid": "PMC13794228",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13794417",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13798692",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13800147",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13801049",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13801290",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13801638",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13806472",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13806704",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13807802",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13807983",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13808625",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13812141",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13813022",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13820148",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13821576",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13823554",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13825822",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13831729",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13836670",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13839123",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13839414",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13839483",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13840409",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13849090",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13849311",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13849437",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13850044",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13850513",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13851050",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13853164",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13858081",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13858497",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13861655",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13863524",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13864891",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13865553",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13871346",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13871945",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13877213",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13882642",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13882799",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13894677",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13895276",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13895988",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13896469",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13896472",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13896666",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13896811",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13896879",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13897959",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13898187",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13898373",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
-      {
-        "pmcid": "PMC13899016",
-        "checkedAt": "2026-12-25T19:03:28Z"
-      },
       {
         "pmcid": "PMC13854402",
         "checkedAt": "2026-12-26T05:45:57Z"
@@ -21144,6 +21226,46 @@
       {
         "pmcid": "PMC13926121",
         "checkedAt": "2026-12-31T20:20:37Z"
+      },
+      {
+        "pmcid": "PMC13849301",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13879614",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13915955",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13917675",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13920278",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13920326",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13926650",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13931518",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13931551",
+        "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC7619771",
+        "checkedAt": "2027-01-01T20:32:43Z"
       }
     ]
   }
