@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2027-01-01T20:32:43Z",
-  "lastAddedAt": "2027-01-01T20:32:43Z",
+  "lastCheckedAt": "2027-01-02T18:45:25Z",
+  "lastAddedAt": "2027-01-02T18:45:25Z",
   "articles": [
     {
       "title": "Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll",
@@ -19018,6 +19018,451 @@
         "publishedAt": "2027-01-01",
         "addedAt": "2027-01-01T20:32:43Z"
       }
+    },
+    {
+      "title": "Soil-sensing IoT and cloud platforms for carbon-smart straw return monitoring, modeling, and decision support",
+      "paragraphs": [
+        "Straw return, the incorporation or retention of crop residue after harvest, is one of the few management practices that can rebuild soil organic carbon (SOC) in intensive cropping systems while sustaining yields. The carbon gains attributed to it are increasingly counted in climate policy and in carbon markets, yet the amounts claimed often exceed what measurement and verification can support. Work bearing on the problem is scattered across three communities, soil-sensing hardware, soil-carbon modeling, and agronomic decision support tied to carbon accounting, and each is usually studied on its own. The plant-soil processes that link residue input to stabilized carbon are rarely represented explicitly in any of them. This review treats carbon-smart straw return as a property of an end-to-end chain rather than of a single component, and organizes the evidence around three coupling dimensions: sensor-to-model fidelity, model-to-decision actionability, and decision-to-sensor feedback. Three sensing families are examined, in-situ wireless nodes, proximal spectroscopy, and remote sensing with digital soil mapping, with attention to how each contributes error that no downstream layer removes. Edge-cloud platforms are assessed as the data-to-model backbone, process-based and hybrid machine-learning models as representations of residue decomposition, microbial turnover and carbon stabilization, and decision support and digital monitoring, reporting and verification (MRV) systems as the loop that re-specifies sensing requirements. The evidence is asymmetric. Non-dispersive infrared (NDIR) carbon dioxide probes, long-range wide-area network (LoRaWAN) links, RothC-type models and hybrid process-machine-learning estimators are mature and field-validated; integrated pipelines remain at proof-of-concept. Three integration gaps account for most of the distance, sensor-model data standardization, real-time assimilation of noisy sensor streams, and unified platforms that serve both farmers and carbon markets. A four-stage research roadmap closes the review, arguing that progress will come less from better components in isolation than from tighter feedback between what is measured in the field and how the crop and soil are managed."
+      ],
+      "authors": "Tao Tong, Younan Ouyang, Fanrong Zeng, Qingxia Wang, Yinge Wei, Shuzhen Ye, Zhijuan Ji, Yanli Wang, Shun-an Zheng",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2049804",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "2da267e6dce2e4c424ae8f15c997bb17383179fda3c17b4bee1f03abaf5b629f",
+      "pmcid": "PMC13930616",
+      "publishedAt": "2026-12-17",
+      "addedAt": "2027-01-02T18:45:25Z",
+      "topic": "Research methods",
+      "source": {
+        "id": "literature-pmc13930616",
+        "kind": "article",
+        "title": "Soil-sensing IoT and cloud platforms for carbon-smart straw return monitoring, modeling, and decision support",
+        "authors": "Tao Tong, Younan Ouyang, Fanrong Zeng, Qingxia Wang, Yinge Wei, Shuzhen Ye, Zhijuan Ji, Yanli Wang, Shun-an Zheng",
+        "organization": "Frontiers in Microbiology",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13930616/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "2da267e6dce2e4c424ae8f15c997bb17383179fda3c17b4bee1f03abaf5b629f",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-17",
+        "doi": "10.3389/fmicb.2026.2049804"
+      },
+      "lesson": {
+        "id": "literature-pmc13930616",
+        "version": 1,
+        "title": "Soil-sensing IoT and cloud platforms for carbon-smart straw return monitoring, modeling, and decision support",
+        "subtitle": "Open-access abstract · Frontiers in Microbiology · 2026-12-17",
+        "topic": "Research methods",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13930616",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Straw return, the incorporation or retention of crop residue after harvest, is one of the few management practices that can rebuild soil organic carbon (SOC) in intensive cropping systems while sustaining yields. The carbon gains attributed to it are increasingly counted in climate policy and in carbon markets, yet the amounts claimed often exceed what measurement and verification can support. Work bearing on the problem is scattered across three communities, soil-sensing hardware, soil-carbon modeling, and agronomic decision support tied to carbon accounting, and each is usually studied on its own. The plant-soil processes that link residue input to stabilized carbon are rarely represented explicitly in any of them. This review treats carbon-smart straw return as a property of an end-to-end chain rather than of a single component, and organizes the evidence around three coupling dimensions: sensor-to-model fidelity, model-to-decision actionability, and decision-to-sensor feedback. Three sensing families are examined, in-situ wireless nodes, proximal spectroscopy, and remote sensing with digital soil mapping, with attention to how each contributes error that no downstream layer removes. Edge-cloud platforms are assessed as the data-to-model backbone, process-based and hybrid machine-learning models as representations of residue decomposition, microbial turnover and carbon stabilization, and decision support and digital monitoring, reporting and verification (MRV) systems as the loop that re-specifies sensing requirements. The evidence is asymmetric. Non-dispersive infrared (NDIR) carbon dioxide probes, long-range wide-area network (LoRaWAN) links, RothC-type models and hybrid process-machine-learning estimators are mature and field-validated; integrated pipelines remain at proof-of-concept. Three integration gaps account for most of the distance, sensor-model data standardization, real-time assimilation of noisy sensor streams, and unified platforms that serve both farmers and carbon markets. A four-stage research roadmap closes the review, arguing that progress will come less from better components in isolation than from tighter feedback between what is measured in the field and how the crop and soil are managed."
+        ],
+        "terms": [
+          {
+            "term": "soil organic carbon",
+            "definition": "Carbon contained in organic material in soil."
+          },
+          {
+            "term": "carbon dioxide",
+            "definition": "The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+          },
+          {
+            "term": "remote sensing",
+            "definition": "Obtaining information about a target without direct contact, commonly using satellite or airborne sensors."
+          },
+          {
+            "term": "feedback",
+            "definition": "A process in which a system's response influences the conditions driving that response."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nStraw return, the incorporation or retention of crop residue after harvest, is one of the few management practices that can rebuild _____ (SOC) in intensive cropping systems while sustaining yields.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "soil organic carbon",
+                "explanation": "The original abstract uses this expression. Carbon contained in organic material in soil."
+              },
+              {
+                "id": "b",
+                "text": "sustainability",
+                "explanation": "This is not the expression used in this sentence. The capacity to maintain environmental, social or economic conditions over time within stated constraints."
+              },
+              {
+                "id": "c",
+                "text": "phenology",
+                "explanation": "This is not the expression used in this sentence. The timing of recurring biological events and their relationship to environmental conditions."
+              },
+              {
+                "id": "d",
+                "text": "sensitivity analysis",
+                "explanation": "This is not the expression used in this sentence. Examining how a result responds to changes in selected inputs or assumptions."
+              }
+            ],
+            "correct": "a",
+            "explanation": "Source expression: soil organic carbon. Carbon contained in organic material in soil. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nNon-dispersive infrared (NDIR) _____ probes, long-range wide-area network (LoRaWAN) links, RothC-type models and hybrid process-machine-learning estimators are mature and field-validated; integrated pipelines remain at proof-of-concept.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "survey data",
+                "explanation": "This is not the expression used in this sentence. Information collected through an organised survey."
+              },
+              {
+                "id": "b",
+                "text": "effect size",
+                "explanation": "This is not the expression used in this sentence. A quantitative measure of the magnitude of a difference or association."
+              },
+              {
+                "id": "c",
+                "text": "stationary combustion",
+                "explanation": "This is not the expression used in this sentence. Fuel burning in stationary equipment or installations."
+              },
+              {
+                "id": "d",
+                "text": "carbon dioxide",
+                "explanation": "The original abstract uses this expression. The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: carbon dioxide. The greenhouse gas CO₂, including emissions from fuel carbon oxidation. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nStraw return, the incorporation or retention of crop residue after harvest, is one of the few management practices that can rebuild soil organic carbon (SOC) in intensive cropping systems while sustaining yields. The carbon gains attributed to it are increasingly counted in climate policy and in carbon markets, yet the amounts claimed often exceed what measurement and verification can support. Work bearing on the problem is scattered across three communities, soil-sensing hardware, soil-carbon modeling, and agronomic decision support tied to carbon accounting, and each is usually studied on its own. The plant-soil processes that link residue input to stabilized carbon are rarely represented explicitly in any of them. This review treats carbon-smart straw return as a property of an end-to-end chain rather than of a single component, and organizes the evidence around three coupling dimensions: sensor-to-model fidelity, model-to-decision actionability, and decision-to-sensor feedback. Three sensing families are examined, in-situ wireless nodes, proximal spectroscopy, and remote sensing with digital soil mapping, with attention to how each contributes error that no downstream layer removes. Edge-cloud platforms are assessed as the data-to-model backbone, process-based and hybrid machine-learning models as representations of residue decomposition, microbial turnover and carbon stabilization, and decision support and digital monitoring, reporting and verification (MRV) systems as the loop that re-specifies sensing requirements. The evidence is asymmetric. Non-dispersive infrared (NDIR) carbon dioxide probes, long-range wide-area network (LoRaWAN) links, RothC-type models and hybrid process-machine-learning estimators are mature and field-validated; integrated pipelines remain at proof-of-concept. Three integration gaps account for most of the distance, sensor-model data standardization, real-time assimilation of noisy sensor streams, and unified platforms that serve both farmers and carbon markets. A four-stage research roadmap closes the review, arguing that progress will come less from better components in isolation than from tighter feedback between what is measured in the field and how the crop and soil are managed.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-17",
+        "addedAt": "2027-01-02T18:45:25Z"
+      }
+    },
+    {
+      "title": "Protected Areas Overlap Most Amphibian and Reptile Hotspots but Cover Only a Small Part of Them",
+      "paragraphs": [
+        "Protected areas are often evaluated by whether they overlap areas of high species richness, but overlap alone says little about how much of a hotspot is actually protected. We combined about 15.9 million occurrence records of amphibians and reptiles from the Global Biodiversity Information Facility (GBIF), reduced to 8.9 million unique records of 15,127 species after cleaning, in a 0.5° grid to compare observed species richness, weighted endemism, and protected area coverage. Unlike earlier global assessments based on expert range maps or distribution models, the analysis uses occurrence records for both groups, measures the proportion of each cell covered by protected areas, and tests the congruence between richness and endemism hotspots against a null model. Most hotspot cells intersected at least one protected area (73%–87%), but only 16%–20% had at least 30% of their area protected, and the mean protected fraction of hotspots (14%–17%) was only slightly higher than that of all analyzed cells (11%). Endemism hotspots were not less protected than richness hotspots, and amphibians and reptiles showed similar coverage. Richness and endemism hotspots coincided far more often than expected by chance: more than half of the richness hotspots of each group were also endemism hotspots (standardized effect size, SES, 79–89). About half of these shared hotspots had less than 10% of their area protected, mainly in South and Central America, tropical Africa, and Southeast Asia. Observed richness was strongly correlated with sampling effort, and sampling‐standardized hotspots were more tropical, but coverage was similar under this and other sensitivity analyses, including weighted endemism recalculated with range sizes from expert range maps. Progress towards the 30 × 30 target of the Kunming–Montreal Global Biodiversity Framework should be assessed by how much of each hotspot is covered, not by whether a hotspot is touched by a protected area."
+      ],
+      "authors": "Muammer Kurnaz, Mehmet K. Şahin",
+      "journal": "Ecology and Evolution",
+      "doi": "10.1002/ece3.75014",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "d184e8627369eb5059ae10b0d5faa1358e7a826bfdcabfdefe0a3e92f502a4ca",
+      "pmcid": "PMC13920665",
+      "publishedAt": "2026-12-29",
+      "addedAt": "2027-01-02T18:45:25Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13920665",
+        "kind": "article",
+        "title": "Protected Areas Overlap Most Amphibian and Reptile Hotspots but Cover Only a Small Part of Them",
+        "authors": "Muammer Kurnaz, Mehmet K. Şahin",
+        "organization": "Ecology and Evolution",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13920665/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "d184e8627369eb5059ae10b0d5faa1358e7a826bfdcabfdefe0a3e92f502a4ca",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-29",
+        "doi": "10.1002/ece3.75014"
+      },
+      "lesson": {
+        "id": "literature-pmc13920665",
+        "version": 1,
+        "title": "Protected Areas Overlap Most Amphibian and Reptile Hotspots but Cover Only a Small Part of Them",
+        "subtitle": "Open-access abstract · Ecology and Evolution · 2026-12-29",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13920665",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Protected areas are often evaluated by whether they overlap areas of high species richness, but overlap alone says little about how much of a hotspot is actually protected. We combined about 15.9 million occurrence records of amphibians and reptiles from the Global Biodiversity Information Facility (GBIF), reduced to 8.9 million unique records of 15,127 species after cleaning, in a 0.5° grid to compare observed species richness, weighted endemism, and protected area coverage. Unlike earlier global assessments based on expert range maps or distribution models, the analysis uses occurrence records for both groups, measures the proportion of each cell covered by protected areas, and tests the congruence between richness and endemism hotspots against a null model. Most hotspot cells intersected at least one protected area (73%–87%), but only 16%–20% had at least 30% of their area protected, and the mean protected fraction of hotspots (14%–17%) was only slightly higher than that of all analyzed cells (11%). Endemism hotspots were not less protected than richness hotspots, and amphibians and reptiles showed similar coverage. Richness and endemism hotspots coincided far more often than expected by chance: more than half of the richness hotspots of each group were also endemism hotspots (standardized effect size, SES, 79–89). About half of these shared hotspots had less than 10% of their area protected, mainly in South and Central America, tropical Africa, and Southeast Asia. Observed richness was strongly correlated with sampling effort, and sampling‐standardized hotspots were more tropical, but coverage was similar under this and other sensitivity analyses, including weighted endemism recalculated with range sizes from expert range maps. Progress towards the 30 × 30 target of the Kunming–Montreal Global Biodiversity Framework should be assessed by how much of each hotspot is covered, not by whether a hotspot is touched by a protected area."
+        ],
+        "terms": [
+          {
+            "term": "species richness",
+            "definition": "The number of different species present in a defined area or sample."
+          },
+          {
+            "term": "effect size",
+            "definition": "A quantitative measure of the magnitude of a difference or association."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nProtected areas are often evaluated by whether they overlap areas of high _____, but overlap alone says little about how much of a hotspot is actually protected.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "restoration",
+                "explanation": "This is not the expression used in this sentence. Actions intended to assist the recovery of a degraded ecosystem or system."
+              },
+              {
+                "id": "b",
+                "text": "radiative forcing",
+                "explanation": "This is not the expression used in this sentence. A change in the net energy flux in the Earth system caused by a specified driver."
+              },
+              {
+                "id": "c",
+                "text": "remote sensing",
+                "explanation": "This is not the expression used in this sentence. Obtaining information about a target without direct contact, commonly using satellite or airborne sensors."
+              },
+              {
+                "id": "d",
+                "text": "species richness",
+                "explanation": "The original abstract uses this expression. The number of different species present in a defined area or sample."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: species richness. The number of different species present in a defined area or sample. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nRichness and endemism hotspots coincided far more often than expected by chance: more than half of the richness hotspots of each group were also endemism hotspots (standardized _____, SES, 79–89).",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "carbon dioxide",
+                "explanation": "This is not the expression used in this sentence. The greenhouse gas CO₂, including emissions from fuel carbon oxidation."
+              },
+              {
+                "id": "b",
+                "text": "crop residues",
+                "explanation": "This is not the expression used in this sentence. Plant material remaining after crop production or harvest."
+              },
+              {
+                "id": "c",
+                "text": "effect size",
+                "explanation": "The original abstract uses this expression. A quantitative measure of the magnitude of a difference or association."
+              },
+              {
+                "id": "d",
+                "text": "neural network",
+                "explanation": "This is not the expression used in this sentence. A computational model built from connected units whose parameters are adjusted using data."
+              }
+            ],
+            "correct": "c",
+            "explanation": "Source expression: effect size. A quantitative measure of the magnitude of a difference or association. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nProtected areas are often evaluated by whether they overlap areas of high species richness, but overlap alone says little about how much of a hotspot is actually protected. We combined about 15.9 million occurrence records of amphibians and reptiles from the Global Biodiversity Information Facility (GBIF), reduced to 8.9 million unique records of 15,127 species after cleaning, in a 0.5° grid to compare observed species richness, weighted endemism, and protected area coverage. Unlike earlier global assessments based on expert range maps or distribution models, the analysis uses occurrence records for both groups, measures the proportion of each cell covered by protected areas, and tests the congruence between richness and endemism hotspots against a null model. Most hotspot cells intersected at least one protected area (73%–87%), but only 16%–20% had at least 30% of their area protected, and the mean protected fraction of hotspots (14%–17%) was only slightly higher than that of all analyzed cells (11%). Endemism hotspots were not less protected than richness hotspots, and amphibians and reptiles showed similar coverage. Richness and endemism hotspots coincided far more often than expected by chance: more than half of the richness hotspots of each group were also endemism hotspots (standardized effect size, SES, 79–89). About half of these shared hotspots had less than 10% of their area protected, mainly in South and Central America, tropical Africa, and Southeast Asia. Observed richness was strongly correlated with sampling effort, and sampling‐standardized hotspots were more tropical, but coverage was similar under this and other sensitivity analyses, including weighted endemism recalculated with range sizes from expert range maps. Progress towards the 30 × 30 target of the Kunming–Montreal Global Biodiversity Framework should be assessed by how much of each hotspot is covered, not by whether a hotspot is touched by a protected area.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-29",
+        "addedAt": "2027-01-02T18:45:25Z"
+      }
+    },
+    {
+      "title": "Understanding plant physiological responses to global change: mechanisms, trends, and ecological and agricultural implications",
+      "paragraphs": [
+        "Global change, encompassing modifications in the spatio-temporal variability of a wide range of environmental variables, as well as the frequency and severity of weather and climate extremes, is reshaping ecosystems worldwide and posing major challenges to plant growth, biodiversity, food security, and safety. Plants are particularly sensitive to multiple stressors, including natural hazards, rising atmospheric CO2, pollution, land-use changes, heatwaves, droughts, floods, landslides, hailfall, increased UV-B radiation, tropospheric ozone, or heavy metal pollution, all of which may disrupt physiological processes such as photosynthesis, nutrient uptake, and antioxidant defenses. Although elevated CO2 may transiently enhance photosynthesis and water-use efficiency in C3 plants, these benefits are frequently limited by nutrient availability and other environmental constraints. Simultaneously, biodiversity is declining at unprecedented rates, threatening ecosystem multifunctionality, resilience, and the provision of essential ecosystem services to humanity. Evidence demonstrates that species complementarity is vital to maintaining ecosystem functions under variable conditions, yet implemented conservation and adaptation strategies remain insufficiently effective and efficient. Global change may also enhance biotic pressures, under shifting pest dynamics, diseases, and altered competition, thus further destabilizing natural and agricultural systems. This review synthesizes current knowledge on plant ecophysiological responses to global change, highlights key controversies and uncertainties, and explores ecological and agricultural implications. We argue that integrating physiological mechanisms with conservation planning and adaptive management is critical to safeguarding plant biodiversity, ecosystem resilience, and sustainable crop production under rapidly changing environmental conditions."
+      ],
+      "authors": "Berta Gonçalves, Lia-Tânia Dinis, Ivo Oliveira, Sandra Pereira, Miguel Baltazar, Hélder Fraga, João A. Santos, Mário Santos, José Moutinho-Pereira",
+      "journal": "Frontiers in Plant Science",
+      "doi": "10.3389/fpls.2026.1997519",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "abstractSha256": "d9471296b6a6901d4aef4415689551527e1ecd071f4715a8a2ad8e076bcc2f5e",
+      "pmcid": "PMC13911915",
+      "publishedAt": "2026-12-11",
+      "addedAt": "2027-01-02T18:45:25Z",
+      "topic": "Ecology & biodiversity",
+      "source": {
+        "id": "literature-pmc13911915",
+        "kind": "article",
+        "title": "Understanding plant physiological responses to global change: mechanisms, trends, and ecological and agricultural implications",
+        "authors": "Berta Gonçalves, Lia-Tânia Dinis, Ivo Oliveira, Sandra Pereira, Miguel Baltazar, Hélder Fraga, João A. Santos, Mário Santos, José Moutinho-Pereira",
+        "organization": "Frontiers in Plant Science",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13911915/",
+        "scope": "Abstract only. Full-text methods and claims have not been reviewed by Fieldnotes.",
+        "evidence": "Automatically extracted from Europe PMC XML; literal term occurrences and explicit reuse license checked. No independent scientific review.",
+        "revision": "d9471296b6a6901d4aef4415689551527e1ecd071f4715a8a2ad8e076bcc2f5e",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "publishedAt": "2026-12-11",
+        "doi": "10.3389/fpls.2026.1997519"
+      },
+      "lesson": {
+        "id": "literature-pmc13911915",
+        "version": 1,
+        "title": "Understanding plant physiological responses to global change: mechanisms, trends, and ecological and agricultural implications",
+        "subtitle": "Open-access abstract · Frontiers in Plant Science · 2026-12-11",
+        "topic": "Ecology & biodiversity",
+        "level": "Advanced",
+        "sourceId": "literature-pmc13911915",
+        "location": "Publisher abstract distributed through Europe PMC (verbatim text; paragraph labels added).",
+        "paragraphs": [
+          "Global change, encompassing modifications in the spatio-temporal variability of a wide range of environmental variables, as well as the frequency and severity of weather and climate extremes, is reshaping ecosystems worldwide and posing major challenges to plant growth, biodiversity, food security, and safety. Plants are particularly sensitive to multiple stressors, including natural hazards, rising atmospheric CO2, pollution, land-use changes, heatwaves, droughts, floods, landslides, hailfall, increased UV-B radiation, tropospheric ozone, or heavy metal pollution, all of which may disrupt physiological processes such as photosynthesis, nutrient uptake, and antioxidant defenses. Although elevated CO2 may transiently enhance photosynthesis and water-use efficiency in C3 plants, these benefits are frequently limited by nutrient availability and other environmental constraints. Simultaneously, biodiversity is declining at unprecedented rates, threatening ecosystem multifunctionality, resilience, and the provision of essential ecosystem services to humanity. Evidence demonstrates that species complementarity is vital to maintaining ecosystem functions under variable conditions, yet implemented conservation and adaptation strategies remain insufficiently effective and efficient. Global change may also enhance biotic pressures, under shifting pest dynamics, diseases, and altered competition, thus further destabilizing natural and agricultural systems. This review synthesizes current knowledge on plant ecophysiological responses to global change, highlights key controversies and uncertainties, and explores ecological and agricultural implications. We argue that integrating physiological mechanisms with conservation planning and adaptive management is critical to safeguarding plant biodiversity, ecosystem resilience, and sustainable crop production under rapidly changing environmental conditions."
+        ],
+        "terms": [
+          {
+            "term": "ecosystem services",
+            "definition": "Benefits people obtain from ecosystems, such as water regulation and food provision."
+          },
+          {
+            "term": "biodiversity",
+            "definition": "The variety of living organisms, including variation within species, between species and among ecosystems."
+          },
+          {
+            "term": "variability",
+            "definition": "Real differences across time, space, or members of a population."
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nSimultaneously, biodiversity is declining at unprecedented rates, threatening ecosystem multifunctionality, resilience, and the provision of essential _____ to humanity.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "functional diversity",
+                "explanation": "This is not the expression used in this sentence. Variation in the traits of organisms that influence ecosystem processes."
+              },
+              {
+                "id": "b",
+                "text": "sampling error",
+                "explanation": "This is not the expression used in this sentence. Error arising because a sample represents only part of a population."
+              },
+              {
+                "id": "c",
+                "text": "climate sensitivity",
+                "explanation": "This is not the expression used in this sentence. The change in a measure of climate, often temperature, in response to a specified forcing."
+              },
+              {
+                "id": "d",
+                "text": "ecosystem services",
+                "explanation": "The original abstract uses this expression. Benefits people obtain from ecosystems, such as water regulation and food provision."
+              }
+            ],
+            "correct": "d",
+            "explanation": "Source expression: ecosystem services. Benefits people obtain from ecosystems, such as water regulation and food provision. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q2",
+            "type": "choice",
+            "skill": "Vocabulary in source context",
+            "prompt": "Which expression completes the original abstract sentence?\n\nGlobal change, encompassing modifications in the spatio-temporal variability of a wide range of environmental variables, as well as the frequency and severity of weather and climate extremes, is reshaping ecosystems worldwide and posing major challenges to plant growth, _____, food security, and safety.",
+            "paragraphs": [
+              1
+            ],
+            "choices": [
+              {
+                "id": "a",
+                "text": "confounding",
+                "explanation": "This is not the expression used in this sentence. A distortion in an estimated association caused by a factor related to both the exposure and the outcome."
+              },
+              {
+                "id": "b",
+                "text": "biodiversity",
+                "explanation": "The original abstract uses this expression. The variety of living organisms, including variation within species, between species and among ecosystems."
+              },
+              {
+                "id": "c",
+                "text": "carbon footprint",
+                "explanation": "This is not the expression used in this sentence. An estimate of greenhouse-gas emissions associated with a defined activity, product or organisation."
+              },
+              {
+                "id": "d",
+                "text": "trophic level",
+                "explanation": "This is not the expression used in this sentence. A position in a food web defined by the source of an organism's energy."
+              }
+            ],
+            "correct": "b",
+            "explanation": "Source expression: biodiversity. The variety of living organisms, including variation within species, between species and among ecosystems. The definition is from the maintained learning glossary; the article supplies the occurrence evidence."
+          },
+          {
+            "id": "q3",
+            "type": "short",
+            "skill": "Evidence-based abstract comprehension",
+            "prompt": "In 3–5 English sentences, explain the research question and a finding or conclusion actually stated in this abstract. Support your answer with a specific detail. Identify one limitation the abstract states, or one question it leaves unanswered; label your own inference clearly.",
+            "paragraphs": [
+              1
+            ],
+            "modelAnswer": "Reference evidence — final abstract paragraph (verbatim):\n\nGlobal change, encompassing modifications in the spatio-temporal variability of a wide range of environmental variables, as well as the frequency and severity of weather and climate extremes, is reshaping ecosystems worldwide and posing major challenges to plant growth, biodiversity, food security, and safety. Plants are particularly sensitive to multiple stressors, including natural hazards, rising atmospheric CO2, pollution, land-use changes, heatwaves, droughts, floods, landslides, hailfall, increased UV-B radiation, tropospheric ozone, or heavy metal pollution, all of which may disrupt physiological processes such as photosynthesis, nutrient uptake, and antioxidant defenses. Although elevated CO2 may transiently enhance photosynthesis and water-use efficiency in C3 plants, these benefits are frequently limited by nutrient availability and other environmental constraints. Simultaneously, biodiversity is declining at unprecedented rates, threatening ecosystem multifunctionality, resilience, and the provision of essential ecosystem services to humanity. Evidence demonstrates that species complementarity is vital to maintaining ecosystem functions under variable conditions, yet implemented conservation and adaptation strategies remain insufficiently effective and efficient. Global change may also enhance biotic pressures, under shifting pest dynamics, diseases, and altered competition, thus further destabilizing natural and agricultural systems. This review synthesizes current knowledge on plant ecophysiological responses to global change, highlights key controversies and uncertainties, and explores ecological and agricultural implications. We argue that integrating physiological mechanisms with conservation planning and adaptive management is critical to safeguarding plant biodiversity, ecosystem resilience, and sustainable crop production under rapidly changing environmental conditions.\n\nUse the complete abstract to identify the research question and supporting detail. This excerpt is evidence to compare against, not a generated model essay.",
+            "rubric": [
+              "Describe the research question using information explicitly present in the abstract.",
+              "Report a stated finding or conclusion and a specific supporting detail without inventing numbers.",
+              "Separate the authors' claims from your own inferences or unanswered questions; do not assume that association proves causation."
+            ],
+            "explanation": "Compare your English answer with the abstract and checklist. This is self-assessment; no AI grade or expert review is claimed."
+          }
+        ],
+        "takeaway": "Use the full article to check methods, uncertainty and limitations before applying an abstract's findings.",
+        "evidenceType": "abstract",
+        "publishedAt": "2026-12-11",
+        "addedAt": "2027-01-02T18:45:25Z"
+      }
     }
   ],
   "vocabulary": [
@@ -20112,9 +20557,46 @@
       "evidence": "While local physiography shaped the magnitude of growth‐climate sensitivity in subalpine forests, it did not robustly explain the temporal stability of that sensitivity.",
       "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
       "contentLanguage": "en"
+    },
+    {
+      "id": "lit-term-159e70c5f38c15badeda",
+      "term": "effect size",
+      "meaning": "A quantitative measure of the magnitude of a difference or association.",
+      "explanation": "Read this expression in the linked abstract. The definition is maintained by Fieldnotes and is not a quotation or an independently reviewed terminology standard.",
+      "pos": "term",
+      "collocations": [],
+      "example": "Richness and endemism hotspots coincided far more often than expected by chance: more than half of the richness hotspots of each group were also endemism hotspots (standardized effect size, SES, 79–89).",
+      "exampleKind": "quotation",
+      "translation": "",
+      "topic": "学术表达",
+      "difficulty": "进阶",
+      "related": "",
+      "variants": [],
+      "verification": "verified",
+      "sourceId": "literature-pmc13920665",
+      "location": "Abstract · paragraph 1",
+      "evidence": "Richness and endemism hotspots coincided far more often than expected by chance: more than half of the richness hotspots of each group were also endemism hotspots (standardized effect size, SES, 79–89).",
+      "definitionNote": "Maintained English learning glossary; the abstract verifies occurrence only.",
+      "contentLanguage": "en"
     }
   ],
   "history": [
+    {
+      "checkedAt": "2027-01-02T18:45:25Z",
+      "added": 3,
+      "total": 132,
+      "vocabularyAdded": 1,
+      "screening": {
+        "candidates": 284,
+        "xmlInspected": 70,
+        "cachedSkipped": 473,
+        "unavailable": 0,
+        "ineligible": 54,
+        "duplicate": 0,
+        "insufficientTerms": 13,
+        "passes": 3
+      }
+    },
     {
       "checkedAt": "2027-01-01T20:32:43Z",
       "added": 3,
@@ -20578,39 +21060,11 @@
         "insufficientTerms": 9,
         "passes": 2
       }
-    },
-    {
-      "checkedAt": "2026-11-27T21:40:18Z",
-      "added": 3,
-      "total": 74,
-      "vocabularyAdded": 1,
-      "screening": {
-        "candidates": 281,
-        "xmlInspected": 34,
-        "cachedSkipped": 157,
-        "unavailable": 0,
-        "ineligible": 19,
-        "duplicate": 0,
-        "insufficientTerms": 12,
-        "passes": 2
-      }
     }
   ],
   "screened": {
     "glossaryHash": "88b5c4648150088002bbe03802eeeabfd1f4be27ac575766c69112b8bb1884bd",
     "records": [
-      {
-        "pmcid": "PMC13854402",
-        "checkedAt": "2026-12-26T05:45:57Z"
-      },
-      {
-        "pmcid": "PMC13872268",
-        "checkedAt": "2026-12-26T05:45:57Z"
-      },
-      {
-        "pmcid": "PMC13893993",
-        "checkedAt": "2026-12-26T17:51:38Z"
-      },
       {
         "pmcid": "PMC13796461",
         "checkedAt": "2026-12-27T05:37:30Z"
@@ -21266,6 +21720,274 @@
       {
         "pmcid": "PMC7619771",
         "checkedAt": "2027-01-01T20:32:43Z"
+      },
+      {
+        "pmcid": "PMC13825822",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13831268",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13833744",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13835152",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13838131",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13843466",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13843469",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13846191",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13846330",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13849140",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13853164",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13854395",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13857335",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13858151",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13860226",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13860931",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13861360",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13861516",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13861585",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13867992",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13874323",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13876121",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13877498",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13879065",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13882061",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893333",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893554",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893588",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893611",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893681",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893984",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13893993",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13894657",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13894677",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13895328",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13895871",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13896174",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13896314",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13896606",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13896811",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13897959",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13898187",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13898254",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13898373",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13899016",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13912355",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13912464",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13919954",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13920017",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13920068",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13921771",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13926317",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13926324",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13928785",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930682",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930767",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930774",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930788",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930811",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930854",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13930901",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13931051",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13931194",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13931381",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13931547",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13931778",
+        "checkedAt": "2027-01-02T18:45:25Z"
+      },
+      {
+        "pmcid": "PMC13932270",
+        "checkedAt": "2027-01-02T18:45:25Z"
       }
     ]
   }
